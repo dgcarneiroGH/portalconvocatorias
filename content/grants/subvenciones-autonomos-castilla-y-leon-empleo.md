@@ -5,8 +5,8 @@ region: Castilla y león
 beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 5
-publication_date: 2026-11-28T11:01:18.116Z
-last_update_date: 2026-11-28
+publication_date: 2026-11-28
+last_update_date: 2026-11-29
 slug: subvenciones-autonomos-castilla-y-leon-empleo
 ---
 
