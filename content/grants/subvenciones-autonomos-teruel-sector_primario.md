@@ -1,19 +1,23 @@
 ---
 title: Ayudas para sector primario en Teruel para Pyme y autónomos
-description: "Recopilatorio de las 19 ayudas activas en Teruel para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 20 ayudas activas en Teruel para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
 region: Teruel
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
-count: 19
+count: 20
 publication_date: 2026-10-16
-last_update_date: 2026-11-28
+last_update_date: 2026-11-29
 slug: subvenciones-autonomos-teruel-sector_primario
 ---
 
 # Ayudas para sector_primario en Teruel para Pyme y autónomos
 
-Ayudas activas (19):
+Ayudas activas (20):
 
+- [SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA DESTINADAS AL FOMENTO Y APOYO A LAS COOPERATIVAS AGRARIAS CON SEDE EN EL TÉRMINO MUNICIPAL DE ALCAÑIZ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943401) (AYUNTAMIENTO DE ALCAÑIZ)
+  - Description: Esta subvención está destinada a financiar proyectos o actividades presentadas por entidades sin fines lucrativos, asegurando que cumplan con los requisitos legales y fiscales establecidos.
+  - Requirements: Ser una entidad sin fines lucrativos; No estar en supuestos de exclusión para la obtención de ayudas públicas; Cumplir con las obligaciones tributarias y de Seguridad Social; No superar el importe de 3.000 euros en la subvención solicitada
+  - notion_id: 42783f94-7b2c-8167-9362-fddc941ebc5b | Budget: 13.000 € | Reception: 19/11/2026 | Start: 20/11/2026 | End: 03/12/2026
 - [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN DE GANADEROS DE VACUNO DEL MAESTRAZGO (GAVAMAES) PARA LA MEJORA DE LA RENTABILIDAD DEL VACUNO A TRAVÉS DE LA FERTILIDAD 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871785) (DIPUTACIÓN PROVINCIAL DE TERUEL)
   - Description: Este convenio tiene como objetivo mejorar la rentabilidad del vacuno a través de la fertilidad, mediante la colaboración entre la Diputación Provincial de Teruel y la Asociación de Ganaderos de Vacuno del Maestrazgo (GAVAMAES).
   - Nominative Grant
