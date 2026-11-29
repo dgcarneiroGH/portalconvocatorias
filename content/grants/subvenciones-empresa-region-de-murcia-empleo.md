@@ -5,8 +5,8 @@ region: Región de murcia
 beneficiario: Empresa
 tag_seo: empleo
 count: 2
-publication_date: 2026-11-28
-last_update_date: 2026-11-28
+publication_date: 2026-11-29
+last_update_date: 2026-11-29
 slug: subvenciones-empresa-region-de-murcia-empleo
 ---
 
