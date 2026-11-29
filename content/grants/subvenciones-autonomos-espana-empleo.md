@@ -1,19 +1,23 @@
 ---
-title: Ayudas para empleo en Canarias para Pyme y autónomos
-description: "Recopilatorio de las 11 ayudas activas en Canarias para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
-region: Canarias
+title: Ayudas para empleo en Comunidad de madrid para Pyme y autónomos
+description: "Recopilatorio de las 12 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
+region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: empleo
-count: 11
+count: 12
 publication_date: 2026-09-21
-last_update_date: 2026-11-28
+last_update_date: 2026-11-29
 slug: subvenciones-autonomos-espana-empleo
 ---
 
-# Ayudas para empleo en Canarias para Pyme y autónomos
+# Ayudas para empleo en Comunidad de madrid para Pyme y autónomos
 
-Ayudas activas (11):
+Ayudas activas (12):
 
+- [DECRETO 1969/2026, DE 19 DE MAYO, DE LA CONCEJALA DELEGADA DE DESARROLLO ECONÓMICO, EMPLEO Y COMERCIO, POR LA QUE SE CONVOCA LA SEGUNDA EDICIÓN DE LOS “PREMIOS MAJADAHONDA EMPRENDE”.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/906922) (AYUNTAMIENTO DE MAJADAHONDA)
+  - Description: La convocatoria tiene como objetivo reconocer y dar visibilidad a proyectos emprendedores que impacten positivamente en la economía local, fomentando el emprendimiento como generador de riqueza y empleo.
+  - Requirements: Emprendedores y empresas pueden participar; Capacidad de obrar ante las Administraciones Públicas
+  - notion_id: 42783f94-7b2c-81eb-9d3d-d4aef79f62ff | Budget: 12.000 € | Reception: 20/05/2026
 - [SUBVENCIONES POR LA CONTRATACIÓN INDEFINIDA DE PERSONAS CON DISCAPACIDAD EN EL MERCADO ORDINARIO DE TRABAJO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/881825) (SERVICIO CANARIO DE EMPLEO)
   - Description: Este programa tiene como objetivo fomentar la inclusión laboral de personas con discapacidad en el mercado de trabajo ordinario y en el mercado de trabajo protegido, a través de subvenciones que faciliten su contratación y la creación de condiciones que favorezcan su inserción social y laboral.
   - Requirements: Personas con discapacidad con un grado reconocido igual o superior al 33%; Personas con parálisis cerebral, trastornos de salud mental o discapacidad intelectual con grado igual o superior al 33%; Personas con discapacidad física o sensorial con grado igual o superior al 65%; Entidades que cumplan con los requisitos establecidos en el artículo 13 de la Ley General de Subvenciones; Entidades inscritas como Centro Especial de Empleo en el Registro de CEE del SCE
