@@ -5,8 +5,8 @@ region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 4
-publication_date: 2026-11-29T11:01:15.094Z
-last_update_date: 2026-11-29
+publication_date: 2026-11-29
+last_update_date: 2026-11-30
 slug: subvenciones-autonomos-comunidad-de-madrid-empleo
 ---
 
