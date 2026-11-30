@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: igualdad
 count: 3
 publication_date: 2026-11-21
-last_update_date: 2026-11-29
+last_update_date: 2026-11-30
 slug: subvenciones-andalucia-asociaciones-igualdad
 ---
 
