@@ -5,8 +5,8 @@ region: La rioja
 beneficiario: Pyme y autónomos
 tag_seo: transporte
 count: 17
-publication_date: 2026-11-30T11:01:15.003Z
-last_update_date: 2026-11-30
+publication_date: 2026-11-30
+last_update_date: 2026-12-01
 slug: subvenciones-autonomos-la-rioja-transporte
 ---
 
