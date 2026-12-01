@@ -5,8 +5,8 @@ region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 7
-publication_date: 2026-11-30
-last_update_date: 2026-11-30
+publication_date: 2026-12-01
+last_update_date: 2026-12-01
 slug: subvenciones-asociaciones-canarias-deportes
 ---
 
