@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Tarragona para Asociaciones y ong
-description: "Recopilatorio de las 17 ayudas activas en Tarragona para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 15 ayudas activas en Tarragona para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Tarragona
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 17
+count: 15
 publication_date: 2026-08-27
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-tarragona-deportes
 ---
 
 # Ayudas para deportes en Tarragona para Asociaciones y ong
 
-Ayudas activas (17):
+Ayudas activas (15):
 
 - [CONVENIO ENTRE EL AYUNTAMIENTO DE SARRAL Y LA ASOCIACIÓN ESPORT CLUB SARRALENC](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938339) (AYUNTAMIENTO DE SARRAL)
   - Description: Este convenio tiene como objetivo apoyar al Asociación Esport Club Sarralenc en el desarrollo de actividades deportivas en el municipio de Sarral, fomentando la participación de la población en dichas actividades.
@@ -24,9 +24,6 @@ Ayudas activas (17):
   - Requirements: Entitat beneficiària: CLUB NATACIÓ TÀRRACO; No té subvencions pendents de justificar; Certificacions requerides sobre deutes amb la Seguretat Social i l'Agència Tributària
   - Nominative Grant
   - notion_id: 40983f94-7b2c-8198-a1bd-eb22bd474834 | Budget: 40.000 € | Reception: 28/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVOCATORIA 2026 DE SUBVENCIONES EN LOS ÁMBITOS (1) CULTURAL Y FESTIVO (2) DEPORTIVO Y (3) VECINAL DEL AYUNTAMIENTO DE RODA DE BERÀ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938751) (AYUNTAMIENTO DE RODA DE BERÀ)
-  - Description: No se proporciona información sobre los objetivos o financiamiento del anuncio.
-  - notion_id: 40983f94-7b2c-8186-a30e-f50a97ad8757 | Budget: 55.000 € | Reception: 29/10/2026 | Start: 30/10/2026 | End: 30/11/2026
 - [SUBVENCIÓ NOMINATIVA ESPORTS 2026 – CONSELL ESPORTIU DEL TARRAGONÉS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938590) (AYUNTAMIENTO DE TARRAGONA)
   - Description: La subvenció nominativa té com a objectiu promoure l'esport base i accessible a tothom a la ciutat de Tarragona mitjançant la realització d'esdeveniments esportius durant l'any 2026.
   - Requirements: Entitat requereix tenir CIF; No tenir deutes amb la Seguretat Social; No tenir deutes amb l'Agència Tributària; No tenir deutes amb l'Ajuntament de Tarragona; Complir amb la Llei de transparència; No haver estat condemnat per delictes contra menors; Presentar balanç econòmic de l'activitat subvencionada
@@ -49,10 +46,6 @@ Ayudas activas (17):
   - Description: El objetivo de estas subvenciones es financiar proyectos y actividades a través de ayudas nominativas especificadas en los Presupuestos Generales del Estado, Comunidades Autónomas o Entidades Locales, asegurando que los fondos se utilicen de acuerdo a lo estipulado en los convenios y reglamentos aplicables.
   - Nominative Grant
   - notion_id: 40683f94-7b2c-8162-bd4e-c911d1572f61 | Budget: 8000 € | Reception: 15/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DEL AYUNTAMIENTO DE DELTEBRE, DE FECHA 21 DE OCTUBRE DE 2026 POR EL QUE SE APRUEBA LA MODIFICACIÓN DE LA CONVOCATORIA DE PREMIOS DEPORTE Y BIENESTAR 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936861) (AYUNTAMIENTO DE DELTEBRE)
-  - Description: Los premios Esport i Benestar tienen como objetivo reconocer y potenciar el reconocimiento social de la práctica deportiva y el esfuerzo de los deportistas y entidades locales vinculadas a Deltebre mediante la concesión de premios.
-  - Requirements: Haber nacido en Deltebre; Ser residente en Deltebre; Pertenecer a un club o entidad deportiva local; Las entidades deben estar legalmente constituidas e inscritas en el Registro de Entidades Municipal; No incurrir en las circunstancias del artículo 13 de la Ley 38/2003 de subvenciones; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
-  - notion_id: 40683f94-7b2c-81b6-b625-e7cacc67879e | Budget: 7900 € | Reception: 21/10/2026 | Start: 21/10/2026 | End: 30/11/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL CLUB HÍPICO “EQUUS” DE ASCÓ Y EL AYUNTAMIENTO DE ASCÓ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937468) (AYUNTAMIENTO DE ASCÓ)
   - Description: El objetivo del convenio es promover actividades y servicios públicos que satisfacen las necesidades de la comunidad vecinal de Ascó, especialmente en los ámbitos de deportes, cultura, urbanismo y medio ambiente.
   - Nominative Grant
