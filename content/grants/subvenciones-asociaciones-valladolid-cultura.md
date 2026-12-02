@@ -1,23 +1,19 @@
 ---
 title: Ayudas para cultura en Valladolid para Asociaciones y ong
-description: "Recopilatorio de las 5 ayudas activas en Valladolid para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Valladolid para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Valladolid
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 5
+count: 4
 publication_date: 2026-10-12
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-valladolid-cultura
 ---
 
 # Ayudas para cultura en Valladolid para Asociaciones y ong
 
-Ayudas activas (5):
+Ayudas activas (4):
 
-- [DECRETO DE LA PRESIDENCIA Nº4175 DE FECHA 22 DE JULIO DE 2026, POR EL QUE SE APRUEBA EL CONVENIO CON LA MANCOMUNIDAD TIERRAS DE MEDINA, PARA CONTRIBUIR A LA FINANCIACIÓN DE LA ORGANIZACIÓN Y DESARROLLO DE UN CICLO DE CONCIERTOS DE ÓRGANOS 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929893) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
-  - Description: La Diputación Provincial de Valladolid colabora económicamente con la Mancomunidad Tierras de Medina para la financiación del Ciclo de Conciertos de Órgano en el año 2026, promoviendo actividades culturales y artísticas en la región.
-  - Nominative Grant
-  - notion_id: 3f683f94-7b2c-81e3-a2a9-e524baca0b13 | Budget: 6000 € | Reception: 16/09/2026 | Start: 01/06/2026 | End: 30/11/2026
 - [DECRETO DE LA PRESIDENCIA Nº4929 DE FECHA 02/09/2026, POR EL QUE SE APRUEBA EL TEXTO DEL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y ASOCIACIÓN CULTURAL BERNARDO F. DE HOYOS PARA LA REALIZACIÓN DE ACTIVIDADES CULTURALES, AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929897) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
   - Description: Esta subvención tiene como objetivo apoyar la realización de las actividades culturales de la Asociación Cultural Bernardo F. de Hoyos durante el año 2026.
   - Nominative Grant
