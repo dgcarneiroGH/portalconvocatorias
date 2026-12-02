@@ -1,28 +1,24 @@
 ---
 title: Ayudas para cultura en Valencia para Asociaciones y ong
-description: "Recopilatorio de las 16 ayudas activas en Valencia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 15 ayudas activas en Valencia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Valencia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 16
+count: 15
 publication_date: 2026-09-30
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-valencia-cultura
 ---
 
 # Ayudas para cultura en Valencia para Asociaciones y ong
 
-Ayudas activas (16):
+Ayudas activas (15):
 
 - [CONCESIÓN SUBVENCIÓN NOMINATIVA EJERCICIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925913) (AYUNTAMIENTO DE PATERNA)
   - Description: La subvención tiene como objetivo financiar actividades de la Asociación Comparsa Guardianas de Sibila, relacionadas con un desfile y otras actividades organizadas por la entidad, para el ejercicio 2026.
   - Requirements: Ser una entidad inscrita en el Registro de Asociaciones Municipal; Estar al corriente de obligaciones con la Agencia Tributaria y la Seguridad Social; No tener deudas con el Ayuntamiento
   - Nominative Grant
   - notion_id: 3d183f94-7b2c-81aa-8a20-f5d30f042f01 | Budget: 500 € | Reception: 21/08/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN NOMINATIVA A LA COORDINADORA DE MOROS Y CRISTIANOS DE ALFAFAR - EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925958) (AYUNTAMIENTO DE ALFAFAR)
-  - Description: Esta subvención tiene como objetivo apoyar la Coordinadora de Moros y Cristianos de Alfafar en la programación de actividades culturales relacionadas con las Fiestas Populares del Barrio Orba en 2026, financiando la participación de diversas bandas de música.
-  - Nominative Grant
-  - notion_id: 3d183f94-7b2c-8193-88da-cf81bb588f91 | Budget: 5600 € | Reception: 21/08/2026 | Start: 01/06/2026 | End: 30/11/2026
 - [CONSESIÓN SUBVENCIÓN NOMINATIVA EJERCICIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926010) (AYUNTAMIENTO DE PATERNA)
   - Description: La subvención nominativa se concede a la Asociación Comparsa Montañesa Irta para el ejercicio 2026, destinada a financiar actividades relacionadas con desfiles y otras actividades organizadas por la entidad.
   - Requirements: Estar registrado en el Registro de Asociaciones Municipal; Estar al corriente de obligaciones con la Agencia Tributaria; Estar al corriente con la Seguridad Social; No tener deudas con el Ayuntamiento; No incurrir en los casos excluyentes del art. 13 de la Ley 38/2003 de subvenciones
