@@ -1,23 +1,19 @@
 ---
 title: Ayudas para familias en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 5 ayudas activas en Galicia para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Galicia para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: familias
-count: 5
+count: 4
 publication_date: 2026-11-14
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-galicia-familias
 ---
 
 # Ayudas para familias en Galicia para Asociaciones y ong
 
-Ayudas activas (5):
+Ayudas activas (4):
 
-- [ONVENIO DE COLAB. ENTRE A CONSELL DE POLITICA SOCIAL E IGUALDADE E FUNDACIÓN ANDREA PARA O DESENVOLVEMENTO DUN PROGRAMA DENOMINADO SOPORTE VITAL ÁS FAMILIAS CON NENAS/NENOS CON ENFERMIDADES DE LONGA DURACIÓN OU TERMINAIS CON ESCASOS RECURSOS ECONÓMICOS.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924682) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
-  - Description: Este convenio tiene como objetivo desarrollar un programa de soporte vital para familias con niños que padecen enfermedades de larga duración, crónicas o terminales, especialmente aquellas que tienen escasos recursos económicos, en el año 2026.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-81a3-914a-f7c99080fa7a | Budget: 20.000 € | Reception: 12/08/2026 | Start: 01/01/2025 | End: 30/11/2026
 - [CONVENIO DE COLABORACIÓN ENTRE A CONSELL DE POLIT SOCIAL E IGUALDADE E A FUNDACIÓN INGADA PARA O DESENVOLVEMENTO DUN PROGRAMA DE ASESORAMENTO ÁS FAMILIAS  NO ANO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927109) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
   - Description: Este convenio de colaboración tiene como objetivo el desarrollo de un programa de asesoramiento para familias que incluyen a miembros con TDAH y trastornos asociados durante el año 2026.
   - Nominative Grant
