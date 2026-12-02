@@ -5,8 +5,8 @@ region: Bizkaia
 beneficiario: Pyme y autónomos
 tag_seo: patrimonio
 count: 13
-publication_date: 2026-12-01T11:01:51.236Z
-last_update_date: 2026-12-01
+publication_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-autonomos-bizkaia-patrimonio
 ---
 
