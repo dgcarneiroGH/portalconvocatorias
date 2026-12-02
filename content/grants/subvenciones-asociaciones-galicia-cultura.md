@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 22 ayudas activas en Galicia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 20 ayudas activas en Galicia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 22
+count: 20
 publication_date: 2026-10-31
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-galicia-cultura
 ---
 
 # Ayudas para cultura en Galicia para Asociaciones y ong
 
-Ayudas activas (22):
+Ayudas activas (20):
 
 - [CONVENIO ENTRE LA CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD Y EL AYUNTAMIENTO DE ÓRDENES PARA OBRAS DE ADECUACIÓN INTERIOR PARA LA IMPLANTACIÓN DE SALA DE LECTURA Y CENTRO CULTURAL MULTIUSOS EN ÓRDENES.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925005) (CONSELLERÍA DE CULTURA, LENGUA Y JUVENTUD)
   - Description: Este convenio entre la Consellería de Cultura, Lengua y Juventud y el Ayuntamiento de Órdenes tiene como principal objetivo la adecuación interior de un edificio para crear una Sala de Lectura y un Centro Cultural Multiusos, promoviendo actividades culturales y la divulgación del patrimonio gallego.
@@ -79,14 +79,6 @@ Ayudas activas (22):
   - Description: Este convenio busca rehabilitar el antiguo Cinema Zárate en Mugardos para convertirlo en una biblioteca municipal y centro cultural, preservando su estructura original y adaptando los espacios para usos tecnológicos y sociales, fomentando así la cultura gallega.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-81ee-ac27-c974cf5dcd6e | Budget: 110.000 € | Reception: 16/10/2026
-- [SUBVENCIÓN NOMINATIVA ASOC. CULT. TIRULEQUE. GRUPO DE TEATRO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935715) (AYUNTAMIENTO DE CARBALLIÑO, O)
-  - Description: La subvención tiene como objetivo apoyar a la Asociación Cultural Tiruleque, Grupo de Teatro, en sus actividades de fomento del teatro y la cultura gallega, incluyendo la organización de festivales, muestras de teatro aficionado y cursos de formación.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-8175-9142-cf0f73909953 | Budget: 5500 € | Reception: 16/10/2026 | Start: 19/10/2026 | End: 30/11/2026
-- [SUBVENCIÓN NOMINATIVA XOCIVIGA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937285) (AYUNTAMIENTO DE CARBALLIÑO, O)
-  - Description: El objetivo principal de esta subvención es fomentar y divulgar la cultura gallega a través de actividades audiovisuales y festivales de cine, organizadas por la Asociación Cultural Xociviga en colaboración con el Concello do Carballiño.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-8129-b1ff-e46d4669b090 | Budget: 13.000 € | Reception: 22/10/2026 | Start: 23/10/2026 | End: 30/11/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MUROS Y LA ENTIDAD ASOCIACIÓN CULTURAL RECREATIVA DEPORTIVA PRAIA DO CASTELO PARA LA ORGANIZACIÓN DEL XXI FESTIVAL CASTELO ROCK 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937533) (AYUNTAMIENTO DE MUROS)
   - Description: Este convenio tiene como objetivo regular la concesión de una subvención directa a la Asociación Cultural Recreativa Deportiva Praia do Castelo para financiar la organización del XXI Festival Castelo Rock 2026 en Muros, promoviendo así actividades culturales y festivas en el municipio.
   - Requirements: La entidad debe ser la Asociación Cultural Recreativa Deportiva Praia do Castelo; La actividad debe realizarse en el término municipal de Muros; Las actividades deben desarrollarse en el ejercicio 2026
