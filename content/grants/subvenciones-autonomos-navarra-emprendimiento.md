@@ -1,26 +1,23 @@
 ---
 title: Ayudas para emprendimiento en Navarra para Pyme y autónomos
-description: "Recopilatorio de las 5 ayudas activas en Navarra para Pyme y autónomos dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Navarra para Pyme y autónomos dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Navarra
 beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
-count: 5
+count: 4
 publication_date: 2026-10-15
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-autonomos-navarra-emprendimiento
 ---
 
 # Ayudas para emprendimiento en Navarra para Pyme y autónomos
 
-Ayudas activas (5):
+Ayudas activas (4):
 
 - [CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE VIANA A LA CONTRATACIÓN PARA FOMENTO DE EMPLEO Y AUTOEMPLEO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/864403) (AYUNTAMIENTO DE VIANA)
   - Description: El Ayuntamiento de Viana convoca subvenciones para fomentar el empleo y autoempleo, apoyando la contratación de personas desempleadas empadronadas en el municipio, así como la creación de empleo autónomo.
   - Requirements: Empresas residentes en Viana; Empresarios individuales, profesionales o autónomos que contraten desempleados inscritos en el Servicio Navarro de Empleo; Desempleados empadronados en Viana con una antigüedad mínima de dos años; Personas físicas que emprendan un proyecto de autoempleo empadronados en Viana con una antigüedad mínima de dos años; Hallarse al corriente en el cumplimiento de obligaciones tributarias; Hallarse al corriente de pago con el Ayuntamiento
   - notion_id: 3fa83f94-7b2c-8137-8f65-d6001ea31543 | Budget: 15.000 € | Reception: 24/10/2025 | Start: 01/01/2026 | End: 31/12/2026
-- [EN SESIÓN ORDINARIA QUE LA JUNTA DE GOBIERNO LOCAL DE 15 DE DICIEMBRE DE 2025 SE HA ADOPTADO EL ACUERDO DE APROBAR LA CONVOCATORIA DE AYUDAS ECONÓMICAS PARA FOMENTO DE AUTOEMPLEO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/876881) (AYUNTAMIENTO DE BARAÑÁIN/BARAÑAIN)
-  - Description: El objetivo de esta convocatoria es fomentar la creación de empresas en Barañain para generar empleo y contribuir al desarrollo económico y social del municipio, apoyando el autoempleo y la puesta en marcha de iniciativas innovadoras.
-  - notion_id: 3fa83f94-7b2c-818f-a07e-df2e8965eb45 | Budget: 40.000 € | Reception: 19/12/2025 | Start: 22/12/2025 | End: 30/11/2026
 - [CONVOCATORIA DE SUBVENCIONES PARA FOMENTO DEL AUTOEMPLEO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/894925) (AYUNTAMIENTO DE ARANGUREN)
   - Description: Esta convocatoria tiene como objetivo establecer incentivos para fomentar la creación de iniciativas de autoempleo, apoyando la puesta en marcha de proyectos innovadores en el Valle de Aranguren durante el año 2026.
   - Requirements: Ser persona trabajadora autónoma; Estar empadronada en el Valle de Aranguren por al menos un año; Haber estado desempleada al menos 15 días; Estar inscrita como demandante de empleo; Estar legalmente dada de alta como autónoma; Tener un grado de discapacidad igual o superior al 33% (si aplica); Mujeres víctimas de violencia de género (si aplica); Cumplir con requisitos de edad conforme al DNI
