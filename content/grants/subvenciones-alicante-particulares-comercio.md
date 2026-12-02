@@ -1,27 +1,23 @@
 ---
 title: Ayudas para comercio en Alicante para Particulares
-description: "Recopilatorio de las 3 ayudas activas en Alicante para Particulares dentro del sector comercio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 2 ayudas activas en Alicante para Particulares dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Alicante
 beneficiario: Particulares
 tag_seo: comercio
-count: 3
+count: 2
 publication_date: 2026-09-06
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-alicante-particulares-comercio
 ---
 
 # Ayudas para comercio en Alicante para Particulares
 
-Ayudas activas (3):
+Ayudas activas (2):
 
 - [CONVOCATORIA BONO-CONSUMO ANUALIDAD 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925311) (AYUNTAMIENTO DE FINESTRAT)
   - Description: Esta subvención tiene como objetivo fomentar el consumo en el comercio local de Finestrat mediante la distribución de bonos que los ciudadanos pueden utilizar en negocios adheridos, fortaleciendo así la economía local y generando un consumo responsable y sostenible.
   - Requirements: Personas físicas empadronadas en Finestrat; Mayores de edad al adquirir los bonos; Estar al corriente de pagos con el Ayuntamiento; No estar en las circunstancias excluyentes del artículo 13 de la LGS
   - notion_id: 3d383f94-7b2c-8182-8cfb-d19d4d37945f | Budget: 182.930 € | Reception: 17/08/2026 | Start: 01/09/2026 | End: 13/12/2026
-- [CAMPAÑA BONO CONSUMO - BONO CONSUMO SELLA- ANUALIDAD 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926800) (AYUNTAMIENTO DE SELLA)
-  - Description: El objetivo de esta campaña es dinamizar el comercio local de Sella, fomentar el consumo en los establecimientos del municipio y mitigar los efectos de la inflación en las economías de los residentes. Se subvencionan compras realizadas por ciudadanos empadronados en Sella mediante bonos de consumo que se canjean en los comercios locales.
-  - Requirements: Estar empadronado en Sella antes del 1 de enero de 2026; Continuar empadronado a fecha de 20 de julio de 2026; Ser mayor de 18 años; Tener DNI, NIE o Pasaporte en vigor
-  - notion_id: 3d383f94-7b2c-81ef-aef9-ed7be825b3aa | Budget: 31.886 € | Reception: 27/08/2026 | Start: 17/08/2026 | End: 30/11/2026
 - [SUBVENCIONES DENTRO DE LA CAMPAÑA DE FOMENTO DEL CONSUMO EN EL COMERCIO LOCAL DE ELS POBLETS. ANUALIDAD 2026. "COMPRA EN ELS POBLETS ANUALIDAD 2026"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927451) (AYUNTAMIENTO DE ELS POBLETS)
   - Description: El objetivo de esta subvención es promover el consumo local en el comercio de Els Poblets, beneficiando a la ciudadanía y al tejido empresarial local mediante la entrega de bonos de consumo que deben ser utilizados exclusivamente en establecimientos adheridos a la campaña.
   - Requirements: Ser persona empadronada en Els Poblets; Ser mayor de edad; Disponer de DNI o NIE; Exclusión de personas que solo dispongan de pasaporte
