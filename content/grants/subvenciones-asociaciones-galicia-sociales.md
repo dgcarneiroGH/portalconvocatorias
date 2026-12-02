@@ -1,18 +1,18 @@
 ---
 title: Ayudas sociales en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 14 ayudas activas en Galicia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 13 ayudas activas en Galicia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 14
+count: 13
 publication_date: 2026-11-05
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-galicia-sociales
 ---
 
 # Ayudas sociales en Galicia para Asociaciones y ong
 
-Ayudas activas (14):
+Ayudas activas (13):
 
 - [29_CONVENIO AÑO 2025 ENTRE EL AYUNTAMIENTO DE NARÓN Y EL FONDO GALEGO DE COOPERACION EN MATERIA DE ACCION SOCIAL E COOPERACION INTERNACIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926058) (AYUNTAMIENTO DE NARÓN)
   - Description: El convenio entre el Concello de Narón y el Fondo Galego de Cooperación e Solidariedade tiene como objetivo desarrollar un programa de ayudas de emergencia y cooperación internacional para el desarrollo social, enfocado en colectivos específicos que requieren atención especializada.
@@ -54,10 +54,6 @@ Ayudas activas (14):
   - Description: Este convenio tiene como objetivo la colaboración entre la Consellería de Política Social e Igualdade de la Xunta de Galicia y la Cruz Roja Española en Galicia para la ejecución del programa de familias acogedoras, dirigido al acogimiento familiar de menores en situación de riesgo o desamparo durante el año 2026.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-81ff-8642-d4cd234ab18a | Budget: 663.866 € | Reception: 01/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVENIO DE COLABORACIÓN ENTRE LA CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD Y LA UNIVERSIDAD DE SANTIAGO DE COMPOSTELA PARA EL DESARROLLO DE ACTUACIONES EN EJECUCIÓN DEL PLAN CORRESPONSABLES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934144) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
-  - Description: El convenio busca desarrollar acciones en ejecución del Plan Corresponsables, promoviendo la igualdad y participación de las personas en la vida social, política y económica en Galicia.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-8158-a042-ee3b850da011 | Budget: 20.000 € | Reception: 07/10/2026 | Start: 01/01/2026 | End: 30/11/2026
 - [CONVENIO DE COLABORACIÓN ENTRE LA CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD Y LA PLATAFORMA DE ORGANIZACIONES DE INFANCIA DE GALICIA PARA EL DESARROLLO DEL PROGRAMA DE ACTUACIONES ENCAMINADAS A LA PROTECCIÓN Y PROMOCIÓN DE LOS DERECHOS DE LA INFANCIA EN E](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937586) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
   - Description: El objetivo principal de esta subvención es desarrollar un programa de actuaciones destinadas a la protección y promoción de los derechos de la infancia en Galicia para el año 2026.
   - Nominative Grant
