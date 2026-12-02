@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 19 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 18 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 19
+count: 18
 publication_date: 2026-10-24
-last_update_date: 2026-12-01
+last_update_date: 2026-12-02
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
 # Ayudas para deportes en Badajoz para Asociaciones y ong
 
-Ayudas activas (19):
+Ayudas activas (18):
 
 - [SUBVENCIÓN NOMINATIVA CLUB DE BALONCESTO BCB](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927306) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - Description: Esta subvención está destinada a financiar los gastos corrientes del Club Deportivo de Baloncesto Ciudad de Badajoz durante el año 2026, incluyendo los gastos federativos y de desplazamiento relacionados con sus actividades deportivas.
@@ -74,10 +74,6 @@ Ayudas activas (19):
   - Description: El objetivo principal del convenio es la colaboración entre la Diputación de Badajoz y los municipios para promover el desarrollo local y mejorar la atención a alcaldes y alcaldesas.
   - Nominative Grant
   - notion_id: 40183f94-7b2c-8115-9100-e9f8247af4a2 | Budget: 319.592,73 € | Reception: 25/08/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN NOMINATIVA AYUNTAMIENTO DE NAVALVILLAR DE PELA. CARRERA DE SAN ANTÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929948) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
-  - Description: Conceder al Ayuntamiento de Navalvillar de Pela una subvención nominativa para financiar gastos corrientes derivados de la celebración de la Carrera de San Antón en 2026.
-  - Nominative Grant
-  - notion_id: 40183f94-7b2c-8187-98d2-df14965fd3e9 | Budget: 10.000 € | Reception: 16/09/2026 | Start: 01/01/2026 | End: 30/11/2026
 - [SUBVENCIÓN NOMINATIVA 8/2026 CLUB DE FÚTBOL VILLANOVENSE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933428) (AYUNTAMIENTO DE VILLANUEVA DE LA SERENA)
   - Description: No hay información disponible sobre el objetivo o financiación de la subvención.
   - Nominative Grant
