@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: urgencias
 count: 7
 publication_date: 2026-09-29
-last_update_date: 2026-12-02
+last_update_date: 2026-12-03
 slug: subvenciones-autonomos-castilla-y-leon-urgencias
 ---
 
