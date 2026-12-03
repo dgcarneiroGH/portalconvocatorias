@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 22 ayudas activas en Andalucia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 20 ayudas activas en Andalucia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 22
+count: 20
 publication_date: 2026-10-30
-last_update_date: 2026-12-02
+last_update_date: 2026-12-03
 slug: subvenciones-andalucia-asociaciones-cultura
 ---
 
 # Ayudas para cultura en Andalucia para Asociaciones y ong
 
-Ayudas activas (22):
+Ayudas activas (20):
 
 - [SUBVENCIÓN NOMINATIVA AL TEATRO CERVANTES_29 EDICIÓN CINE DE MÁLAGA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914442) (CONSEJERÍA DE CULTURA Y DEPORTE)
   - Description: La subvención nominativa al Teatro Cervantes de Málaga e Iniciativas Audiovisuales, S.A. se otorga para financiar los gastos de funcionamiento y organización de la 29 edición del Festival de Cine de Málaga.
@@ -52,16 +52,9 @@ Ayudas activas (22):
   - Requirements: Beneficiario debe ser la Diputación Provincial de Almería; No se especifican limitaciones de edad; Localización: Provincia de Almería
   - Nominative Grant
   - notion_id: 40983f94-7b2c-81a3-bc46-f329122355d9 | Budget: 250.000 € | Reception: 09/10/2026
-- [CONVENIO DE COLABORACIÓN ENTRE LA EXCMA DIPUTACIÓN DE CÓRDOBA Y LA ASOCIACIÓN RECORD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918165) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
-  - Description: Este Decreto aprueba un convenio de colaboración entre la Diputación de Córdoba y la Asociación Record para financiar el desarrollo del proyecto 'Campus de cine', con un gasto de 35.000 euros.
-  - notion_id: 3a883f94-7b2c-8148-ae6a-c14ec160de1d | Budget: 35.000 € | Reception: 09/07/2026 | Start: 01/01/2026 | End: 01/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN DE CÓRDOBA Y EL CONSORCIO ORQUESTA DE CÓRDOBA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918200) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
   - Description: El convenio tiene como objetivo desarrollar el proyecto 'GIRA PROVINCIAL EN DOS PARTES, CICLO DE CONCIERTOS DIDÁCTICOS Y ACTIVIDAD FORMATIVA 'LA RECICLORQUESTA', promoviendo la música clásica y la conciencia ambiental entre los jóvenes.
   - notion_id: 3a883f94-7b2c-819b-8831-cee437d84727 | Budget: 250.000 € | Reception: 09/07/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN DE CÓRDOBA Y LA FUNDACIÓN MANUEL ÁLVAREZ ORTEGA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918204) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
-  - Description: Este convenio tiene como objetivo el desarrollo del proyecto 'Inmersión literaria', fomentando la conservación, estudio y difusión de la obra de Manuel Álvarez Ortega a través de actividades educativas y culturales.
-  - Nominative Grant
-  - notion_id: 3a883f94-7b2c-8166-bfbd-d9d0d59edb06 | Budget: 10.000 € | Reception: 09/07/2026 | Start: 01/01/2026 | End: 01/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN DE CÓRDOBA Y LA FUNDACIÓN ANTONIO GALA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918232) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
   - Description: El objetivo principal del convenio es el desarrollo de actividades culturales de la Fundación Antonio Gala en la provincia de Córdoba durante el año 2026, promoviendo la creación artística y cultural entre los jóvenes.
   - Nominative Grant
