@@ -5,8 +5,8 @@ region: Cantabria
 beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
 count: 4
-publication_date: 2026-12-02T11:01:19.305Z
-last_update_date: 2026-12-02
+publication_date: 2026-12-02
+last_update_date: 2026-12-03
 slug: subvenciones-autonomos-cantabria-emprendimiento
 ---
 
