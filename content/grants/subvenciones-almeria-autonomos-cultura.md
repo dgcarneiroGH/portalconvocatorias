@@ -1,22 +1,19 @@
 ---
 title: Ayudas para cultura en Almería para Pyme y autónomos
-description: "Recopilatorio de las 3 ayudas activas en Almería para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 2 ayudas activas en Almería para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Almería
 beneficiario: Pyme y autónomos
 tag_seo: cultura
-count: 3
+count: 2
 publication_date: 2026-09-21
-last_update_date: 2026-12-02
+last_update_date: 2026-12-03
 slug: subvenciones-almeria-autonomos-cultura
 ---
 
 # Ayudas para cultura en Almería para Pyme y autónomos
 
-Ayudas activas (3):
+Ayudas activas (2):
 
-- [XX CONCURSO PINTURA JUAN IBAÑEZ 226](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930873) (AYUNTAMIENTO DE ROQUETAS DE MAR)
-  - Description: No hay información disponible sobre la convocatoria.
-  - notion_id: 3e983f94-7b2c-81af-891a-ce7147b7f06a | Budget: 4500 € | Reception: 22/09/2026 | Start: 23/09/2026 | End: 01/12/2026
 - [CORAL POLIFONICA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911522) (AYUNTAMIENTO DE ROQUETAS DE MAR)
   - Description: Esta convocatoria no proporciona información disponible sobre su objetivo o financiamiento.
   - Nominative Grant
