@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: internacional
 count: 5
 publication_date: 2026-11-26
-last_update_date: 2026-12-03
+last_update_date: 2026-12-04
 slug: subvenciones-autonomos-castilla-la-mancha-internacional
 ---
 
