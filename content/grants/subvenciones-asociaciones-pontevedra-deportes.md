@@ -5,8 +5,8 @@ region: Pontevedra
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 3
-publication_date: 2026-12-03
-last_update_date: 2026-12-03
+publication_date: 2026-12-04
+last_update_date: 2026-12-04
 slug: subvenciones-asociaciones-pontevedra-deportes
 ---
 
