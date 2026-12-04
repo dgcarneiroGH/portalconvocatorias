@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: sociales
 count: 31
 publication_date: 2026-10-22
-last_update_date: 2026-12-03
+last_update_date: 2026-12-04
 slug: subvenciones-asociaciones-badajoz-sociales
 ---
 
