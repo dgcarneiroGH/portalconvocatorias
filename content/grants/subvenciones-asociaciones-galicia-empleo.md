@@ -1,18 +1,18 @@
 ---
 title: Ayudas para empleo en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 12 ayudas activas en Galicia para Asociaciones y ong dentro del sector empleo, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 11 ayudas activas en Galicia para Asociaciones y ong dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: empleo
-count: 12
+count: 11
 publication_date: 2026-11-06
-last_update_date: 2026-12-03
+last_update_date: 2026-12-04
 slug: subvenciones-asociaciones-galicia-empleo
 ---
 
 # Ayudas para empleo en Galicia para Asociaciones y ong
 
-Ayudas activas (12):
+Ayudas activas (11):
 
 - [CONVENIO DE COLABORACIÓN ENTRE LA CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN Y LA RED DE ASOCIACIONES DE INVESTIGADORES Y CIENTÍFICOS EN EL EXTRANJERO (RAICEX), PARA EL DESARROLLO DE ACCIONES QUE CONTRIBUYAN A APOYAR A LA COMUNIDAD CIENTÍFICA Y ACADÉMIC](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927216) (CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN)
   - Description: Esta subvención está destinada a apoyar iniciativas en ciertas áreas específicas, aunque los detalles concretos no están claros en el anuncio proporcionado.
@@ -59,7 +59,3 @@ Ayudas activas (12):
   - Description: El convenio tiene como objetivo fomentar la inserción laboral de la población migrante en Galicia mediante la colaboración entre la Consellería de Empleo, Comercio y Emigración y la entidad Unions Agrarias - UPA.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-813d-8a50-d585a9aebdb4 | Budget: 637.200 € | Reception: 02/10/2026 | Start: 01/10/2026 | End: 30/12/2027
-- [CONVENIO DE COLABORACIÓN ENTRE LA CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN DE LA XUNTA DE GALICIA Y EL CONCELLO DE XUNQUEIRA DE ESPADANEDO PARA EL ACONDICIONAMIENTO DEL MUSEO-TALLER DE OLERÍA DE NIÑODAGUIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934021) (CONSELLERÍA DE EMPLEO, COMERCIO Y EMIGRACIÓN)
-  - Description: El objetivo del convenio es el acondicionamiento del Museo-Taller de Olería de Niñodaguia en Xunqueira de Espadanedo, asegurando su adecuada conservación y modernización para facilitar actividades culturales y artesanales.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-8198-a019-ca97ee5f4a32 | Budget: 11.700 € | Reception: 07/10/2026 | Start: 01/10/2026 | End: 02/12/2026
