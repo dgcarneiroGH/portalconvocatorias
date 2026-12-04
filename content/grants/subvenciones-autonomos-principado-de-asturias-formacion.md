@@ -5,8 +5,8 @@ region: Principado de asturias
 beneficiario: Pyme y autónomos
 tag_seo: formacion
 count: 7
-publication_date: 2026-12-03T11:01:17.129Z
-last_update_date: 2026-12-03
+publication_date: 2026-12-03
+last_update_date: 2026-12-04
 slug: subvenciones-autonomos-principado-de-asturias-formacion
 ---
 
