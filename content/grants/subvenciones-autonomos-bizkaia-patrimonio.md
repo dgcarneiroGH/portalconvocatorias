@@ -1,18 +1,18 @@
 ---
 title: Ayudas para patrimonio en Bizkaia para Pyme y autónomos
-description: "Recopilatorio de las 13 ayudas activas en Bizkaia para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 12 ayudas activas en Bizkaia para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Bizkaia
 beneficiario: Pyme y autónomos
 tag_seo: patrimonio
-count: 13
+count: 12
 publication_date: 2026-12-01
-last_update_date: 2026-12-03
+last_update_date: 2026-12-04
 slug: subvenciones-autonomos-bizkaia-patrimonio
 ---
 
 # Ayudas para patrimonio en Bizkaia para Pyme y autónomos
 
-Ayudas activas (13):
+Ayudas activas (12):
 
 - [OF 01087/2026, DE 8 DE JUNIO, DE LA DIPUTADA FORAL DE EUSKERA,CULTURA Y DEPORTE, QUE CONCEDE A PALMAX COMPANY DREAMS SL UNA SUBVENCIÓN DIRECTA PARA LA FINANCIACIÓN PARCIAL EN 2026 DEL PROYECTO "MAITASUN GAR BIZIA-LLAMA DE AMOR VIVA".](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/912053) (DIPUTACIÓN FORAL DE BIZKAIA)
   - Description: La subvención se otorga a PALMAX COMPANY DREAMS SL para financiar parcialmente el proyecto 'Maitasun Gar Bizia-Llama de Amor Viva', un musical que transforma la vida y obra de San Juan de la Cruz en una experiencia artística multisensorial.
@@ -62,6 +62,3 @@ Ayudas activas (13):
   - Description: Este decreto foral concede una subvención a JOTAMAS EVENTOS SL para financiar parcialmente el proyecto GERNIKA ANABASA en 2026 y 2027, el cual busca conmemorar el 90 aniversario del bombardeo de Gernika mientras rinde homenaje a las víctimas y reflexiona sobre la memoria histórica, la paz y los derechos humanos a través de una propuesta artística innovadora.
   - Nominative Grant
   - notion_id: 42983f94-7b2c-81cb-9dac-c8bf4c46cba4 | Budget: 150.000 € | Reception: 15/09/2026
-- [CONCURSO CARTELES CARNAVALES 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935443) (AYUNTAMIENTO DE BILBAO)
-  - Description: El concurso tiene como objetivo seleccionar el cartel anunciador para los carnavales Aratusteak 2027, promoviendo la participación artística y la calidad en la creación de obras gráficas relacionadas con la festividad.
-  - notion_id: 42983f94-7b2c-81d3-b4c6-caccade285ee | Budget: 2000 € | Reception: 15/10/2026 | Start: 16/10/2026 | End: 02/12/2026
