@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: formacion
 count: 7
 publication_date: 2026-12-03
-last_update_date: 2026-12-04
+last_update_date: 2026-12-05
 slug: subvenciones-autonomos-principado-de-asturias-formacion
 ---
 
