@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: urgencias
 count: 1
 publication_date: 2026-09-25
-last_update_date: 2026-12-04
+last_update_date: 2026-12-05
 slug: subvenciones-autonomos-comunidad-de-madrid-urgencias
 ---
 
