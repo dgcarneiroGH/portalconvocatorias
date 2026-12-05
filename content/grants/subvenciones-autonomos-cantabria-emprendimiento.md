@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
 count: 4
 publication_date: 2026-12-02
-last_update_date: 2026-12-04
+last_update_date: 2026-12-05
 slug: subvenciones-autonomos-cantabria-emprendimiento
 ---
 
