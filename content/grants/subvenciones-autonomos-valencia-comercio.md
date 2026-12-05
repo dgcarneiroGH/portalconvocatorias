@@ -5,8 +5,8 @@ region: Valencia
 beneficiario: Pyme y autónomos
 tag_seo: comercio
 count: 2
-publication_date: 2026-12-04
-last_update_date: 2026-12-04
+publication_date: 2026-12-05
+last_update_date: 2026-12-05
 slug: subvenciones-autonomos-valencia-comercio
 ---
 
