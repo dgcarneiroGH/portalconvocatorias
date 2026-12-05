@@ -5,8 +5,8 @@ region: España
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 count: 4
-publication_date: 2026-12-04
-last_update_date: 2026-12-04
+publication_date: 2026-12-05
+last_update_date: 2026-12-05
 slug: subvenciones-asociaciones-espana-cultura
 ---
 
