@@ -5,8 +5,8 @@ region: España
 beneficiario: Pyme y autónomos
 tag_seo: industria
 count: 15
-publication_date: 2026-12-04T11:01:19.863Z
-last_update_date: 2026-12-04
+publication_date: 2026-12-04
+last_update_date: 2026-12-05
 slug: subvenciones-autonomos-espana-industria
 ---
 
