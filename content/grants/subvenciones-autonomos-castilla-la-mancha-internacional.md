@@ -1,27 +1,23 @@
 ---
 title: Ayudas para internacional en Castilla la mancha para Pyme y autónomos
-description: "Recopilatorio de las 5 ayudas activas en Castilla la mancha para Pyme y autónomos dentro del sector internacional, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Castilla la mancha para Pyme y autónomos dentro del sector internacional, con presupuesto y plazos de solicitud."
 region: Castilla la mancha
 beneficiario: Pyme y autónomos
 tag_seo: internacional
-count: 5
+count: 4
 publication_date: 2026-11-26
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-autonomos-castilla-la-mancha-internacional
 ---
 
 # Ayudas para internacional en Castilla la mancha para Pyme y autónomos
 
-Ayudas activas (5):
+Ayudas activas (4):
 
 - [VISITA A LA FERIA DEL MUEBLE DE MILÁN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944554) (INSTITUTO DE PROMOCIÓN EXTERIOR DE CASTILLA-LA MANCHA)
   - Description: La subvención está destinada a financiar la participación agrupada de empresas en acciones de internacionalización, específicamente en la Feria Internacional del Mueble de Milán, promoviendo así el desarrollo económico en zonas escasamente pobladas o en riesgo de despoblación.
   - Requirements: Empresas que participen en la Feria Internacional del Mueble de Milán; PYMES, asociaciones, grandes empresas, comunidades de bienes, autónomos, agrupaciones de empresas, cooperativas; Desarrollo de actividades en zonas escasamente pobladas o en riesgo de despoblación; Cumplimiento de requisitos de documentación por parte del solicitante
   - notion_id: 42483f94-7b2c-8146-a104-c72b4307d80e | Budget: 7280 € | Reception: 25/11/2026 | Start: 26/11/2026 | End: 02/02/2027
-- [VISITA FERIA CIFF I COPENHAGUE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938775) (INSTITUTO DE PROMOCIÓN EXTERIOR DE CASTILLA-LA MANCHA)
-  - Description: Esta subvención está destinada a ayudar a la participación agrupada de empresas en acciones de internacionalización, específicamente para asistir a ferias como la CIFF en Copenhague, apoyando así la promoción de productos y servicios en mercados internacionales.
-  - Requirements: Empresas que desarrollen su actividad en zonas escasamente pobladas o en riesgo de despoblación; Pequeñas y medianas empresas, asociaciones, grandes empresas, comunidades de bienes, autónomos, agrupaciones de empresas, cooperativas; Acceso a empresas con departamento de exportación cualificado
-  - notion_id: 42483f94-7b2c-811f-9464-e5d42193409b | Budget: 4160 € | Reception: 29/10/2026 | Start: 06/11/2026 | End: 04/12/2026
 - [FERIA FRUIT LOGÍSTICA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939852) (INSTITUTO DE PROMOCIÓN EXTERIOR DE CASTILLA-LA MANCHA)
   - Description: Ayuda para la participación agrupada en acciones de internacionalización, específicamente en la feria Fruit Logistica, fomentando la promoción exterior de empresas de Castilla-La Mancha.
   - Requirements: Puede aplicar tanto persona física como jurídica; Estar registrado en la plataforma de notificaciones electrónicas; Desarrollar actividad en zonas escasamente pobladas o en riesgo de despoblación; Ser Pyme, asociación, gran empresa, comunidad de bienes, autónomo, agrupación de empresas o cooperativa
