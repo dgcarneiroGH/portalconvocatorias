@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 4
 publication_date: 2026-10-08
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-andalucia-autonomos-sector_primario
 ---
 
