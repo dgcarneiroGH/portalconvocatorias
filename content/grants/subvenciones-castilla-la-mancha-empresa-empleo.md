@@ -5,8 +5,8 @@ region: Castilla la mancha
 beneficiario: Empresa
 tag_seo: empleo
 count: 8
-publication_date: 2026-12-05
-last_update_date: 2026-12-05
+publication_date: 2026-12-06
+last_update_date: 2026-12-06
 slug: subvenciones-castilla-la-mancha-empresa-empleo
 ---
 
