@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 3
 publication_date: 2026-10-06
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-asociaciones-lleida-deportes
 ---
 
