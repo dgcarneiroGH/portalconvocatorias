@@ -5,8 +5,8 @@ region: Álava
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 9
-publication_date: 2026-12-05
-last_update_date: 2026-12-05
+publication_date: 2026-12-06
+last_update_date: 2026-12-06
 slug: subvenciones-alava-asociaciones-deportes
 ---
 
