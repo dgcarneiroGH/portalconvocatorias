@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: cultura
 count: 4
 publication_date: 2026-10-12
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-asociaciones-valladolid-cultura
 ---
 
