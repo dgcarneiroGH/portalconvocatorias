@@ -5,8 +5,8 @@ region: España
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 15
-publication_date: 2026-12-05T11:01:20.519Z
-last_update_date: 2026-12-05
+publication_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-autonomos-espana-sector_primario
 ---
 
