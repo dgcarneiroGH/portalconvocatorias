@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: sociales
 count: 2
 publication_date: 2026-09-26
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-eivissa-y-formentera-particulares-sociales
 ---
 
