@@ -1,18 +1,18 @@
 ---
 title: Ayudas para industria en España para Pyme y autónomos
-description: "Recopilatorio de las 15 ayudas activas en España para Pyme y autónomos dentro del sector industria, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 13 ayudas activas en España para Pyme y autónomos dentro del sector industria, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: industria
-count: 15
+count: 13
 publication_date: 2026-12-04
-last_update_date: 2026-12-05
+last_update_date: 2026-12-06
 slug: subvenciones-autonomos-espana-industria
 ---
 
 # Ayudas para industria en España para Pyme y autónomos
 
-Ayudas activas (15):
+Ayudas activas (13):
 
 - [RESOLUCIÓN DE 27 DE OCTUBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN FABTECH CHICAGO DEL 13 DE SEPTIEMBRE DE 2027 AL 16 DE SEPTIEMBRE DE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938401) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: Esta convocatoria de ayuda ICEX está destinada a facilitar la participación de empresas españolas en la Feria FABTECH 2027, un evento líder en América del Norte en la industria de la fabricación de metales, soldadura y acabado, que se llevará a cabo en Chicago.
@@ -26,13 +26,6 @@ Ayudas activas (15):
   - Description: La convocatoria de ayuda ICEX busca financiar la participación de empresas legalmente constituidas en España en la Feria Asociativa TECMA, que se llevará a cabo en Ciudad de México, enfocándose en la industria de Metalmecánica y Máquinas-Herramienta.
   - Requirements: Empresas legalmente constituidas en España; No se admiten solicitudes posteriores al 20 de abril de 2027
   - notion_id: 42c83f94-7b2c-812c-97d9-f6777b4409e9 | Budget: 23.800 € | Reception: 28/10/2026 | Start: 28/10/2026 | End: 20/04/2027
-- [RESOLUCIÓN DE 27 DE OCTUBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN MILANO FASHION & JEWELS MILÁN 20 FEBRERODE 2027 AL 22 FEBRERO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938474) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
-  - Description: La ayuda ICEX se destina a la participación en la feria MILANO FASHION JEWELS, que se llevará a cabo del 20 al 22 de febrero de 2027, promoviendo el desarrollo de la industria de bisutería y afines.
-  - notion_id: 42c83f94-7b2c-8107-b12d-c5db385ab01f | Budget: 16.500 € | Reception: 28/10/2026 | Start: 28/10/2026 | End: 04/12/2026
-- [RESOLUCIÓN DE 24 DE SEPTIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS PARA LA PARTICIPACIÓN EN FERIA_ASOCIACIÓN EXPO RIVA SCHUH & GARDA BAGS I RIVA DEL GARDA DEL 16 AL 19 ENERO DEL 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931749) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
-  - Description: Convocatoria de ayudas para la participación de empresas legalmente constituidas en España en la Feria Expo Riva Schuh, promoviendo la presentación de nuevas colecciones de calzado y bolsos.
-  - Requirements: Empresas legalmente constituidas en España; Participación en la Feria Expo Riva Schuh del 16 al 19 de enero de 2027
-  - notion_id: 42c83f94-7b2c-8152-881c-fd923574e2ea | Budget: 100.000 € | Reception: 25/09/2026 | Start: 28/09/2026 | End: 04/12/2026
 - [RESOLUCIÓN DE 27 DE OCTUBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN EMO MILÁN DEL 4 DE OCTUBRE DE 2027 AL 8 DE OCTUBRE DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938394) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: Ayuda ICEX para la participación de empresas españolas en la Feria EMO en Milán, promoviendo contactos internacionales y oportunidades de negocio en el sector de maquinaria y tecnologías de producción.
   - Requirements: Empresas legalmente constituidas en España
