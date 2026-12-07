@@ -5,8 +5,8 @@ region: Córdoba
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 36
-publication_date: 2026-12-06
-last_update_date: 2026-12-06
+publication_date: 2026-12-07
+last_update_date: 2026-12-07
 slug: subvenciones-asociaciones-cordoba-deportes
 ---
 
