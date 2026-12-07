@@ -5,8 +5,8 @@ region: Álava
 beneficiario: Asociaciones y ong
 tag_seo: formacion
 count: 3
-publication_date: 2026-12-06
-last_update_date: 2026-12-06
+publication_date: 2026-12-07
+last_update_date: 2026-12-07
 slug: subvenciones-alava-asociaciones-formacion
 ---
 
