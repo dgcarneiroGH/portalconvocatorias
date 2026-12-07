@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: transporte
 count: 17
 publication_date: 2026-11-30
-last_update_date: 2026-12-06
+last_update_date: 2026-12-07
 slug: subvenciones-autonomos-la-rioja-transporte
 ---
 
