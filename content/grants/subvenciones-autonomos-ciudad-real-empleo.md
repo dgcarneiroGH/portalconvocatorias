@@ -5,8 +5,8 @@ region: Ciudad real
 beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 1
-publication_date: 2026-12-06
-last_update_date: 2026-12-06
+publication_date: 2026-12-07
+last_update_date: 2026-12-07
 slug: subvenciones-autonomos-ciudad-real-empleo
 ---
 
