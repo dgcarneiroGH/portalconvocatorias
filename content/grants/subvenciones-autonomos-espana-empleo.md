@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 12
 publication_date: 2026-09-21
-last_update_date: 2026-12-06
+last_update_date: 2026-12-07
 slug: subvenciones-autonomos-espana-empleo
 ---
 
