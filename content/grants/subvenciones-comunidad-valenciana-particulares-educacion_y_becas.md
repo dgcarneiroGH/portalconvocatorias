@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: educacion_y_becas
 count: 13
 publication_date: 2026-09-22
-last_update_date: 2026-12-06
+last_update_date: 2026-12-07
 slug: subvenciones-comunidad-valenciana-particulares-educacion_y_becas
 ---
 
