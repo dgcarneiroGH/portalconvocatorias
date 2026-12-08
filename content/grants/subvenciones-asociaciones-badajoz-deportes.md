@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 18
 publication_date: 2026-10-24
-last_update_date: 2026-12-07
+last_update_date: 2026-12-08
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
