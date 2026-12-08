@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 4
 publication_date: 2026-10-17
-last_update_date: 2026-12-07
+last_update_date: 2026-12-08
 slug: subvenciones-autonomos-comunidad-foral-de-navarra-sector_primario
 ---
 
