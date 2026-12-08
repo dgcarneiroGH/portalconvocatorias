@@ -5,8 +5,8 @@ region: Málaga
 beneficiario: Pyme y autónomos
 tag_seo: cultura
 count: 2
-publication_date: 2026-12-07
-last_update_date: 2026-12-07
+publication_date: 2026-12-08
+last_update_date: 2026-12-08
 slug: subvenciones-autonomos-malaga-cultura
 ---
 
