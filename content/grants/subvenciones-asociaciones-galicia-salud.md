@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: salud
 count: 4
 publication_date: 2026-11-19
-last_update_date: 2026-12-07
+last_update_date: 2026-12-08
 slug: subvenciones-asociaciones-galicia-salud
 ---
 
