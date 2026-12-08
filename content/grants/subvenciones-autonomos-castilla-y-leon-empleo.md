@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 5
 publication_date: 2026-11-28
-last_update_date: 2026-12-07
+last_update_date: 2026-12-08
 slug: subvenciones-autonomos-castilla-y-leon-empleo
 ---
 
