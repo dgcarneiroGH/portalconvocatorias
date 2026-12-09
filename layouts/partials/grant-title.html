@@ -1,0 +1,14 @@
+{{- $tag := .Params.tag_seo | default "" -}}
+{{- $region := .Params.region -}}
+{{- $benef := lower (.Params.beneficiario | default "") -}}
+{{- $label := index hugo.Data.sectores.sectores $tag | default $tag -}}
+{{- $base := "" -}}
+{{- if eq $tag "nominativas" -}}
+  {{- $base = printf "%s nominativas en %s" site.Params.brand_long $region -}}
+{{- else -}}
+  {{- $base = printf "Ayudas de %s en %s" $label $region -}}
+  {{- if $benef -}}{{- $base = printf "%s para %s" $base $benef -}}{{- end -}}
+  {{- $base = printf "%s %d" $base now.Year -}}
+{{- end -}}
+{{- if le (strings.RuneCount $base) 55 -}}{{- $base = printf "%s | %s" $base site.Title -}}{{- end -}}
+{{- return $base -}}

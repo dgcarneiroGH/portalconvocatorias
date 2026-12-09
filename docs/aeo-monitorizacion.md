@@ -88,3 +88,4 @@ Fuentes (`source`): chatgpt, perplexity, claude, gemini, copilot, you, huggingfa
 | 2026-10-05 | Rediseño: long-tail como KPI ganable, paso GSC, `aeo-summary` |
 | 2026-11-04/05 | Método SERP estructural (Brave + dominios por código, sin LLM), CSV de 1 fila por query (20 queries) |
 | 2026-12-09 | Automatización completa en local (`scripts/aeo/`): captura GSC/GA4/SERP/bots, informe con acciones priorizadas y tendencia trimestral. Proceso reducido a ~20 min/mes. Sustituidos el `.ods` de GA4 y el workflow N8N de SERP. |
+| 2026-12-09 | Primer informe real (GSC 3.053 imp/62 clics). Títulos de ficha con beneficiario y año (`layouts/partials/grant-title.html`). Informe: canibalización por query, alerta de slugs con `_`, rotación de long-tail desde GSC; Brave pasa a "radar" y GSC a KPI principal. |

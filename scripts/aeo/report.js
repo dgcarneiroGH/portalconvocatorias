@@ -42,7 +42,7 @@ function actions(gsc, ga4, grants, sitemapPaths) {
                 w: p.impressions,
                 t: `Empujar a página 1: ${p.path} (pos ${p.position}, ${p.impressions} imp). Refuerza title/H1 con la query exacta, añade enlaces internos desde su región y sector.`
             }));
-        pages.filter(p => p.impressions >= 50 && p.position <= 10 && p.ctr < 0.02)
+        pages.filter(p => p.impressions >= 30 && p.position <= 10 && p.ctr < 0.03)
             .sort((a, b) => b.impressions - a.impressions).slice(0, 2).forEach(p => list.push({
                 w: p.impressions,
                 t: `CTR bajo: ${p.path} (pos ${p.position}, CTR ${(p.ctr * 100).toFixed(1)}%). Reescribe title y meta description.`
@@ -54,12 +54,30 @@ function actions(gsc, ga4, grants, sitemapPaths) {
             w: dark.length,
             t: `${dark.length} fichas con más de 60 días sin ninguna impresión (ej. ${dark.slice(0, 3).map(g => g.slug).join(', ')}). Revisa indexación en GSC e enlazado interno.`
         });
-        const opp = gsc.queries.filter(q => q.impressions >= 5 && (!grantPaths.has(q.path) || q.position > 20))
-            .sort((a, b) => b.impressions - a.impressions).slice(0, 3);
-        opp.forEach(q => list.push({
-            w: q.impressions,
-            t: `Oportunidad: "${q.query}" (${q.impressions} imp, pos ${q.position}, aterriza en ${q.path}). Valora ficha propia o refuerzo del contenido.`
+        const byQuery = {};
+        gsc.queries.forEach(q => {
+            const g = byQuery[q.query] || (byQuery[q.query] = { query: q.query, impressions: 0, paths: [], best: 99 });
+            g.impressions += q.impressions;
+            g.paths.push(q.path);
+            g.best = Math.min(g.best, q.position);
+        });
+        Object.values(byQuery).filter(g => g.impressions >= 20 && g.best > 20)
+            .sort((a, b) => b.impressions - a.impressions).slice(0, 3).forEach(g => list.push({
+                w: g.impressions,
+                t: g.paths.length > 1
+                    ? `Canibalización: "${g.query}" (${g.impressions} imp, mejor pos ${g.best}) reparte ${g.paths.length} páginas (${g.paths.slice(0, 3).join(', ')}). Crea una página/hub propio y enlázalo desde todas.`
+                    : `Oportunidad: "${g.query}" (${g.impressions} imp, mejor pos ${g.best}, aterriza en ${g.paths[0]}). Valora ficha propia o refuerzo del contenido.`
+            }));
+        const generic = Object.values(byQuery).filter(g => g.impressions >= 40 && g.query.split(' ').length <= 3 && g.paths.some(p => p.includes('-espana-')));
+        generic.slice(0, 1).forEach(g => list.push({
+            w: g.impressions,
+            t: `Query genérica "${g.query}" (${g.impressions} imp) aterriza en una ficha sectorial (${g.paths[0]}). Optimiza el hub de beneficiario (/para/...) para esa query.`
         }));
+        const under = gsc.pages.filter(p => p.path.includes('_'));
+        if (under.length) list.push({
+            w: under.reduce((a, p) => a + p.impressions, 0) / 2,
+            t: `${under.length} páginas con guion bajo en la URL (${under.reduce((a, p) => a + p.impressions, 0)} imp): corrige el slug en el pipeline (_ → -) y añade 301.`
+        });
     }
     if (ga4 && ga4.aiEventsBySource.length) {
         const top = ga4.aiEventsBySource.sort((a, b) => b.events - a.events)[0];
@@ -113,7 +131,7 @@ function run(opts = {}) {
     }
     if (serp) {
         const prev = serp.previous;
-        L.push(`| SERP aparición (${serp.checks} queries) | ${serp.appears} | ${prev ? prev.appears : '—'} | ${delta(serp.appears, prev && prev.appears)} |`);
+        L.push(`| SERP Brave (radar, ${serp.checks} queries) | ${serp.appears} | ${prev ? prev.appears : '—'} | ${delta(serp.appears, prev && prev.appears)} |`);
         L.push(`| SERP long-tail | ${serp.longtail.appears}/${serp.longtail.total} | | |`);
         L.push(`| SERP head | ${serp.head.appears}/${serp.head.total} | | |`);
     }
@@ -136,6 +154,18 @@ function run(opts = {}) {
         L.push('|---|---|---|---|');
         gsc.pages.sort((a, b) => b.impressions - a.impressions).slice(0, 10)
             .forEach(p => L.push(`| ${p.path} | ${p.impressions} | ${p.clicks} | ${p.position} |`));
+        L.push('');
+    }
+    if (gsc) {
+        const lt = new Set(grants.map(g => `/${g.slug}/`));
+        const ranked = gsc.pages.filter(p => lt.has(p.path));
+        const top10 = ranked.filter(p => p.position <= 10 && p.impressions >= 10).sort((a, b) => b.impressions - a.impressions).slice(0, 5);
+        const cand = ranked.filter(p => p.position > 10 && p.impressions >= 40).sort((a, b) => b.impressions - a.impressions).slice(0, 5);
+        L.push('## Rotación de long-tail (GSC)');
+        L.push('');
+        L.push('Consolidadas en top 10 (pasar a mantenimiento): ' + (top10.map(p => `${p.path} (pos ${p.position}, ${p.impressions} imp)`).join(' ; ') || 'ninguna'));
+        L.push('');
+        L.push('Candidatas a long-tail (más impresiones, aún fuera del top 10): ' + (cand.map(p => `${p.path} (pos ${p.position}, ${p.impressions} imp)`).join(' ; ') || 'ninguna'));
         L.push('');
     }
     if (serp) {
