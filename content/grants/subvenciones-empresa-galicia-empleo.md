@@ -5,8 +5,8 @@ region: Galicia
 beneficiario: Empresa
 tag_seo: empleo
 count: 1
-publication_date: 2026-12-08
-last_update_date: 2026-12-08
+publication_date: 2026-12-09
+last_update_date: 2026-12-09
 slug: subvenciones-empresa-galicia-empleo
 ---
 
