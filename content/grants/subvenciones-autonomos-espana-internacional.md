@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: internacional
 count: 8
 publication_date: 2026-12-07
-last_update_date: 2026-12-08
+last_update_date: 2026-12-09
 slug: subvenciones-autonomos-espana-internacional
 ---
 
