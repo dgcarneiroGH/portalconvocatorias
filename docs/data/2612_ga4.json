@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-09T15:41:50.253Z",
+  "window": {
+    "start": "2026-11-09",
+    "end": "2026-12-06"
+  },
+  "aiReferralEvents": 0,
+  "aiEventsBySource": [],
+  "aiSessions": 5,
+  "aiEngagedSessions": 2,
+  "aiSessionsBySource": [
+    {
+      "source": "chatgpt",
+      "landing": "/",
+      "sessions": 4,
+      "engaged": 2
+    },
+    {
+      "source": "chatgpt",
+      "landing": "(not set)",
+      "sessions": 1,
+      "engaged": 0
+    }
+  ],
+  "organicSessions": 20
+}

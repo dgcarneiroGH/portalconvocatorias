@@ -15,7 +15,14 @@
     "aeo-summary": "node scripts/aeo-summary.js",
     "check": "npm run build && npm run verify && npm run validate-schema && npm run validate-sectores && npm run list-orphans",
     "og:build": "node scripts/embed-logo.js && node scripts/og-render.js",
-    "logo:convert": "node scripts/convert-logo.js"
+    "logo:convert": "node scripts/convert-logo.js",
+    "aeo": "node scripts/aeo/run.js",
+    "aeo:report": "node scripts/aeo/report.js",
+    "aeo:serp": "node scripts/aeo/serp-check.js",
+    "aeo:gsc": "node scripts/aeo/gsc-pull.js",
+    "aeo:ga4": "node scripts/aeo/ga4-pull.js",
+    "aeo:bots": "node scripts/aeo/bots.js",
+    "aeo:auth": "node scripts/aeo/auth.js"
   },
   "engines": {
     "node": ">=18"

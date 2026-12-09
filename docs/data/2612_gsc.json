@@ -1,0 +1,2976 @@
+{
+  "generated": "2026-12-09T15:39:34.126Z",
+  "window": {
+    "current": {
+      "start": "2026-11-09",
+      "end": "2026-12-06"
+    },
+    "previous": {
+      "start": "2026-10-12",
+      "end": "2026-11-08"
+    }
+  },
+  "totals": {
+    "current": {
+      "impressions": 3053,
+      "clicks": 62
+    },
+    "previous": {
+      "impressions": 1746,
+      "clicks": 28
+    }
+  },
+  "pages": [
+    {
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 149,
+      "clicks": 5,
+      "ctr": 0.03355704697986577,
+      "position": 19.9
+    },
+    {
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 111,
+      "clicks": 5,
+      "ctr": 0.04504504504504504,
+      "position": 6.6
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-cultura/",
+      "impressions": 36,
+      "clicks": 4,
+      "ctr": 0.1111111111111111,
+      "position": 41.2
+    },
+    {
+      "path": "/estadisticas/",
+      "impressions": 59,
+      "clicks": 3,
+      "ctr": 0.05084745762711865,
+      "position": 4.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-cordoba-deportes/",
+      "impressions": 24,
+      "clicks": 3,
+      "ctr": 0.125,
+      "position": 5.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-cultura/",
+      "impressions": 43,
+      "clicks": 3,
+      "ctr": 0.06976744186046512,
+      "position": 6.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 85,
+      "clicks": 3,
+      "ctr": 0.03529411764705882,
+      "position": 39.8
+    },
+    {
+      "path": "/subvenciones-autonomos-navarra-emprendimiento/",
+      "impressions": 50,
+      "clicks": 3,
+      "ctr": 0.06,
+      "position": 28.6
+    },
+    {
+      "path": "/subvenciones-andalucia-autonomos-sector_primario/",
+      "impressions": 15,
+      "clicks": 2,
+      "ctr": 0.13333333333333333,
+      "position": 5.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-melilla-cultura/",
+      "impressions": 41,
+      "clicks": 2,
+      "ctr": 0.04878048780487805,
+      "position": 5.5
+    },
+    {
+      "path": "/subvenciones-asociaciones-valencia-cultura/",
+      "impressions": 34,
+      "clicks": 2,
+      "ctr": 0.058823529411764705,
+      "position": 11.9
+    },
+    {
+      "path": "/subvenciones-autonomos-canarias-sector_primario/",
+      "impressions": 17,
+      "clicks": 2,
+      "ctr": 0.11764705882352941,
+      "position": 5.8
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-emprendimiento/",
+      "impressions": 106,
+      "clicks": 2,
+      "ctr": 0.018867924528301886,
+      "position": 10.5
+    },
+    {
+      "path": "/subvenciones-particulares-toledo-educacion_y_becas/",
+      "impressions": 26,
+      "clicks": 2,
+      "ctr": 0.07692307692307693,
+      "position": 6.3
+    },
+    {
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 100,
+      "clicks": 2,
+      "ctr": 0.02,
+      "position": 9.5
+    },
+    {
+      "path": "/preguntas-frecuentes/",
+      "impressions": 40,
+      "clicks": 1,
+      "ctr": 0.025,
+      "position": 5.4
+    },
+    {
+      "path": "/subvenciones-alava-asociaciones-deportes/",
+      "impressions": 19,
+      "clicks": 1,
+      "ctr": 0.05263157894736842,
+      "position": 6.3
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-patrimonio/",
+      "impressions": 1,
+      "clicks": 1,
+      "ctr": 1,
+      "position": 8
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-sostenibilidad/",
+      "impressions": 5,
+      "clicks": 1,
+      "ctr": 0.2,
+      "position": 2.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-turismo/",
+      "impressions": 3,
+      "clicks": 1,
+      "ctr": 0.3333333333333333,
+      "position": 7.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-deportes/",
+      "impressions": 12,
+      "clicks": 1,
+      "ctr": 0.08333333333333333,
+      "position": 4.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-pontevedra-deportes/",
+      "impressions": 40,
+      "clicks": 1,
+      "ctr": 0.025,
+      "position": 27.3
+    },
+    {
+      "path": "/subvenciones-asociaciones-valladolid-deportes/",
+      "impressions": 11,
+      "clicks": 1,
+      "ctr": 0.09090909090909091,
+      "position": 6.1
+    },
+    {
+      "path": "/subvenciones-autonomos-avila-urgencias/",
+      "impressions": 103,
+      "clicks": 1,
+      "ctr": 0.009708737864077669,
+      "position": 41
+    },
+    {
+      "path": "/subvenciones-autonomos-bizkaia-patrimonio/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 0.5,
+      "position": 8
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-real-comercio/",
+      "impressions": 7,
+      "clicks": 1,
+      "ctr": 0.14285714285714285,
+      "position": 7.4
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-real-empleo/",
+      "impressions": 8,
+      "clicks": 1,
+      "ctr": 0.125,
+      "position": 3.5
+    },
+    {
+      "path": "/subvenciones-autonomos-el-hierro-sector_primario/",
+      "impressions": 24,
+      "clicks": 1,
+      "ctr": 0.041666666666666664,
+      "position": 9.9
+    },
+    {
+      "path": "/subvenciones-autonomos-la-palma-cultura/",
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.07142857142857142,
+      "position": 4.9
+    },
+    {
+      "path": "/subvenciones-autonomos-mallorca-comercio/",
+      "impressions": 24,
+      "clicks": 1,
+      "ctr": 0.041666666666666664,
+      "position": 11.7
+    },
+    {
+      "path": "/subvenciones-autonomos-region-de-murcia-cultura/",
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.07142857142857142,
+      "position": 5.8
+    },
+    {
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 30,
+      "clicks": 1,
+      "ctr": 0.03333333333333333,
+      "position": 22.1
+    },
+    {
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 169,
+      "clicks": 1,
+      "ctr": 0.005917159763313609,
+      "position": 55.6
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-cultura/",
+      "impressions": 21,
+      "clicks": 1,
+      "ctr": 0.047619047619047616,
+      "position": 6.2
+    },
+    {
+      "path": "/",
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.9
+    },
+    {
+      "path": "/aviso-legal/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/contacto/",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.3
+    },
+    {
+      "path": "/fuentes/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.4
+    },
+    {
+      "path": "/metodologia/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.7
+    },
+    {
+      "path": "/politica-cookies/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/politica-privacidad/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "path": "/sobre-nosotros/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.7
+    },
+    {
+      "path": "/subvenciones-alava-asociaciones-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-alava-autonomos-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.7
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 150,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 26.8
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-cultura/",
+      "impressions": 27,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.4
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "path": "/subvenciones-almeria-autonomos-patrimonio/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 53
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-educacion_y_becas/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.3
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-emprendimiento/",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.3
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-igualdad/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-internacional/",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-investigacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-salud/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-sociales/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-vivienda/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "path": "/subvenciones-andalucia-empresa-sostenibilidad/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-deportes/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-educacion_y_becas/",
+      "impressions": 163,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 58.2
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-familias/",
+      "impressions": 80,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 51.5
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-salud/",
+      "impressions": 60,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 52.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-sociales/",
+      "impressions": 110,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 40.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-canarias-deportes/",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-canarias-salud/",
+      "impressions": 19,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 199,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 41.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-espana-formacion/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.6
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-deportes/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-familias/",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 48.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-salud/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.3
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-sociales/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-sociales/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-urgencias/",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-asociaciones-region-de-murcia-nominativas/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "path": "/subvenciones-asociaciones-segovia-sociales/",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.2
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 56,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-deportes/",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-jovenes/",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-valladolid-cultura/",
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.7
+    },
+    {
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 42,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "path": "/subvenciones-autonomos-caceres-urgencias/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-autonomos-canarias-empleo/",
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.3
+    },
+    {
+      "path": "/subvenciones-autonomos-cantabria-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.5
+    },
+    {
+      "path": "/subvenciones-autonomos-cantabria-emprendimiento/",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 40
+    },
+    {
+      "path": "/subvenciones-autonomos-cantabria-sector_primario/",
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.2
+    },
+    {
+      "path": "/subvenciones-autonomos-castilla-la-mancha-internacional/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 41
+    },
+    {
+      "path": "/subvenciones-autonomos-castilla-y-leon-sector_primario/",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.3
+    },
+    {
+      "path": "/subvenciones-autonomos-castilla-y-leon-urgencias/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-autonoma-de-ceuta-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-autonoma-de-ceuta-sector_primario/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-comercio/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-empleo/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-foral-de-navarra-sector_primario/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2
+    },
+    {
+      "path": "/subvenciones-autonomos-el-hierro-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 18.3
+    },
+    {
+      "path": "/subvenciones-autonomos-espana-empleo/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31.5
+    },
+    {
+      "path": "/subvenciones-autonomos-gran-canaria-cultura/",
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.1
+    },
+    {
+      "path": "/subvenciones-autonomos-la-palma-sector_primario/",
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "path": "/subvenciones-autonomos-la-rioja-transporte/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14.7
+    },
+    {
+      "path": "/subvenciones-autonomos-leon-emprendimiento/",
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 38.6
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-deportes/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "path": "/subvenciones-autonomos-menorca-sector_primario/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 59.3
+    },
+    {
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 64.5
+    },
+    {
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 32,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 67.3
+    },
+    {
+      "path": "/subvenciones-autonomos-pais-vasco-cultura/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-autonomos-principado-de-asturias-formacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "path": "/subvenciones-autonomos-region-de-murcia-sector_primario/",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.7
+    },
+    {
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 31,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 58.3
+    },
+    {
+      "path": "/subvenciones-autonomos-teruel-sector_primario/",
+      "impressions": 34,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 51.7
+    },
+    {
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 49
+    },
+    {
+      "path": "/subvenciones-barcelona-empresa-sociales/",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 22
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-deportes/",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.6
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-formacion/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.7
+    },
+    {
+      "path": "/subvenciones-castilla-la-mancha-empresa-empleo/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "path": "/subvenciones-eivissa-y-formentera-particulares-sociales/",
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 44.1
+    },
+    {
+      "path": "/subvenciones-empresa-extremadura-formacion/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 67.2
+    },
+    {
+      "path": "/subvenciones-empresa-galicia-empleo/",
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 58.6
+    },
+    {
+      "path": "/subvenciones-empresa-galicia-formacion/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-empresa-girona-cultura/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "path": "/subvenciones-empresa-region-de-murcia-empleo/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.8
+    },
+    {
+      "path": "/subvenciones-empresa-region-de-murcia-formacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 39
+    },
+    {
+      "path": "/subvenciones-espana-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 42
+    },
+    {
+      "path": "/subvenciones-illes-balears-particulares-formacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "path": "/subvenciones-mallorca-particulares-formacion/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.3
+    }
+  ],
+  "pagesPrevious": [
+    {
+      "path": "/subvenciones-asociaciones-pontevedra-deportes/",
+      "impressions": 49,
+      "clicks": 5,
+      "ctr": 0.10204081632653061,
+      "position": 9
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 142,
+      "clicks": 2,
+      "ctr": 0.014084507042253521,
+      "position": 21.6
+    },
+    {
+      "path": "/subvenciones-asociaciones-canarias-salud/",
+      "impressions": 6,
+      "clicks": 2,
+      "ctr": 0.3333333333333333,
+      "position": 2.8
+    },
+    {
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 20,
+      "clicks": 2,
+      "ctr": 0.1,
+      "position": 18.7
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-cultura/",
+      "impressions": 21,
+      "clicks": 2,
+      "ctr": 0.09523809523809523,
+      "position": 4.6
+    },
+    {
+      "path": "/subvenciones-alava-asociaciones-deportes/",
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.07142857142857142,
+      "position": 6.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 238,
+      "clicks": 1,
+      "ctr": 0.004201680672268907,
+      "position": 40
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-deportes/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 0.5,
+      "position": 5
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-deportes/",
+      "impressions": 10,
+      "clicks": 1,
+      "ctr": 0.1,
+      "position": 4.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-sociales/",
+      "impressions": 9,
+      "clicks": 1,
+      "ctr": 0.1111111111111111,
+      "position": 5.6
+    },
+    {
+      "path": "/subvenciones-asociaciones-melilla-cultura/",
+      "impressions": 5,
+      "clicks": 1,
+      "ctr": 0.2,
+      "position": 6.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-region-de-murcia-nominativas/",
+      "impressions": 13,
+      "clicks": 1,
+      "ctr": 0.07692307692307693,
+      "position": 7.2
+    },
+    {
+      "path": "/subvenciones-asociaciones-valencia-cultura/",
+      "impressions": 5,
+      "clicks": 1,
+      "ctr": 0.2,
+      "position": 4.6
+    },
+    {
+      "path": "/subvenciones-asociaciones-valladolid-cultura/",
+      "impressions": 26,
+      "clicks": 1,
+      "ctr": 0.038461538461538464,
+      "position": 19.3
+    },
+    {
+      "path": "/subvenciones-autonomos-canarias-sector_primario/",
+      "impressions": 11,
+      "clicks": 1,
+      "ctr": 0.09090909090909091,
+      "position": 6.3
+    },
+    {
+      "path": "/subvenciones-autonomos-espana-empleo/",
+      "impressions": 8,
+      "clicks": 1,
+      "ctr": 0.125,
+      "position": 11.3
+    },
+    {
+      "path": "/subvenciones-autonomos-la-palma-cultura/",
+      "impressions": 7,
+      "clicks": 1,
+      "ctr": 0.14285714285714285,
+      "position": 4
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-emprendimiento/",
+      "impressions": 26,
+      "clicks": 1,
+      "ctr": 0.038461538461538464,
+      "position": 8.6
+    },
+    {
+      "path": "/subvenciones-autonomos-region-de-murcia-cultura/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 0.5,
+      "position": 5.5
+    },
+    {
+      "path": "/subvenciones-mallorca-particulares-formacion/",
+      "impressions": 14,
+      "clicks": 1,
+      "ctr": 0.07142857142857142,
+      "position": 11.4
+    },
+    {
+      "path": "/",
+      "impressions": 25,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.7
+    },
+    {
+      "path": "/aviso-legal/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/contacto/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.8
+    },
+    {
+      "path": "/estadisticas/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/fuentes/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "path": "/metodologia/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.5
+    },
+    {
+      "path": "/politica-cookies/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/politica-privacidad/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "path": "/preguntas-frecuentes/",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "path": "/sobre-nosotros/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.8
+    },
+    {
+      "path": "/subvenciones-alava-asociaciones-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.7
+    },
+    {
+      "path": "/subvenciones-alava-autonomos-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 22
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-cultura/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "path": "/subvenciones-alicante-particulares-formacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 28.5
+    },
+    {
+      "path": "/subvenciones-almeria-autonomos-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 40,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 24.1
+    },
+    {
+      "path": "/subvenciones-andalucia-asociaciones-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.3
+    },
+    {
+      "path": "/subvenciones-andalucia-autonomos-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "path": "/subvenciones-andalucia-autonomos-urgencias/",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.1
+    },
+    {
+      "path": "/subvenciones-andalucia-empresa-sostenibilidad/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 40
+    },
+    {
+      "path": "/subvenciones-andalucia-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-educacion_y_becas/",
+      "impressions": 75,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 78.4
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-familias/",
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 82.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-salud/",
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 76.2
+    },
+    {
+      "path": "/subvenciones-asociaciones-badajoz-sociales/",
+      "impressions": 51,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 56.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-canarias-deportes/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-cordoba-deportes/",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.2
+    },
+    {
+      "path": "/subvenciones-asociaciones-espana-asuntos_sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-asociaciones-espana-formacion/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-cultura/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.1
+    },
+    {
+      "path": "/subvenciones-asociaciones-galicia-turismo/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "path": "/subvenciones-asociaciones-lleida-urgencias/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 17.5
+    },
+    {
+      "path": "/subvenciones-asociaciones-segovia-sociales/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.3
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.3
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-deportes/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.7
+    },
+    {
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20.5
+    },
+    {
+      "path": "/subvenciones-asociaciones-valencia-asociacionismo/",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.8
+    },
+    {
+      "path": "/subvenciones-asociaciones-valladolid-deportes/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-autonomos-avila-urgencias/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 72.5
+    },
+    {
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.7
+    },
+    {
+      "path": "/subvenciones-autonomos-canarias-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "path": "/subvenciones-autonomos-canarias-investigacion_y_ciencia/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.3
+    },
+    {
+      "path": "/subvenciones-autonomos-cantabria-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "path": "/subvenciones-autonomos-cantabria-sector_primario/",
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31.5
+    },
+    {
+      "path": "/subvenciones-autonomos-castilla-y-leon-sector_primario/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-autonoma-de-ceuta-empleo/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.8
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-real-comercio/",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 22.6
+    },
+    {
+      "path": "/subvenciones-autonomos-ciudad-real-empleo/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.8
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-comercio/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.9
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-urgencias/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "path": "/subvenciones-autonomos-comunidad-foral-de-navarra-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "path": "/subvenciones-autonomos-el-hierro-sector_primario/",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 22.8
+    },
+    {
+      "path": "/subvenciones-autonomos-gran-canaria-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "path": "/subvenciones-autonomos-la-palma-sector_primario/",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-cultura/",
+      "impressions": 27,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 25.6
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-deportes/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "path": "/subvenciones-autonomos-malaga-investigacion_y_ciencia/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-autonomos-mallorca-comercio/",
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.6
+    },
+    {
+      "path": "/subvenciones-autonomos-menorca-sector_primario/",
+      "impressions": 36,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 50.4
+    },
+    {
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 65
+    },
+    {
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 85.5
+    },
+    {
+      "path": "/subvenciones-autonomos-navarra-emprendimiento/",
+      "impressions": 33,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 37.7
+    },
+    {
+      "path": "/subvenciones-autonomos-pais-vasco-cultura/",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.2
+    },
+    {
+      "path": "/subvenciones-autonomos-pais-vasco-investigacion_y_ciencia/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "path": "/subvenciones-autonomos-region-de-murcia-sector_primario/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.3
+    },
+    {
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 67,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 58.8
+    },
+    {
+      "path": "/subvenciones-autonomos-teruel-sector_primario/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 52
+    },
+    {
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 90,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 42.6
+    },
+    {
+      "path": "/subvenciones-autonomos-valencia-empleo/",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 82.9
+    },
+    {
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 134,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 42.8
+    },
+    {
+      "path": "/subvenciones-autonomos-zamora-urgencias/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-deportes/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-castellon-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "path": "/subvenciones-castilla-la-mancha-empresa-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "path": "/subvenciones-eivissa-y-formentera-particulares-sociales/",
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "path": "/subvenciones-empresa-espana-investigacion_y_ciencia/",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "path": "/subvenciones-empresa-extremadura-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 65.3
+    },
+    {
+      "path": "/subvenciones-empresa-galicia-empleo/",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.8
+    },
+    {
+      "path": "/subvenciones-empresa-galicia-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "path": "/subvenciones-empresa-region-de-murcia-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 43.3
+    },
+    {
+      "path": "/subvenciones-empresa-region-de-murcia-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "path": "/subvenciones-illes-balears-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "path": "/subvenciones-particulares-toledo-educacion_y_becas/",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
+      "path": "/subvenciones-particulares-valencia-comercio/",
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 48.3
+    },
+    {
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 27,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    }
+  ],
+  "queries": [
+    {
+      "query": "ayuda autonomos navarra",
+      "path": "/subvenciones-autonomos-navarra-emprendimiento/",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4
+    },
+    {
+      "query": "beca manuela solís 26 27",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 1,
+      "position": 2
+    },
+    {
+      "query": "activa tu comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 37.8
+    },
+    {
+      "query": "agricultura canarias",
+      "path": "/subvenciones-autonomos-canarias-sector_primario/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 14
+    },
+    {
+      "query": "ajuda tarragona",
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 18,
+      "clicks": 0,
+      "position": 33.3
+    },
+    {
+      "query": "ajudes obra social",
+      "path": "/subvenciones-barcelona-empresa-sociales/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 56.7
+    },
+    {
+      "query": "alternativas abiertas",
+      "path": "/subvenciones-asociaciones-valencia-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "query": "andalucia, cordoba",
+      "path": "/subvenciones-asociaciones-cordoba-deportes/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "query": "asociación cultural",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11
+    },
+    {
+      "query": "autonomos sector primario",
+      "path": "/subvenciones-andalucia-autonomos-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "query": "autonomos sector primario",
+      "path": "/subvenciones-autonomos-region-de-murcia-sector_primario/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5
+    },
+    {
+      "query": "ayuda a comercios de valencia",
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 55.5
+    },
+    {
+      "query": "ayuda al empresario alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 78.5
+    },
+    {
+      "query": "ayuda asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 43.3
+    },
+    {
+      "query": "ayuda asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 43.5
+    },
+    {
+      "query": "ayuda autónomos",
+      "path": "/subvenciones-autonomos-ciudad-real-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "ayuda eventos",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "ayuda prevencion enfermedades",
+      "path": "/subvenciones-asociaciones-canarias-salud/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 50
+    },
+    {
+      "query": "ayuda tarragona",
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 15,
+      "clicks": 0,
+      "position": 52.7
+    },
+    {
+      "query": "ayudas asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 23.7
+    },
+    {
+      "query": "ayudas asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 34,
+      "clicks": 0,
+      "position": 36
+    },
+    {
+      "query": "ayudas autonomos murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 67
+    },
+    {
+      "query": "ayudas autonomos navarra",
+      "path": "/subvenciones-autonomos-navarra-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 47
+    },
+    {
+      "query": "ayudas autónomos murcia",
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 79
+    },
+    {
+      "query": "ayudas autónomos murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 70.8
+    },
+    {
+      "query": "ayudas autónomos navarra",
+      "path": "/subvenciones-autonomos-navarra-emprendimiento/",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 56.1
+    },
+    {
+      "query": "ayudas comunidad de madrid empleo",
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11.3
+    },
+    {
+      "query": "ayudas digitales burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 94
+    },
+    {
+      "query": "ayudas digitales empresas zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 17,
+      "clicks": 0,
+      "position": 73.1
+    },
+    {
+      "query": "ayudas digitales pymes burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 83
+    },
+    {
+      "query": "ayudas digitales pymes salamanca",
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 46
+    },
+    {
+      "query": "ayudas digitales pymes zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 23,
+      "clicks": 0,
+      "position": 62.9
+    },
+    {
+      "query": "ayudas digitales zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 22,
+      "clicks": 0,
+      "position": 66.9
+    },
+    {
+      "query": "ayudas digitalización empresas burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 90.5
+    },
+    {
+      "query": "ayudas digitalización empresas zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 19,
+      "clicks": 0,
+      "position": 71
+    },
+    {
+      "query": "ayudas digitalización pymes burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 80.3
+    },
+    {
+      "query": "ayudas digitalización pymes salamanca",
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 56
+    },
+    {
+      "query": "ayudas digitalización pymes zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 23,
+      "clicks": 0,
+      "position": 63.9
+    },
+    {
+      "query": "ayudas directas comercio local gestión",
+      "path": "/subvenciones-autonomos-comunidad-de-madrid-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29
+    },
+    {
+      "query": "ayudas directas comercio local gestión",
+      "path": "/subvenciones-autonomos-mallorca-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 30
+    },
+    {
+      "query": "ayudas empresas burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 77.5
+    },
+    {
+      "query": "ayudas empresas león",
+      "path": "/subvenciones-autonomos-leon-emprendimiento/",
+      "impressions": 8,
+      "clicks": 0,
+      "position": 65.3
+    },
+    {
+      "query": "ayudas empresas malaga",
+      "path": "/subvenciones-autonomos-malaga-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 58
+    },
+    {
+      "query": "ayudas empresas salamanca",
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 74.8
+    },
+    {
+      "query": "ayudas empresas valencia",
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 71
+    },
+    {
+      "query": "ayudas empresas zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 31,
+      "clicks": 0,
+      "position": 37.6
+    },
+    {
+      "query": "ayudas empresas ávila",
+      "path": "/subvenciones-autonomos-avila-urgencias/",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 73.2
+    },
+    {
+      "query": "ayudas info",
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 47.3
+    },
+    {
+      "query": "ayudas info",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 52
+    },
+    {
+      "query": "ayudas info murcia",
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 6,
+      "clicks": 0,
+      "position": 76.3
+    },
+    {
+      "query": "ayudas info murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 80.7
+    },
+    {
+      "query": "ayudas para asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 31.9
+    },
+    {
+      "query": "ayudas para asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 42.6
+    },
+    {
+      "query": "ayudas proyectos sociales 2020",
+      "path": "/subvenciones-asociaciones-badajoz-sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 53
+    },
+    {
+      "query": "ayudas pymes avila",
+      "path": "/subvenciones-autonomos-avila-urgencias/",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 65
+    },
+    {
+      "query": "ayudas pymes burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 70.7
+    },
+    {
+      "query": "ayudas pymes leon",
+      "path": "/subvenciones-autonomos-leon-emprendimiento/",
+      "impressions": 8,
+      "clicks": 0,
+      "position": 70.4
+    },
+    {
+      "query": "ayudas pymes salamanca",
+      "path": "/subvenciones-autonomos-salamanca-comercio/",
+      "impressions": 24,
+      "clicks": 0,
+      "position": 56.3
+    },
+    {
+      "query": "ayudas pymes zamora",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 54.3
+    },
+    {
+      "query": "ayudas página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-educacion_y_becas/",
+      "impressions": 100,
+      "clicks": 0,
+      "position": 58.5
+    },
+    {
+      "query": "ayudas página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-familias/",
+      "impressions": 47,
+      "clicks": 0,
+      "position": 56.7
+    },
+    {
+      "query": "ayudas página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-salud/",
+      "impressions": 38,
+      "clicks": 0,
+      "position": 48.5
+    },
+    {
+      "query": "ayudas página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-sociales/",
+      "impressions": 72,
+      "clicks": 0,
+      "position": 45.6
+    },
+    {
+      "query": "ayudas tecnicas burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 48
+    },
+    {
+      "query": "ayudas y subvenciones",
+      "path": "/subvenciones-autonomos-mallorca-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "query": "ayudas y subvenciones para asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 26
+    },
+    {
+      "query": "ayudas y subvenciones para asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 48
+    },
+    {
+      "query": "ayudas y subvenciones para autónomos en canarias",
+      "path": "/subvenciones-autonomos-canarias-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 77.3
+    },
+    {
+      "query": "ayudas y subvenciones para autónomos en canarias",
+      "path": "/subvenciones-autonomos-espana-empleo/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 89
+    },
+    {
+      "query": "beca manuela solis",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "query": "beca manuela solis 25-26",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 39
+    },
+    {
+      "query": "beca manuela solis 26-27",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13.5
+    },
+    {
+      "query": "becas abiertas",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "becas castellon",
+      "path": "/subvenciones-castellon-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29
+    },
+    {
+      "query": "becas comunidad valenciana",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11
+    },
+    {
+      "query": "becas guarderia teruel",
+      "path": "/subvenciones-autonomos-teruel-sector_primario/",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 61.8
+    },
+    {
+      "query": "becas manuela solís 2026 2027",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "query": "becas toledo",
+      "path": "/subvenciones-particulares-toledo-educacion_y_becas/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "bono comercio 2025",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 89
+    },
+    {
+      "query": "bono comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 14,
+      "clicks": 0,
+      "position": 23
+    },
+    {
+      "query": "bono comercio alicante establecimientos adheridos",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 18
+    },
+    {
+      "query": "bono comercio dana 2025",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 75
+    },
+    {
+      "query": "bono comercio local",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 82
+    },
+    {
+      "query": "bono consumo 2025",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 60
+    },
+    {
+      "query": "bono consumo alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 85
+    },
+    {
+      "query": "bono cultural alicante",
+      "path": "/subvenciones-alicante-particulares-cultura/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 60
+    },
+    {
+      "query": "bono de comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 27
+    },
+    {
+      "query": "bonos al consumo",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "query": "bonos ayuntamiento",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 92
+    },
+    {
+      "query": "bonos comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29
+    },
+    {
+      "query": "bonos consumo",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 83
+    },
+    {
+      "query": "campañas para financiar proyectos en murcia",
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 89.6
+    },
+    {
+      "query": "campañas para financiar proyectos en murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 6,
+      "clicks": 0,
+      "position": 93.2
+    },
+    {
+      "query": "cas lluis companys",
+      "path": "/subvenciones-barcelona-empresa-sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 34
+    },
+    {
+      "query": "ceuta",
+      "path": "/subvenciones-autonomos-ciudad-autonoma-de-ceuta-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "query": "comercios adheridos bono consumo",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 74
+    },
+    {
+      "query": "comprar bono consumo finestrat 2026",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "query": "comprar bonos alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 25.3
+    },
+    {
+      "query": "comprar bonos comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 27
+    },
+    {
+      "query": "comprar bonos consumo",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 89
+    },
+    {
+      "query": "convocatoria nacional",
+      "path": "/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 36.5
+    },
+    {
+      "query": "convocatorias nacionales",
+      "path": "/estadisticas/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 33.5
+    },
+    {
+      "query": "convocatorias nacionales",
+      "path": "/sobre-nosotros/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 24.5
+    },
+    {
+      "query": "convocatorias subvenciones formación 2026",
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 18
+    },
+    {
+      "query": "cuantas ayudas hay en españa",
+      "path": "/estadisticas/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "culturales",
+      "path": "/subvenciones-asociaciones-galicia-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "query": "drac de bellvei",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 57
+    },
+    {
+      "query": "efeso valencia",
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 9.7
+    },
+    {
+      "query": "el hierro",
+      "path": "/subvenciones-autonomos-el-hierro-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 38
+    },
+    {
+      "query": "els poblets",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "query": "empleo infantil valencia",
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 42
+    },
+    {
+      "query": "emprender",
+      "path": "/subvenciones-autonomos-malaga-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10
+    },
+    {
+      "query": "empresa",
+      "path": "/subvenciones-autonomos-gran-canaria-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "en burgos",
+      "path": "/subvenciones-autonomos-burgos-pueblo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    },
+    {
+      "query": "en español",
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "query": "en lleida",
+      "path": "/subvenciones-asociaciones-lleida-urgencias/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "facpyme comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 44
+    },
+    {
+      "query": "faxpg",
+      "path": "/subvenciones-asociaciones-galicia-sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 30
+    },
+    {
+      "query": "federación comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 13,
+      "clicks": 0,
+      "position": 35.1
+    },
+    {
+      "query": "fuera de la isla",
+      "path": "/subvenciones-mallorca-particulares-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7
+    },
+    {
+      "query": "gestión de subvenciones y proyectos tarragona",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 67
+    },
+    {
+      "query": "gestión de subvenciones y proyectos tarragona",
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 75.2
+    },
+    {
+      "query": "gestión de subvenciones y proyectos tarragona",
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 76.5
+    },
+    {
+      "query": "grado",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "query": "hoy",
+      "path": "/subvenciones-barcelona-empresa-sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2
+    },
+    {
+      "query": "incentivos empresariales málaga",
+      "path": "/subvenciones-autonomos-malaga-emprendimiento/",
+      "impressions": 13,
+      "clicks": 0,
+      "position": 35.4
+    },
+    {
+      "query": "incentivos formentera",
+      "path": "/subvenciones-eivissa-y-formentera-particulares-sociales/",
+      "impressions": 18,
+      "clicks": 0,
+      "position": 58.9
+    },
+    {
+      "query": "info murcia ayudas",
+      "path": "/subvenciones-autonomos-murcia-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 71
+    },
+    {
+      "query": "las activas",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "query": "orden 46/2026 de 7 de abril de la consejería de economía empresas y empleo",
+      "path": "/subvenciones-castilla-la-mancha-empresa-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 20
+    },
+    {
+      "query": "para canarias",
+      "path": "/subvenciones-asociaciones-canarias-salud/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4
+    },
+    {
+      "query": "pedir bono comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 24
+    },
+    {
+      "query": "portal arias es",
+      "path": "/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 85
+    },
+    {
+      "query": "portal de convocatorias",
+      "path": "/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "portal de convocatorias",
+      "path": "/contacto/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    },
+    {
+      "query": "programa asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 81.1
+    },
+    {
+      "query": "próximas convocatorias",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9
+    },
+    {
+      "query": "pyme",
+      "path": "/subvenciones-autonomos-gran-canaria-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "query": "pymes murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 6,
+      "clicks": 0,
+      "position": 71.7
+    },
+    {
+      "query": "requisitos para pedir subvenciones de formación",
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 8,
+      "clicks": 0,
+      "position": 16
+    },
+    {
+      "query": "salou",
+      "path": "/subvenciones-asociaciones-tarragona-jovenes/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 57
+    },
+    {
+      "query": "sarral",
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14
+    },
+    {
+      "query": "subvencion asociacion",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 33
+    },
+    {
+      "query": "subvencion asociacion",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 38
+    },
+    {
+      "query": "subvenciones",
+      "path": "/subvenciones-autonomos-malaga-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6
+    },
+    {
+      "query": "subvenciones agricolas 2026",
+      "path": "/subvenciones-autonomos-castilla-y-leon-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "subvenciones almeria",
+      "path": "/subvenciones-almeria-autonomos-patrimonio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 43
+    },
+    {
+      "query": "subvenciones asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 21,
+      "clicks": 0,
+      "position": 19.2
+    },
+    {
+      "query": "subvenciones asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 49,
+      "clicks": 0,
+      "position": 41.5
+    },
+    {
+      "query": "subvenciones asociaciones culturales",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11
+    },
+    {
+      "query": "subvenciones autonomos murcia",
+      "path": "/subvenciones-autonomos-murcia-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 62
+    },
+    {
+      "query": "subvenciones comercio",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 86
+    },
+    {
+      "query": "subvenciones comercio",
+      "path": "/subvenciones-autonomos-mallorca-comercio/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 40
+    },
+    {
+      "query": "subvenciones comercio",
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 89
+    },
+    {
+      "query": "subvenciones emprendedores cantabria",
+      "path": "/subvenciones-autonomos-cantabria-emprendimiento/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 57.5
+    },
+    {
+      "query": "subvenciones en almeria",
+      "path": "/subvenciones-almeria-autonomos-patrimonio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 63
+    },
+    {
+      "query": "subvenciones en menorca",
+      "path": "/subvenciones-autonomos-menorca-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 50
+    },
+    {
+      "query": "subvenciones extremadura",
+      "path": "/subvenciones-empresa-extremadura-formacion/",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 67.1
+    },
+    {
+      "query": "subvenciones gobierno de canarias para autonomos",
+      "path": "/subvenciones-autonomos-canarias-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 80.5
+    },
+    {
+      "query": "subvenciones menorca",
+      "path": "/subvenciones-autonomos-menorca-sector_primario/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 64
+    },
+    {
+      "query": "subvenciones murcia",
+      "path": "/subvenciones-empresa-region-de-murcia-formacion/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 76
+    },
+    {
+      "query": "subvenciones para asociaciones",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 10,
+      "clicks": 0,
+      "position": 15
+    },
+    {
+      "query": "subvenciones para asociaciones",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 45
+    },
+    {
+      "query": "subvenciones para asociaciones sin ánimo de lucro",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 5,
+      "clicks": 0,
+      "position": 57
+    },
+    {
+      "query": "subvenciones para asociaciones sin ánimo de lucro",
+      "path": "/subvenciones-asociaciones-espana-cultura/",
+      "impressions": 6,
+      "clicks": 0,
+      "position": 61
+    },
+    {
+      "query": "subvenciones para clubes deportivos galicia",
+      "path": "/subvenciones-asociaciones-galicia-deportes/",
+      "impressions": 4,
+      "clicks": 0,
+      "position": 35
+    },
+    {
+      "query": "subvenciones para clubes deportivos galicia",
+      "path": "/subvenciones-asociaciones-pontevedra-deportes/",
+      "impressions": 5,
+      "clicks": 0,
+      "position": 47
+    },
+    {
+      "query": "subvenciones para empresas y autónomos en cabezón de la sal",
+      "path": "/subvenciones-autonomos-cantabria-emprendimiento/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 25
+    },
+    {
+      "query": "subvenciones para empresas y autónomos en cabezón de la sal",
+      "path": "/subvenciones-autonomos-cantabria-sector_primario/",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 34.8
+    },
+    {
+      "query": "subvenciones para empresas y autónomos en cantabria",
+      "path": "/subvenciones-autonomos-cantabria-emprendimiento/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 62
+    },
+    {
+      "query": "subvenciones página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-educacion_y_becas/",
+      "impressions": 57,
+      "clicks": 0,
+      "position": 62.6
+    },
+    {
+      "query": "subvenciones página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-familias/",
+      "impressions": 27,
+      "clicks": 0,
+      "position": 50.4
+    },
+    {
+      "query": "subvenciones página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-salud/",
+      "impressions": 17,
+      "clicks": 0,
+      "position": 77.2
+    },
+    {
+      "query": "subvenciones página web badajoz",
+      "path": "/subvenciones-asociaciones-badajoz-sociales/",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 38.1
+    },
+    {
+      "query": "subvenciones sostenibilidad empresarial",
+      "path": "/subvenciones-andalucia-empresa-sostenibilidad/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 62.5
+    },
+    {
+      "query": "subvenciones tarragona web",
+      "path": "/subvenciones-asociaciones-tarragona-cultura/",
+      "impressions": 37,
+      "clicks": 0,
+      "position": 12.5
+    },
+    {
+      "query": "subvenciones tarragona web",
+      "path": "/subvenciones-asociaciones-tarragona-deportes/",
+      "impressions": 9,
+      "clicks": 0,
+      "position": 22.9
+    },
+    {
+      "query": "subvenciones tarragona web",
+      "path": "/subvenciones-asociaciones-tarragona-jovenes/",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 35.7
+    },
+    {
+      "query": "subvenciones tarragona web",
+      "path": "/subvenciones-asociaciones-tarragona-sociales/",
+      "impressions": 29,
+      "clicks": 0,
+      "position": 39.7
+    },
+    {
+      "query": "subvenciones tarragona web",
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 12,
+      "clicks": 0,
+      "position": 35.9
+    },
+    {
+      "query": "subvencions empreses valència",
+      "path": "/subvenciones-autonomos-valencia-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 60
+    },
+    {
+      "query": "subvención autónomos canarias 2026",
+      "path": "/subvenciones-autonomos-canarias-empleo/",
+      "impressions": 2,
+      "clicks": 0,
+      "position": 63.5
+    },
+    {
+      "query": "suma y sigue zamora segunda convocatoria",
+      "path": "/subvenciones-autonomos-zamora-emprendimiento/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 35
+    },
+    {
+      "query": "tarragona",
+      "path": "/subvenciones-autonomos-tarragona-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "query": "tejido asociativo",
+      "path": "/subvenciones-andalucia-asociaciones-cultura/",
+      "impressions": 7,
+      "clicks": 0,
+      "position": 79.1
+    },
+    {
+      "query": "tejido asociativo",
+      "path": "/subvenciones-autonomos-malaga-cultura/",
+      "impressions": 16,
+      "clicks": 0,
+      "position": 77.9
+    },
+    {
+      "query": "trabajo para mayores de 60 años",
+      "path": "/subvenciones-castilla-la-mancha-empresa-empleo/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1
+    },
+    {
+      "query": "tramitación subvenciones centros educativos",
+      "path": "/subvenciones-particulares-valencia-formacion/",
+      "impressions": 3,
+      "clicks": 0,
+      "position": 29.3
+    },
+    {
+      "query": "valencia",
+      "path": "/subvenciones-comunidad-valenciana-particulares-educacion_y_becas/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5
+    },
+    {
+      "query": "web bono comercio alicante",
+      "path": "/subvenciones-alicante-particulares-comercio/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 30
+    },
+    {
+      "query": "y en 2024?",
+      "path": "/subvenciones-autonomos-region-de-murcia-sector_primario/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8
+    }
+  ]
+}
