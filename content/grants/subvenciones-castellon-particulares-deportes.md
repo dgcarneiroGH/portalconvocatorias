@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: deportes
 count: 4
 publication_date: 2026-09-14
-last_update_date: 2026-12-09
+last_update_date: 2026-12-10
 slug: subvenciones-castellon-particulares-deportes
 ---
 
