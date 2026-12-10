@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: cultura
 count: 2
 publication_date: 2026-09-21
-last_update_date: 2026-12-09
+last_update_date: 2026-12-10
 slug: subvenciones-almeria-autonomos-cultura
 ---
 
