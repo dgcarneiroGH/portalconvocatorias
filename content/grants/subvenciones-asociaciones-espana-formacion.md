@@ -1,19 +1,27 @@
 ---
-title: Ayudas para formacion en España para Asociaciones y ong
-description: "Recopilatorio de las 2 ayudas activas en España para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
-region: España
+title: Ayudas para formacion en Canarias para Asociaciones y ong
+description: "Recopilatorio de las 6 ayudas activas en Canarias para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
+region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: formacion
-count: 2
-publication_date: 2026-12-09
-last_update_date: 2026-12-09
+count: 6
+publication_date: 2026-12-10
+last_update_date: 2026-12-10
 slug: subvenciones-asociaciones-espana-formacion
 ---
 
-# Ayudas para formacion en España para Asociaciones y ong
+# Ayudas para formacion en Canarias para Asociaciones y ong
 
-Ayudas activas (2):
+Ayudas activas (6):
 
+- [PARTICIPACIÓN DE CCOO PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920435) (CONSEJERÍA DE TURISMO Y EMPLEO)
+  - notion_id: 43183f94-7b2c-81c4-8585-fc4fd979680a | Budget: 100.000 € | Reception: 20/07/2026 | Start: 04/06/2026 | End: 31/12/2026
+- [PARTICIPACIÓN DE CEOE PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924385) (CONSEJERÍA DE TURISMO Y EMPLEO)
+  - notion_id: 43183f94-7b2c-8180-83c4-cb37f286f04e | Budget: 100.000 € | Reception: 10/08/2026 | Start: 19/06/2026 | End: 31/12/2026
+- [PARTCIPACIÓN DE UGT PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924621) (CONSEJERÍA DE TURISMO Y EMPLEO)
+  - notion_id: 43183f94-7b2c-8171-b97d-df84cc6f0b4a | Budget: 100.000 € | Reception: 11/08/2026 | Start: 19/06/2026 | End: 31/12/2026
+- [PARTICIPACIÓN DE CCE PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA, 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924622) (CONSEJERÍA DE TURISMO Y EMPLEO)
+  - notion_id: 43183f94-7b2c-81fb-9848-d8bd3a4b33a0 | Budget: 100.000 € | Reception: 11/08/2026 | Start: 10/07/2026 | End: 31/12/2026
 - [CONVENIO FUNDACIÓN SECRETARIADO GITANO: FORMACIÓN Y CAPACITACIÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918978)
   - Description: Este convenio busca facilitar la inclusión sociolaboral de la población gitana en Zaragoza, mediante el desarrollo de un proyecto que mejora su presencia en el mercado laboral y sus competencias profesionales durante el año 2026.
   - Requirements: Dirigido a personas de etnia gitana; Ubicación: Ciudad de Zaragoza; Población general de la zona también es beneficiaria
