@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: cultura
 count: 9
 publication_date: 2026-12-06
-last_update_date: 2026-12-09
+last_update_date: 2026-12-10
 slug: subvenciones-autonomos-espana-cultura
 ---
 
