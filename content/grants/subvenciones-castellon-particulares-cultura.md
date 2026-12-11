@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: cultura
 count: 1
 publication_date: 2026-09-14
-last_update_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-castellon-particulares-cultura
 ---
 
