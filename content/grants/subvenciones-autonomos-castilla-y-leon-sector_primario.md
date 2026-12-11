@@ -1,23 +1,19 @@
 ---
 title: Ayudas para sector primario en Castilla y león para Pyme y autónomos
-description: "Recopilatorio de las 10 ayudas activas en Castilla y león para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 9 ayudas activas en Castilla y león para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
 region: Castilla y león
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
-count: 10
+count: 9
 publication_date: 2026-09-05
-last_update_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-autonomos-castilla-y-leon-sector_primario
 ---
 
 # Ayudas para sector_primario en Castilla y león para Pyme y autónomos
 
-Ayudas activas (10):
+Ayudas activas (9):
 
-- [ORDEN DE 21 DE SEPTIEMBRE DE 2026, DE LA CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL, POR LA QUE SE CONVOCAN PARA 2027 AYUDAS PARA LAS ACTIVIDADES DE PROMOCIÓN Y COMUNICACIÓN DE PRODUCTOS VINÍCOLAS EN MERCADOS DE TERCEROS PAÍSES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930742) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL)
-  - Description: Este programa de ayudas financia actividades de promoción y comunicación de productos vinícolas españoles en mercados de terceros países, con el objetivo de modernizar las empresas del sector, mejorar su competitividad y potenciar la venta del vino, todo ello en el marco del Plan Estratégico Nacional de la Política Agrícola Común (PAC) 2023-2027.
-  - Requirements: Empresas del sector vitivinícola en España; Participación en la Intervención Sectorial Vitivinícola (ISV); Focalización en la promoción en terceros países
-  - notion_id: 42683f94-7b2c-81b2-aff9-e55eda7c1a37 | Budget: 0 € | Reception: 21/09/2026 | Start: 24/09/2026 | End: 09/12/2026
 - [ACUERDO DE 5 DE NOVIEMBRE DE 2026 DE LA JUNTA DE CASTILLA Y LEÓN, POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE A LOS TITULARES DE EXPLOTACIONES AVÍCOLAS AFECTADAS POR LA ENFERMEDAD DE NEWCASTLE EN CASTILLA Y LEÓN DURANTE EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941349) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL)
   - Description: La subvención tiene como objetivo conceder ayudas directas a los titulares de explotaciones avícolas afectadas por la enfermedad de Newcastle en Castilla y León durante el año 2026, buscando prevenir la propagación de esta enfermedad y garantizar la sanidad animal.
   - Requirements: Titulares de explotaciones avícolas; Ubicación en Castilla y León; Afectados por la enfermedad de Newcastle
