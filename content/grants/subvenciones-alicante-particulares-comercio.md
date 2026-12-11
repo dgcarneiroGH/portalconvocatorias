@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: comercio
 count: 2
 publication_date: 2026-09-06
-last_update_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-alicante-particulares-comercio
 ---
 
