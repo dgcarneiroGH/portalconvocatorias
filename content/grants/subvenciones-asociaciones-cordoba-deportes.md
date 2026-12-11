@@ -1,19 +1,141 @@
 ---
 title: Ayudas para deportes en Córdoba para Asociaciones y ong
-description: "Recopilatorio de las 36 ayudas activas en Córdoba para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 66 ayudas activas en Córdoba para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Córdoba
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 36
-publication_date: 2026-12-10
-last_update_date: 2026-12-10
+count: 66
+publication_date: 2026-12-11
+last_update_date: 2026-12-11
 slug: subvenciones-asociaciones-cordoba-deportes
 ---
 
 # Ayudas para deportes en Córdoba para Asociaciones y ong
 
-Ayudas activas (36):
+Ayudas activas (66):
 
+- [CONVENIO CON LA ASOCIACIÓN ASTUCE SPAIN PARA LA EJECUCIÓN DEL PROYECTO III CARRERA SOLIDARIA EL CEREBRO NO ES GRIS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941297) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención nominativa dirigida a la Asociación Astuce Spain para financiar la ejecución del proyecto III Carrera Solidaria El Cerebro No es Gris.
+  - Requirements: Ser la Asociación Astuce Spain; Estar al corriente de las obligaciones con la Diputación de Córdoba; No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8142-8f77-fe177e652761 | Budget: 3000 € | Reception: 11/11/2026
+- [CONVENIO CON LA SECCIÓN DEPORTIVA DEL CLUB DE CAMPO Y DEPORTIVO DE CORDOBA S.A. PARA LA EJECUCIÓN DEL PROYECTO XXVIII OPEN CIUDAD DE CÓRDOBA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941653) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Esta convocatoria financia la ejecución del proyecto XXVIII Open Ciudad de Córdoba. Va dirigida a la Sección Deportiva del Club de Campo y Deportivo de Córdoba.
+  - Requirements: Estar al corriente de las obligaciones con la Corporación Provincial.; Estar al corriente en el pago de obligaciones por reintegro de subvenciones.; No estar incurso en las prohibiciones del artículo 13 de la Ley 38/2003.
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81b0-a270-d1fa42f84bce | Budget: 3000 € | Reception: 12/11/2026
+- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DEL AYUNTAMIENTO DE POZOBLANCO DE 16/09/2026 POR LA QUE SE CONCEDE SUBVENCIÓN NOMINATIVA
+PARA "CLUB PROMESAS BALONCESTO"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942368) (AYUNTAMIENTO DE POZOBLANCO)
+  - Description: Esta subvención nominativa del Ayuntamiento de Pozoblanco financia el desarrollo del programa anual de actividades deportivas propias del Club Promesas de Baloncesto Pozoblanco durante el ejercicio 2026.
+  - Requirements: Dirigido exclusivamente al Club Promesas de Baloncesto Pozoblanco; No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones; Estar al corriente en las obligaciones tributarias y con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8177-8daf-d19632b17d6d | Budget: 7500 € | Reception: 16/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO CON EL CLUB DEPORTIVO CICLOS CABELLO PARA LA EJECUCIÓN DEL PROYECTO XXI MTB GUZMÁN EL BUENO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942654) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Convenio de colaboración de la Diputación Provincial de Córdoba dirigido al Club Deportivo Ciclos Cabello. Financia la ejecución del proyecto deportivo XXI MTB Guzmán el Bueno 2026.
+  - Requirements: Dirigido específicamente al Club Deportivo Ciclos Cabello; Estar al corriente de las obligaciones con la Corporación provincial y por reintegro de subvenciones; Haber cumplido los requisitos administrativos por subvenciones concedidas con anterioridad; Comunicar otras ayudas solicitadas u obtenidas para la misma actividad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81e2-92aa-e2c3a841e3d0 | Budget: 15.000 € | Reception: 17/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO PEÑA MOTOCICLISTA ALMODÓVAR PARA LA EJECUCIÓN DEL PROYECTO 43º MOTOCROSS DE ALMODÓVAR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942659) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención nominativa de la Diputación Provincial de Córdoba destinada al Club Deportivo Peña Motociclista Almodóvar para financiar la ejecución del proyecto deportivo 43º Motocross de Almodóvar.
+  - Requirements: Ser el Club Deportivo Peña Motociclista Almodóvar; Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba; Haber cumplido los requisitos administrativos por subvenciones concedidas con anterioridad; Comunicar la solicitud u obtención de otras ayudas para la misma actividad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8190-8f39-d27d2a2b3ab8 | Budget: 3000 € | Reception: 17/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO MÓDULO CERO PARA LA EJECUCIÓN DEL PROYECTO PROGRAMA DEPORTIVO EN CENTRO PENITENCIARIO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942662) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Financia el desarrollo del proyecto "Programa deportivo en centro penitenciario". Está dirigida de forma nominativa al Club Deportivo Módulo Cero.
+  - Requirements: Ser el Club Deportivo Módulo Cero; Estar al corriente en el pago de obligaciones con la Diputación Provincial de Córdoba; Comunicar en la solicitud otras ayudas obtenidas o solicitadas para la misma actividad; Haber cumplido los requisitos administrativos por subvenciones concedidas con anterioridad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81bc-87ae-c7c2d66d9065 | Budget: 3000 € | Reception: 17/11/2026
+- [CONVENIO CON SPORT CÓRDOBA LA SALLE, S.L.PARA LA EJECUCIÓN DEL PROYECTO VI SALLE HANDBALL CUP](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942669) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención nominativa de la Diputación Provincial de Córdoba dirigida a la entidad Sport Córdoba La Salle, S.L. para el desarrollo del proyecto deportivo VI Edición La Salle Cup Handball.
+  - Requirements: Ser la entidad Sport Córdoba La Salle S.L.; Estar al corriente de sus obligaciones con la Diputación Provincial de Córdoba; Estar al corriente en el pago de obligaciones por reintegro de subvenciones; Comunicar otras ayudas solicitadas u obtenidas para la misma actividad; Haber cumplido con los requisitos administrativos por subvenciones concedidas con anterioridad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8158-ae1a-f57a19a7616e | Budget: 3000 € | Reception: 17/11/2026
+- [CONVENIO CON EL AYUNTAMIENTO DE NUEVA CARTEYA PARA LA EJECUCIÓN DEL PROYECTO  X NOCHE BLANCA DEL DEPORTE DE NUEVA CARTEYA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942973) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención concedida mediante convenio de colaboración para la ejecución del proyecto X Noche blanca del deporte de Nueva Carteya. Va dirigida al Ayuntamiento de Nueva Carteya.
+  - Requirements: Ser el Ayuntamiento de Nueva Carteya; Estar al corriente en el pago de obligaciones por reintegro de subvenciones con la Corporación Provincial; Comunicar otras ayudas solicitadas u obtenidas para la misma actividad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-810a-883f-ce1ab945a28a | Budget: 4000 € | Reception: 18/11/2026
+- [CONVENIO CON EL AYUNTAMIENTO DE LA GRANJUELA PARA LA EJECUCIÓN DEL PROYECTO VI QUEDADA NOCTURNA MTB LA GRANJUELA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942987) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención destinada al Ayuntamiento de La Granjuela para financiar la ejecución del proyecto deportivo 'VI Quedada nocturna MTB La Granjuela'.
+  - Requirements: Ser el Ayuntamiento de La Granjuela; Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba; Comunicar las ayudas solicitadas u obtenidas para la misma actividad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8163-aa6e-c79413e57410 | Budget: 2234,89 € | Reception: 18/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO BALONMANO ARS PALMA DEL RÍO PARA LA EJECUCIÓN DEL PROYECTO INTERSECTOR Y CAMPEONATO NACIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942990) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención nominativa de la Diputación Provincial de Córdoba destinada al Club Deportivo ARS Club Palma del Río para financiar la ejecución y desarrollo del proyecto Intersector y campeonato nacional.
+  - Requirements: Ser el Club Deportivo ARS Club Palma del Río; Estar al corriente de las obligaciones con la Diputación Provincial de Córdoba; Estar al corriente en el pago de obligaciones por reintegro de subvenciones; Haber cumplido los requisitos administrativos por subvenciones concedidas con anterioridad
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8169-9b60-d6a36b10b17a | Budget: 37.000 € | Reception: 18/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO RENDIMIENTO BASE VOLEIBOL CÓRDOBA PARA LA EJECUCIÓN DEL PROYECTO XI CAMPUS DE VOLEIBOL CIUDAD DE CÓRDOBA - RAFA PASCUAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942992) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Financia la ejecución del proyecto XI Campus de Voleibol Ciudad de Córdoba - Rafa Pascual. Va dirigida al Club Deportivo Rendimiento Base Voleibol Córdoba mediante un convenio de colaboración.
+  - Requirements: Club Deportivo Rendimiento Base Voleibol Córdoba; Estar al corriente de obligaciones con la Corporación; Cumplir los requisitos de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-815c-918c-fbcb7d589dbd | Budget: 5000 € | Reception: 18/11/2026
+- [DECUMA: CONVENIO NOMINATIVO PARTICIPACIÓN. CIUDADANA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943185) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Esta convocatoria financia el proyecto "XXVIII Campeonato Regional de Dominó Ciudad de Palma del Río" organizado por la Asociación Club de Mayores DECUMA, mediante un convenio nominativo con la Diputación Provincial de Córdoba.
+  - Requirements: Asociacion Club de Mayores DECUMA; Estar al corriente de las obligaciones con la Corporación; Cumplir los requisitos de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81b7-8390-d7eeca54f057 | Budget: 2500 € | Reception: 19/11/2026 | Start: 01/06/2026
+- [CONVENIO CON EL CLUB DEPORTIVO CORDOBASKET PARA LA EJECUCIÓN DEL PROYECTO V TORNEO HORNACHUELOS NATURALEZA PROPIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943689) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81a8-9a0d-edd45529c2da | Budget: 3000 € | Reception: 20/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO CIUDAD DE LA RAMBLA FEMENINO PARA LA EJECUCIÓN DEL PROYECTO CIUDAD DE LA RAMBLA TEMPORADA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943691) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-812b-b88d-e1a2eb28f285 | Budget: 3000 € | Reception: 20/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO VILLA DEL RÍO FUTSAL PARA LA EJECUCIÓN DEL PROYECTO I MARATÓN DEL ARTE DE VILLA DEL RÍO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943696) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-817c-8334-fbc805ba6907 | Budget: 3000 € | Reception: 20/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO CORDOBASKET PARA LA EJECUCIÓN DEL PROYECTO PARTICIPACIÓN DEL EQUIPO FEMENINO DE BALONCESTO EN PRIMERA NACIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943700) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Financia la participación del equipo femenino de baloncesto en primera nacional para la temporada 2025/2026. Está dirigida al Club Deportivo Cordobasket.
+  - Requirements: Club Deportivo Cordobasket; Estar al corriente de obligaciones con la Diputación de Córdoba; Cumplir requisitos administrativos de subvenciones anteriores y la Ley 38/2003; No subcontratar con entidades o personas prohibidas por el artículo 13 de la Ley 38/2003; No subcontratar con miembros de los órganos de gobierno de la entidad sin autorización expresa
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81c3-9d21-cec755dbac83 | Budget: 5000 € | Reception: 20/11/2026
+- [CONVENIO CON LA FEDERACIÓN ANDALUZA DE BALONMANO PARA LA EJECUCIÓN DEL PROYECTO CAMPEONATO DE SELECCIONES INFANTIL PROMESAS DE ANDALUCÍA Y CADEBA BENJAMÍN DE BALONMANO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943706) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Financia la ejecución del proyecto Campeonato de selecciones infantil promesas de Andalucía y Cadeba Benjamín de Balonmano 2026, destinado a la Federación Andaluza de Balonmano.
+  - Requirements: Federación Andaluza de Balonmano; Estar al corriente de obligaciones con la Diputación de Córdoba; Cumplir con la Ley General de Subvenciones y su Reglamento; Comunicar otras ayudas obtenidas o solicitadas para la misma actividad; No subcontratar con entidades incursas en prohibiciones de la Ley 38/2003
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81a8-b0b7-ec29e916c215 | Budget: 10.000 € | Reception: 20/11/2026
+- [CONVENIO CON EL AYUNTAMIENTO DE ALMODÓVAR DEL RÍO PARA LA EJECUCIÓN DEL PROYECTO CAMPEONATO DE ESPAÑA CAMPO A TRAVÉS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943711) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Financia el desarrollo del proyecto Campeonato de España Campo a Través 2026 y está dirigido al Ayuntamiento de Almodóvar del Río.
+  - Requirements: Ayuntamiento de Almodóvar del Río; Estar al corriente de sus obligaciones con la Corporación; Cumplir con la Ley 38/2003 General de Subvenciones y su Reglamento; Comunicar otras ayudas obtenidas o solicitadas para la misma actividad; No subcontratar con personas o entidades prohibidas por el artículo 13 de la Ley 38/2003; No subcontratar con personas de los órganos de gobierno de la entidad beneficiaria salvo condiciones normales de mercado
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8194-b869-cf51f1696856 | Budget: 30.000 € | Reception: 20/11/2026
+- [CONVENIO CON EL AYUNTAMIENTO DE VILLANUEVA DEL REY PARA LA EJECUCIÓN DEL PROYECTO II MARATÓN DE FÚTBOL SALA VILLANUEVA DEL REY](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943715) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-818d-95ad-e3e6746909cd | Budget: 2000 € | Reception: 20/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO DE BALONCESTO 3 PUNTOS PARA LA EJECUCIÓN DEL PROYECTO TORNEO 3X3 ACADEMIA 3 PUNTOS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943908) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8123-966c-f713fdbd283f | Budget: 5000 € | Reception: 23/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO ATLETISMO DE HINOJOSA PARA LA EJECUCIÓN DEL PROYECTO V MEDIA MARATÓN CAMINO MOZÁRABE CIUDAD DE HINOJOSA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943921) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8131-a4d5-f7b51c096313 | Budget: 3000 € | Reception: 23/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO ADEBA PARA LA EJECUCIÓN DEL PROYECTO ADEBA 360º](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943969) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81da-84dc-e5ba78ddaac4 | Budget: 3000 € | Reception: 23/11/2026
+- [CONVENIO CON EL CLUB DEPORTIVO RAFAEL LOZANO PARA LA EJECUCIÓN DEL PROYECTO EL LEGADO 2026: BOXEO EDUCATIVO, IGUALDAD Y PROMOCIÓN DEL DEPORTE FEMENINO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943986) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8199-b765-f8fdccf56477 | Budget: 2500 € | Reception: 23/11/2026
+- [SUBVENCION EN REGIMEN DE CONCURRENCIA COMPETITIVA DE LOS PREMIOS PARA LOS PARTICIPANTES MEJOR CLASIFICADOS EN LA 40 MEDIA MARATON DE CORDOBA AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944201) (INSTITUTO MUNICIPAL DE DEPORTES DE CÓRDOBA (IMDECO))
+  - notion_id: 43283f94-7b2c-81cb-b54a-fad48a692a96 | Budget: 18.420 € | Reception: 24/11/2026
+- [CONVENIO DE COLABORACIÓN CON LA FEDERACIÓN ANDALUZA DE BALONCESTO, PARA EL DESARROLLO DEL PROYECTO “NOSOTRAS”.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945924) (AYUNTAMIENTO DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-810e-a3bf-d4abd1a31e49 | Budget: 5000 € | Reception: 01/12/2026 | Start: 23/11/2026 | End: 24/12/2026
+- [CONVENIO CON EL CLUB DEPORTIVO CÓRDOBA CLUB BALONCESTO 2022 PARA LA EJECUCIÓN DEL PROYECTO COTO CÓRDOBA TEMPORADA 2025/26](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946966) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8190-bb1a-ef26d707f4be | Budget: 75.000 € | Reception: 04/12/2026
+- [CONVENIO CON EL AYUNTAMIENTO DE AÑORA PARA LA EJECUCIÓN DEL PROYECTO XI MARCHA CICLOTURISTA AÑORA BIKE WEEKEND 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947297) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-816e-aba6-c8a86fcf4456 | Budget: 5000 € | Reception: 09/12/2026
+- [CONVENIO CON LA MANCOMUNIDAD DE MUNICIPIO VALLE DEL GUADIATO PARA LA EJECUCIÓN DEL PROYECTO XXVI MEDIA MARATÓN BELMEZ - ESPIEL / IV MARATÓN ROMPEPIERNAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947300) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81cd-965f-e1be46f4b0bc | Budget: 5000 € | Reception: 09/12/2026
+- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DEL AYUNTAMIENTO DE POZOBLANCO DE 03/11//2026 POR LA QUE SE CONCEDE SUBVENCIÓN NOMINATIVA
+PARA "PEÑA CICLISTA SAN BARTOLOMÉ"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947340) (AYUNTAMIENTO DE POZOBLANCO)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-812e-87f9-ffe458370a11 | Budget: 6000 € | Reception: 09/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DEL AYUNTAMIENTO DE POZOBLANCO DE 03/11//2026 POR LA QUE SE CONCEDE SUBVENCIÓN NOMINATIVA
+PARA "C.D CÍRCULO DEL CABALLO CLUB HÍPICO"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947360) (AYUNTAMIENTO DE POZOBLANCO)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81b1-9562-f31b17a39553 | Budget: 6000 € | Reception: 09/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CONVENIO CON EL CLUB DEPORTIVO MONTILLA CLUB DE FÚTBOL PARA LA EJECUCIÓN DEL PROYECTO PARTICIPACIÓN DEL EQUIPO SENIOR DEL MONTILLA CLUB DE FÚTBOL EN LAS COMPETICIONES OFICIALES DE FÚTBOL DURANTE LA TEMPORADA 2026/2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920739)
   - Description: El objetivo principal del convenio es financiar la participación del equipo senior del Montilla Club de Fútbol en competiciones oficiales de fútbol durante la temporada 2026/2027, fomentando el desarrollo deportivo, educativo y social en la comunidad de Montilla.
   - Requirements: Ser un club deportivo registrado; No estar incurso en prohibiciones para recibir subvenciones según la legislación vigente
