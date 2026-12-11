@@ -1,19 +1,162 @@
 ---
 title: Ayudas sociales en Lleida para Asociaciones y ong
-description: "Recopilatorio de las 4 ayudas activas en Lleida para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 34 ayudas activas en Lleida para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Lleida
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 4
+count: 34
 publication_date: 2026-10-06
-last_update_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-asociaciones-lleida-sociales
 ---
 
 # Ayudas sociales en Lleida para Asociaciones y ong
 
-Ayudas activas (4):
+Ayudas activas (34):
 
+- [SUBVENCIÓN NOMINATIVA FUNDACIÓ ANTISIDA DE LLEIDA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934201) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Financia el programa de servicios de ayuda para personas en riesgo de exclusión social y está dirigida a la Fundació Antisida de Lleida.
+  - Requirements: Fundació Antisida de Lleida; Estar al corriente de obligaciones tributarias y fiscales con la Agencia Tributaria y la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81fd-99d8-f33cf6278de1 | Budget: 13.000 € | Reception: 07/10/2026
+- [SUBVENCIÓN NOMINATIVA CARITAS DIOCESANA DE LÉRIDA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934202) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Concesión de una subvención nominativa a Cáritas Diocesana de Lérida destinada a financiar la realización del programa 'Garantizamos derechos básicos a las personas vulnerables'.
+  - Requirements: Subvención nominativa dirigida exclusivamente a la entidad Cáritas Diocesana de Lérida; Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social; Formalizar el convenio de colaboración con el Ayuntamiento de Lleida
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8189-993b-fc01272621b5 | Budget: 18.000 € | Reception: 07/10/2026
+- [SUBVENCIÓN NOMINATIVA Y EL CONVENIO A LA ENTIDAD ASSOCIACIÓ PROSEC PROMOTORA SOCIAL, CON EL OBJETO DEL PROGRAMA LLEURE BARRI ANTIC.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936340) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Subvención nominativa del Ayuntamiento de Lleida concedida a la Associació Prosec Promotora Social para financiar el desarrollo del programa de ocio Lleure Barri Antic.
+  - Requirements: Ser la entidad específicamente designada Associació Prosec Promotora Social; Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8173-80b6-fb7201ea42f2 | Budget: 14.187 € | Reception: 20/10/2026
+- [SUBVENCIÓN/APORTACIÓN PARROQUIA TRANSFIGURACIÓN DEL SEÑOR DE JUNEDA 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937497) (AYUNTAMIENTO DE JUNEDA)
+  - Description: Subvención directa del Ayuntamiento de Juneda destinada a sufragar parte de los gastos de la Parroquia Transfiguración del Señor de Juneda, reconociendo el interés social y general de sus actividades.
+  - Requirements: Ser la Parroquia Transfiguración del Señor de Juneda; Haber presentado la correspondiente solicitud y factura de gastos
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8191-a13f-d47757f99cce | Budget: 2000 € | Reception: 23/10/2026
+- [AJUT DIRECTE-ASSOC. CULT. I SOCIAL LO PORTAL DE SUDANELL-CATALÀ PER LA COHESIÓ SOCIAL, ANUALITAT 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941401) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Ayuda directa a la Associació Cultural i Social Lo Portal de Sudanell para el proyecto Català per la cohesió social. Financia actuaciones de utilidad pública o interés social que promuevan finalidades públicas durante la anualidad 2025.
+  - Requirements: Ser una persona pública o privada; Ejecutar un proyecto o actividad de utilidad pública o interés social; Adoptar una conducta éticamente ejemplar y abstenerse de prácticas corruptas; Comunicar inmediatamente cualquier posible situación de conflicto de intereses; No influir ni ofrecer ventajas a cargos o empleados públicos para la concesión; Facilitar la información necesaria para el seguimiento y evaluación del cumplimiento; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-817b-9db7-e33f48631131 | Budget: 3000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE ASSOCIACIONS CC DE LES VALLS D`ÀNEU CENTENARI JOAQUIM PERELLÓ I BIOGRAFIA ROGER D`HUG 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941406) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Bases generales para la concesión de subvenciones de la Diputación de Lleida y sus organismos autónomos. Financian proyectos de utilidad pública o interés social realizados por personas físicas o jurídicas, públicas o privadas.
+  - Requirements: Personas físicas o jurídicas, públicas o privadas; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; No tener deudas pendientes con la Diputación de Lleida; Adoptar una conducta ética y abstenerse de prácticas corruptas; Cumplir con las obligaciones de transparencia e información pública; Acreditar las retribuciones de los órganos de dirección en personas jurídicas; No se incluyen premios sin solicitud previa ni ayudas a grupos políticos
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8107-974a-c14d5a362122 | Budget: 25.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE ASS. AGRAT CONCERT 10È ANIVERSARI ANUALITAT 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941407) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Subvención directa a la Asociación Agrat para la financiación del concierto de su décimo aniversario en 2025. Financia proyectos que fomenten actividades de utilidad pública, interés social o de promoción de una finalidad pública.
+  - Requirements: Personas físicas o jurídicas, públicas o privadas; Realizar una actividad de utilidad pública o interés social; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida; Adecuar la actividad a los principios éticos y reglas de conducta; Facilitar la información requerida por la legislación de transparencia
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81e4-bfc5-ef668942c8ae | Budget: 10.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-GRUP DE PERIODISTES RAMON BARNILS-PREMI RAMON BARNILS. ANUALITAT 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941416) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Estas bases regulan la concesión de subvenciones y premios de la Diputación de Lleida y sus organismos autónomos. Financian proyectos o actividades de utilidad pública e interés social realizados por personas físicas o jurídicas, públicas o privadas.
+  - Requirements: Ser persona física o jurídica, pública o privada; Cumplir el objetivo o actividad que fundamenta la concesión; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida; Observar principios éticos y reglas de conducta ejemplares; Comunicar inmediatamente cualquier situación de conflicto de intereses; Facilitar la información requerida por la legislación de transparencia; Acreditar las retribuciones de los órganos de dirección en personas jurídicas; Exclusión de premios otorgados sin solicitud previa del beneficiario
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81fb-b5f1-c506d56adac5 | Budget: 3000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE - PAERIA DE CERVERA - FESTA DE L`AQUELARRE DE CERVERA 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941417) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Estas bases regulan la concesión de subvenciones de la Diputación de Lleida y sus organismos autónomos. Financian proyectos, actividades o conductas que fomenten la utilidad pública, el interés social o la promoción de finalidades públicas.
+  - Requirements: Personas físicas o jurídicas, públicas o privadas; Realizar una actividad o proyecto de utilidad pública o interés social; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida; Cumplir con los principios éticos y reglas de conducta establecidos; Comunicar inmediatamente posibles situaciones de conflicto de intereses; No solicitar que un cargo público influya en la concesión
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81df-a6b6-e095de87287e | Budget: 25.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-ASSOCIACIÓ VEÃ¯NS DE LA GUÀRDIA-ARRELS DE POBLE-2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941418) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Estas bases regulan la concesión de subvenciones para actividades de utilidad pública, interés social o promoción de finalidades públicas. Se dirigen a personas físicas o jurídicas, públicas o privadas, que realicen proyectos o actuaciones en el ámbito competencial del organismo.
+  - Requirements: Personas físicas o jurídicas, públicas o privadas; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida; Cumplir con los principios éticos y reglas de conducta establecidos; Acreditar las retribuciones de los órganos de dirección en personas jurídicas; Facilitar la información exigida por la legislación de transparencia; Excluye cesiones de inmuebles y premios otorgados sin solicitud previa
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81a2-83ad-f200d70bacae | Budget: 1300 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-FUNDACIÓ MUSEU DIOCESÀ D`URGELL-REFORMA COBERTA DEL MUSEU](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941421) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aprovació de les bases generals reguladores de l'atorgament de subvencions de la Diputació de Lleida i dels seus organismes autònoms, aplicables a activitats d'utilitat pública, d'interès social o de promoció d'una finalitat pública.
+  - Requirements: Persones públiques o privades; Complir les obligacions tributàries; Complir les obligacions amb la Seguretat Social; Complir les obligacions financeres amb la Diputació de Lleida
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8167-8f54-eb568d55941a | Budget: 100.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-AJUNTAMENT DE CASTELL DE MUR- RESTAURACIÓ DEL SANTUARI DE SANTA MARIA DE MUR.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941422) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquesta convocatòria regula les bases generals per a l'atorgament de subvencions de la Diputació de Lleida i dels seus organismes autònoms destinades a finançar activitats d'utilitat pública, d'interès social o de promoció d'una finalitat pública.
+  - Requirements: Persones públiques o privades; Complir les obligacions tributàries; Complir les obligacions amb la Seguretat Social; Estar al corrent de les obligacions financeres amb la Diputació de Lleida
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81a7-8c97-ffafbd023270 | Budget: 88.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE AJUNTAMENT D`ALPICAT EDICIÓ, DISSENY I IMPRESSIÓ DEL LLIBRE ALPICAT DESAPAREGUT](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941423) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquesta convocatòria regula les bases generals per a l'atorgament de subvencions de la Diputació de Lleida i els seus organismes autònoms destinades a finançar activitats d'utilitat pública, d'interès social o de promoció d'una finalitat pública per a persones públiques o privades.
+  - Requirements: Persones públiques o privades; Al corrent de les obligacions tributàries; Al corrent amb la Seguretat Social; Al corrent de les obligacions financeres amb la Diputació de Lleida
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8159-82be-f36b0424b8f1 | Budget: 4000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE AJUNTAMENT DE LLEIDA DESPESES DE FUNCIONAMENT I SUPORT A CONSERGERIA DEL CONSERVATORI MUNICIPAL DE RICARD VIÑES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941427) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquesta convocatòria regula les bases generals per a l'atorgament de subvencions per part de la Diputació de Lleida i els seus organismes autònoms, adreçades a finançar activitats d'utilitat pública, d'interès social o de promoció d'una finalitat pública realitzades per persones públiques o privades.
+  - Requirements: Persones públiques o privades; Complir els objectius fixats o realitzar el projecte o activitat subvencionada; Complir les obligacions materials i formals establertes en les bases
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81a4-b69c-f35907641594 | Budget: 60.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-AJUNTAMENT DE BAIX PALLARS- RESTAURACIÓ COBERTES ESGLÉSIA SANT CRISTOFOL PERAMEA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941428) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aprobación de las bases reguladoras generales para el otorgamiento de subvenciones de la Diputación de Lleida y sus organismos autónomos, destinadas a financiar actividades de utilidad pública, interés social o promoción de una finalidad pública.
+  - Requirements: Personas públicas o privadas beneficiarias de subvenciones otorgadas por la Diputación de Lleida y sus organismos autónomos.; Cumplir las obligaciones tributarias.; Estar al corriente de pago con la Seguridad Social.; Estar al corriente de obligaciones financieras con la Diputación de Lleida.; Adecuar la actividad a los principios éticos y reglas de conducta establecidos.
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8130-afa5-fff938926d98 | Budget: 7000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE-AJUNTAMENT DE SOSES-MANTENIMENT I CONSERVACIÓ ESGLÉSIA PARROQUIAL SANT LLORENÇ (BCIL) I HONORARIS DIRECCIÓ I COORDINACIÓ SEGURETAT I SALUT 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941432) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquesta convocatòria regula les bases generals per a l'atorgament de subvencions de la Diputació de Lleida i dels seus organismes autònoms destinades a finançar activitats d'utilitat pública, d'interès social o de promoció d'una finalitat pública.
+  - Requirements: Persones públiques o privades sol·licitants.; Complir les obligacions tributaries i amb la Seguretat Social.
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8156-a53f-eb5e2f918549 | Budget: 35.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [PLA ECONÒMIC INVERSIONS CULTURALS PER A ENS LOCALS DE L`IEI, 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941436) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquesta convocatòria regula les bases generals per a l'atorgament de subvencions de la Diputació de Lleida i els seus organismes autònoms destinades al foment d'activitats d'utilitat pública, interès social o promoció d'una finalitat pública, dirigides a persones físiques o jurídiques públiques o privades.
+  - Requirements: Persones físiques o jurídiques; Entitats públiques o privades; Complir les obligacions tributàries; Complir les obligacions amb la Seguretat Social; Complir les obligacions financeres amb la Diputació de Lleida; Adoptar una conducta èticament exemplar i no incórrer en pràctiques corruptes
+  - notion_id: 43383f94-7b2c-81ed-866c-f0ce3dc35dce | Budget: 6.000.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE IEI 2026-CONSORCI TURÓ SEU VELLA LLEIDA-REUBICACIÓ I RESTAURACIÓ CAMPANES SEU VELLA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941437) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Aquestes bases regulen l'atorgament de subvencions de la Diputació de Lleida i dels seus organismes autònoms per al foment d'activitats d'utilitat pública, interès social o promoció d'una finalitat pública, adreçades a persones públiques o privades.
+  - Requirements: Persones públiques o privades sol·licitants.; Complir les obligacions tributàries.; Complir les obligacions amb la Seguretat Social.; Complir les obligacions financeres amb la Diputació de Lleida.
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-817d-be7a-e63e48954ecc | Budget: 40.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE CONSORCI PER LA NORMALITZACIÓ LINGÜISTICA 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941448) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
+  - Description: Bases generales para la concesión de subvenciones de la Diputación de Lleida y sus organismos autónomos. Financian proyectos o actividades de utilidad pública, interés social o promoción de finalidades públicas realizados por personas públicas o privadas.
+  - Requirements: Personas físicas o jurídicas, públicas o privadas; Realizar un proyecto o actividad de utilidad pública o interés social; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida; Cumplir con los principios éticos y reglas de conducta establecidos; Cumplir con las obligaciones de transparencia e información; No ser beneficiario de ayudas excluidas como becas de prácticas o ayudas sociales urgentes
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81b0-817c-c700a39cc9cc | Budget: 75.000 € | Reception: 11/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO DE COLABORACIÓN CON EL AYUNTAMIENTO DE SOLSONA Y CÁRITAS ARXIPRESTAL SOLSONA-MORUNYS ( ANUALIDAD 2025, 2026 I 2027)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942759) (CONSELL COMARCAL DE SOLSONÈS)
+  - Description: Esta convocatoria financia a Càritas Arxiprestal Solsona Morunys para garantizar la continuidad de sus servicios gratuitos, especialmente el servicio de ropero o apoyo asistencial frente a gastos insuficientemente cubiertos por la Generalitat de Catalunya.
+  - Requirements: Entidad beneficiaria: Càritas Arxiprestal Solsona Morunys
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8121-b5a9-c12b4314670b | Budget: 3500 € | Reception: 17/11/2026
+- [CONCESIÓN DE SUBVENCIÓN NOMINATIVA A LA ASSOCIACIÓ DE VEÏNS PIUS XII-GERMANOR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944109) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Esta subvención nominativa del Ayuntamiento de Lleida financia el proyecto "LLEURE ESPLAI MÀGIC". Está dirigida específicamente a la Associació de Veïns Pius XII-Germanor.
+  - Requirements: Entidad beneficiaria: Associació de Veïns Pius XII-Germanor con NIF G25227976.; Estar al corriente en el cumplimiento de las obligaciones tributarias y fiscales con la Agencia Tributaria y con la Seguridad Social.
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81ea-8d10-f44371b6c41f | Budget: 10.000 € | Reception: 23/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT DIRECTE AJ. VIELHA E MIJARAN - MILLORA DE LA CARRETERA D`ACCÉS A MONT I MONTCORBAU](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944382) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Aprobación de las bases generales reguladoras del otorgamiento de subvenciones de la Diputación de Lleida y de sus organismos autónomos, destinadas a financiar proyectos o actividades que fomenten la utilidad pública, el interés social o una finalidad pública.
+  - Requirements: Personas públicas o privadas.
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8140-9d17-c16b56132214 | Budget: 550.000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [COMPSAONLINE, SL. INNOBAL. 1A JORNADA D`INNOVACIÓ DE BALAGFUER I LA NOGUERA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946865) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Estas bases regulan el otorgamiento de subvenciones de la Diputación de Lleida y sus organismos autónomos para fomentar actividades de utilidad pública, interés social o promoción de una finalidad pública, dirigidas a personas públicas o privadas.
+  - Requirements: Personas públicas o privadas; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
+  - notion_id: 43383f94-7b2c-8122-86e7-e1883398a314 | Budget: 3000 € | Reception: 04/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA LA FUNDACIÓN MAGONE SALESIANOS SOCIAL, PARA EL PROYECTO LLEURE MANGRANERS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947124) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Subvención nominativa del Ayuntamiento de Lleida a la Fundación Magone Salesianos Social para la ejecución del proyecto Lleure Mangraners.
+  - Requirements: Ser la entidad Fundación Magone Salesianos Social identificada con el CIF G65338311
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-8127-800a-ef20678df7d7 | Budget: 49.590,84 € | Reception: 07/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA A FUNDACIÓ JERICÓ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947125) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Esta ayuda financia el programa "Aliments i Famílies" y va dirigida específicamente a la entidad Fundació Jericó.
+  - Requirements: Entidad solicitante: Fundació Jericó con NIF G25773235; Estar al día en el cumplimiento de obligaciones tributarias y fiscales ante la Agencia Tributaria; Estar al día con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81a7-8c7c-cadb9d4ec23c | Budget: 12.000 € | Reception: 07/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ATENCIÓ SOCIAL, PREVENCIÓ, ALIMENTACIÓ SALUDABLE A VULNERABLES, ALFARRÀS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947630) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Esta ayuda directa financia los gastos derivados del apoyo a la atención social, la prevención de la salud y la alimentación saludable para colectivos vulnerables en Alfarràs. Va dirigida a la Associació d'Acció Social d'Alfarràs como entidad sin ánimo de lucro.
+  - Requirements: Entidad sin ánimo de lucro.; Sede social en el municipio de Alfarràs.; Estar al corriente de las obligaciones tributarias y con la Seguridad Social.; No haber sido condenada a la pérdida de obtener subvenciones públicas o por determinados delitos.; No estar incursa en procedimientos de concurso de acreedores o insolvencia.; Disponer de certificados negativos de delitos sexuales para el personal con contacto con menores.
+  - notion_id: 43383f94-7b2c-8166-8181-eb3e770eced0 | Budget: 9200 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUNT. TORÀ. ADQUISICIÓ D`UNA PARTICIPACIÓ DE SUMAR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947640) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Esta convocatoria financia los gastos derivados de la adquisición de una participación en la entidad SUMAR por parte del Ayuntamiento de Torà, con el objetivo de reforzar los servicios de atención de proximidad a las personas.
+  - Requirements: Ayuntamiento de Torà; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Estar al corriente de obligaciones financieras con la Diputación de Lleida; No ser deudor por resolución de procedencia de reintegrament; No haber sido condenado mediante sentencia firme a la pérdida de obtener subvenciones públicas; No estar incurso en procedimientos concursales o de insolvencia
+  - notion_id: 43383f94-7b2c-811c-95ec-ebb0cbbc673a | Budget: 1239,66 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUNT. SANT GUIM FREIXENET. ADQUISICIÓ PARTICIPACIÓ SUMAR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947653) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Esta convocatoria aprueba las bases reguladoras generales para el otorgamiento de subvenciones de la Diputación de Lleida y sus organismos autónomos, destinadas a financiar proyectos, actividades o situaciones de utilidad pública, interés social o promoción de una finalidad pública a personas físicas o jurídicas.
+  - Requirements: Personas físicas o jurídicas públicas o privadas; Cumplir los objetivos o proyectos determinantes de la ayuda; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Estar al corriente de obligaciones financieras con la Diputación de Lleida; Adoptar principios éticos y reglas de conducta; Cumplir obligaciones de transparencia
+  - notion_id: 43383f94-7b2c-81f7-88c1-e4edb9e4e171 | Budget: 1394,38 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CENTRE SOCIOEDUCATIU PARE PALAU 26-27](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947764) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Ayuda directa de la Diputación de Lleida destinada a la Fundación Pere Tarrés para financiar los gastos derivados del desarrollo del proyecto del Centro Socioeducativo Pare Palau en Lleida.
+  - Requirements: Concesión directa a la Fundación Pía Autonomía Instituto Pere Tarrés de educación en el esparcimiento; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Cumplir los requisitos para obtener la condición de beneficiario del artículo 13 de la LGS; No haber sido condenada mediante sentencia firme por delitos de prevaricación cohecho malversación o fraudes; No haber solicitado la declaración de concurso voluntario ni estar declarada en concurso o insolvente; Acreditar que el personal adscrito en contacto con menores no ha sido condenado por delitos sexuales; Acreditar la información sobre retribuciones de órganos de dirección si la subvención supera los 10.000 euros
+  - notion_id: 43383f94-7b2c-81e7-8541-de6fa5cd38a1 | Budget: 60.000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [AJUT FUNDACIÓ FCB PER IMPLEMENTACIÓ DEL PROJECTE BARÇA ACTIVA`T LLEIDA 26-27](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947769) (DIPUTACIÓN PROVINCIAL DE LLEIDA)
+  - Description: Subvención de la Diputación de Lleida a la Fundación Fútbol Club Barcelona para financiar el desarrollo del proyecto Barça Activa't Lleida 2627. La iniciativa está dirigida a niños y jóvenes de entre 10 y 16 años en situación de vulnerabilidad social o con necesidades específicas de apoyo socioeducativo.
+  - Requirements: Ser la Fundación Fútbol Club Barcelona (entidad privada sin ánimo de lucro); Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones financieras con la Diputación de Lleida y no ser deudor por reintegro; No estar incurso en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones; Acreditar el cumplimiento de la normativa sobre morosidad en operaciones comerciales para subvenciones superiores a 30.000 euros
+  - notion_id: 43383f94-7b2c-8136-8f5f-ca693b499253 | Budget: 80.000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [ACUERDO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE LLEIDA Y LA FEDERACIÓ D’ASSOCIACIONS DE VEÏNS DE LLEIDA I PROVÍNCIA (FAVLL) G-25036534, PARA EL FORTALECIMIENTO ORGANIZATIVO Y ESTRUCTURAL DE LA ENTIDAD Y LA PROMOCIÓN DEL VOLUNTARIADO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929171) (AYUNTAMIENTO DE LLEIDA)
   - Description: La subvención tiene como objetivo promover el fortalecimiento organizativo y estructural de la Federación de Asociaciones de Vecinos de Lleida y Provincia (FAVLL) y la promoción del voluntariado durante el año 2026.
   - Requirements: Federación de Asociaciones de Vecinos de Lleida y Provincia (FAVLL) debe estar al día con sus obligaciones fiscales; Ubicación en Lleida y provincia
