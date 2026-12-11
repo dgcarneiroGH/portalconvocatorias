@@ -5,8 +5,8 @@ region: Lanzarote
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 30
-publication_date: 2026-12-10T11:01:30.103Z
-last_update_date: 2026-12-10
+publication_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-asociaciones-lanzarote-deportes
 ---
 
@@ -30,7 +30,6 @@ Ayudas activas (30):
 - [PROMOCIÓN Y FOMENTO DEL DEPORTE, SUBVENCIÓN AL CLUB DE ACTIVIDADES SUBACUÁTICAS DE LANZAROTE PARA " CAMPEONATO INCLUSIVO DE FOTOGRAFÍA SUBMARINA- DIVERSE 2026"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926555) (AYUNTAMIENTO DE YAIZA)
   - notion_id: 43183f94-7b2c-819b-82e9-f964abe9c0ba | Budget: 8000 € | Reception: 26/08/2026
 - [PROMOCIÓN Y FOMENTO DEL DEPORTE, SUBVENCIÓN AL CLUB AGUAS ABIERTAS DE LANZAROTE PARA PRUEBAS " TRAVESÍA BAHÍA DE PLAYA BLANCA Y TRAVESÍA PAPAGAYO 2026".](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926632) (AYUNTAMIENTO DE YAIZA)
-  - Description: Financia las pruebas deportivas Travesía Bahía de Playa Blanca y Travesía Papagayo 2026, dirigidas al Club Aguas Abiertas de Lanzarote.
   - notion_id: 43183f94-7b2c-81ce-9b43-f2a6ca5d9cb2 | Budget: 15.000 € | Reception: 27/08/2026
 - [PROMOCIÓN Y FOMENTO DEL DEPORTE , SUBVENCIÓN AL CLUB DEPORTIVO KENPO SYSTEM LEON DE NEMEA PARA " CAMPEONATO PLAYA BLANCA 2026"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926652) (AYUNTAMIENTO DE YAIZA)
   - notion_id: 43183f94-7b2c-8130-a3a3-d6861621fd86 | Budget: 7000 € | Reception: 27/08/2026
@@ -55,22 +54,19 @@ Ayudas activas (30):
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81f3-a5bf-d89203459944 | Budget: 7733,13 € | Reception: 24/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB CLUB DEPORTIVO AJEDREZ TINAJOY 2026, PARA LA PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931534) (AYUNTAMIENTO DE TINAJO)
-  - Description: Financiamiento para el Club Deportivo Ajedrez Tinajo para promover la práctica del ajedrez y el desarrollo del club mediante la promoción de actividades, torneos y formación especializada. El objetivo es fomentar la práctica del ajedrez y el desarrollo del Club Deportivo Ajedrez Tinajo.
-  - Requirements: Club Deportivo Ajedrez Tinajo; promocionar la práctica del ajedrez y el desarrollo del club; promocionar actividades, torneos y formación especializada; fomentar la práctica del ajedrez y el desarrollo del Club Deportivo Ajedrez Tinajo
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81f1-a49b-eaeaf1b4984c | Budget: 5024,35 € | Reception: 24/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB KARATE S. BARTOLOME AJEI C. D 2026, PARA LA PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931550) (AYUNTAMIENTO DE TINAJO)
-  - Description: Financiamiento para el Club Deportivo Karate San Bartolomé Ajei para promover el karate entre los residentes del municipio.
-  - Requirements: Club Deportivo Karate San Bartolomé Ajei; personas físicas y entidades no lucrativas; entidades que residan en el municipio de Talavera de la Reina
+  - Description: Financia la formación y promoción del karate en el Club Deportivo Karate San Bartolomé Ajei para beneficiar a los residentes del municipio de Tinajo.
+  - Requirements: Club Deportivo Karate San Bartolomé Ajei como beneficiario; Actividades o proyectos que beneficien a residentes del municipio
   - Nominative Grant
   - notion_id: 43183f94-7b2c-8147-8c28-c3a49f291ba1 | Budget: 7666,86 € | Reception: 24/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB CLUB DEPORTIVO DE JUDO BASTIAN COSTA TEGUISE 2026, PARA LA PROMOCIÓN DEPORTIVA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931569) (AYUNTAMIENTO DE TINAJO)
-  - Description: Financiamiento para el Club Deportivo de Judo Costa Teguise mediante la financiación de programas de formación y participación en eventos deportivos.
-  - Requirements: Club Deportivo de Judo Costa Teguise; Programas de formación; Participación en eventos deportivos; Aportación beneficiario; Ayuntamiento
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81c1-93f3-ce03bb7377de | Budget: 2314,52 € | Reception: 24/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB FAYNA CLUB DEPORTIVO DE PATINAJE 2026, PARA LA PROMOCIÓN DEPORTIVA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931576) (AYUNTAMIENTO DE TINAJO)
-  - Description: Financia programas de iniciación y perfeccionamiento en patinaje para el Club Deportivo Patinaje Fayna en el municipio de Tinajo.
+  - Description: Financiamiento para el Club Deportivo Patinaje Fayna para programas de iniciación y perfeccionamiento en patinaje. Ayuntamiento de Tinajo.
+  - Requirements: Club Deportivo Patinaje Fayna; Ayuntamiento de Tinajo; personas físicas y entidades no lucrativas
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81a6-adca-ebc8ed385d3f | Budget: 1700 € | Reception: 24/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB ASOCIACION CULTURAL Y DEPORTIVA DE PATINAJE SOBRE RUEDAS DE LANZAROTE 2026 PARA LA PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931581) (AYUNTAMIENTO DE TINAJO)
@@ -89,27 +85,30 @@ Ayudas activas (30):
   - Nominative Grant
   - notion_id: 43183f94-7b2c-819c-a797-cd5fbf140e2e | Budget: 6060,53 € | Reception: 29/09/2026
 - [SUBVENCIÓN DIRECTA AL CLUB AL CLUB DE BOLA Y PETANCA TINACHE-TINAJO, POR PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933881) (AYUNTAMIENTO DE TINAJO)
-  - Description: Subvención directa de 3.000 € para el Club Deportivo de Bola y Petanca Tinaje-Tinajo, destinada al desarrollo de sus actividades deportivas y recreativas.
+  - Description: Subvención directa de 3.000€ del Ayuntamiento de Tinajo al Club Deportivo de Bola y Petanca Tinacho-Tinajo, destinada al desarrollo de sus actividades recreativas y competitivas en bola y petanca.
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81a6-9ea1-e9b3392b5d61 | Budget: 3000 € | Reception: 06/10/2026
 - [PLAN ESTRATÉGICO DE SUBVENCIONES FICHA CLUB DEPORTIVO TRIDENTE TRIATLÓN PARA LA PROMOCIÓN DEPORTIVA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934842) (AYUNTAMIENTO DE TINAJO)
-  - Description: Financia actividades de iniciación y perfeccionamiento en triatlón del Club Deportivo Tridente Triatlón en el Ayuntamiento de Tinajo.
+  - Description: Apoyo económico anual de 3 705,19 € al Club Deportivo Tridente Triatlón para actividades de iniciación y perfeccionamiento de triatlón en Tinajo.
   - Requirements: Club Deportivo Tridente Triatlón
   - notion_id: 43183f94-7b2c-81f2-b1cd-e226326e5ab6 | Budget: 3705,19 € | Reception: 13/10/2026
 - [RESOLUCIÓN DE 19 DE OCTUBRE DEL AYUNTAMIENTO DE TEGUISE, POR LA QUE SE CONVOCAN SUBVENCIONES PARA PROYECOS DE ENTIDADES, CLUBES, ASOCIACIONES DEPORTIVAS Y ESCUELAS DE INTERÉS MUNICIPAL Y DEPORTISTAS DE ALTO NIVEL 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936329) (AYUNTAMIENTO DE TEGUISE)
   - notion_id: 43183f94-7b2c-814e-8259-e6619b057162 | Budget: 80.000 € | Reception: 20/10/2026
 - [SUBVENCIÓN DIRECTA AL  CLUB DEPORTIVO LA JABALINA, PARA LA PROMOCIÓN DEPORTIVA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941112) (AYUNTAMIENTO DE TINAJO)
+  - Description: Financiamiento para el Club Deportivo Atletismo Jabalina para el desarrollo de sus actividades deportivas, específicamente para el apoyo a la organización de entrenamientos y competencias en atletismo.
+  - Requirements: Club Deportivo Atletismo Jabalina; Ayuntamiento de Tinajo; personas físicas y entidades no gubernamentales
   - Nominative Grant
   - notion_id: 43183f94-7b2c-8137-882a-dd098c9a8238 | Budget: 2434,22 € | Reception: 10/11/2026
 - [SUBVENCIÓN DIRECTA AL CLUB KARATE S. BARTOLOME AJEI C. D., PARA LA PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942989) (AYUNTAMIENTO DE TINAJO)
-  - Description: Subvención directa del Ayuntamiento de Tinajo para apoyar al Club Deportivo Karate San Bartolomé Ajei en programas de formación y promoción del karate, beneficiando a residentes del municipio.
+  - Description: Financia programas de formación y promoción de karate para el Club Deportivo Karate San Bartolomé Ajei y sus residentes del municipio.
+  - Requirements: Club Deportivo Karate San Bartolomé Ajei
   - Nominative Grant
   - notion_id: 43183f94-7b2c-8191-824e-c2b594cde2eb | Budget: 7666,86 € | Reception: 18/11/2026
 - [SUBVENCIÓN DIRECTA AL CLUB  CLUB DEPORTIVO I.L. GIMNOS, PARA LA PROMOCIÓN DEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945504) (AYUNTAMIENTO DE TINAJO)
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81dc-b988-c2dcfba300ee | Budget: 3191,49 € | Reception: 30/11/2026
 - [SUBVENCIÓN DIRECTA AL CLUB C.D. BALONCESTO TIZZIRI, PARA LA PROMOCIÓN DEPORTIVA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946350) (AYUNTAMIENTO DE TINAJO)
-  - Description: Subvención directa del Ayuntamiento de Tinajo que financia el desarrollo de actividades deportivas del Club Deportivo Baloncesto Tiziri, con énfasis en formación y competición.
+  - Description: Financia el apoyo económico al Club Deportivo Baloncesto Tiziri para el desarrollo de sus actividades, fomentando la práctica, formación y competición en baloncesto en 2026.
   - Requirements: Club Deportivo Baloncesto Tiziri
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81ce-9a63-e4281e309a8e | Budget: 16.649,78 € | Reception: 02/12/2026
