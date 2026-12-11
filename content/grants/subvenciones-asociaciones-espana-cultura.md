@@ -1,19 +1,23 @@
 ---
 title: Ayudas para cultura en España para Asociaciones y ong
-description: "Recopilatorio de las 4 ayudas activas en España para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 5 ayudas activas en España para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 4
-publication_date: 2026-12-10
-last_update_date: 2026-12-10
+count: 5
+publication_date: 2026-12-11
+last_update_date: 2026-12-11
 slug: subvenciones-asociaciones-espana-cultura
 ---
 
 # Ayudas para cultura en España para Asociaciones y ong
 
-Ayudas activas (4):
+Ayudas activas (5):
 
+- [RESOLUCIÓN DE LA SOLICITUD DE SUBVENCIÓN PRESENTADA POR LA ACADEMIA DE LAS ARTES Y LAS CIENCIAS CINEMATOGRÁFICAS CATALANAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923757) (INSTITUT RAMON LLULL)
+  - Description: Financia la presentación internacional del Cicle Gaudí en varias ciudades del exterior y la preparación de la programación en Torí 2027, a cargo de la Academia de las Artes y las Ciencias Cinematográficas Catalanes.
+  - Requirements: Entidad jurídica beneficiaria (Academia de las Artes y las Ciencias Cinematográficas Catalanes); Estar al corriente de obligaciones tributarias con la Generalitat de Catalunya y con el Estado; Estar al corriente de obligaciones con la Seguridad Social; Estatutos adaptados a la Ley 4/2008 y Ley 5/2011 de Cataluña; Designar auditor que cumpla requisitos del artículo 6.4 de la Orden ECO/172/2015; Realizar al menos el 50 % del gasto subvencionado; No incurrir en causas de revocación previstas en la normativa de subvenciones
+  - notion_id: 43383f94-7b2c-8151-9f94-d2a17c009974 | Budget: 38.000 € | Reception: 06/08/2026
 - [CONVENIO ENTRE EL AYTO MISLATA Y LA ASOCIACIÓN DE VECINOS AGRUPACIÓN VECINAL DE MISLATA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921096)
   - Description: Este convenio tiene como objetivo fomentar la realización de actividades culturales, festivas y de ocio para los vecinos de Mislata durante el año 2026, promoviendo la participación ciudadana y el asociacionismo.
   - Requirements: La asociación debe estar debidamente inscrita en el Registro Municipal de Asociaciones.; No estar sujeto a las prohibiciones para obtener la condición de beneficiario establecidas en la Ley General de Subvenciones.; Mantener actualizados los datos de la entidad ante el Ayuntamiento.; Presentar la documentación justificativa en los plazos establecidos.; Acreditar el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.
