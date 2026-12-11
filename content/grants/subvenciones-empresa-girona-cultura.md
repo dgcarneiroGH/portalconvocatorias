@@ -6,7 +6,7 @@ beneficiario: Empresa
 tag_seo: cultura
 count: 26
 publication_date: 2026-10-28
-last_update_date: 2026-12-10
+last_update_date: 2026-12-11
 slug: subvenciones-empresa-girona-cultura
 ---
 
