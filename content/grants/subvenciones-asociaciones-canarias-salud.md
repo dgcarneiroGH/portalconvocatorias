@@ -1,27 +1,45 @@
 ---
 title: Ayudas para salud en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 9 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 16 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: salud
-count: 9
-publication_date: 2026-12-10
-last_update_date: 2026-12-10
+count: 16
+publication_date: 2026-12-11
+last_update_date: 2026-12-11
 slug: subvenciones-asociaciones-canarias-salud
 ---
 
 # Ayudas para salud en Canarias para Asociaciones y ong
 
-Ayudas activas (9):
+Ayudas activas (16):
 
 - [PROGRAMA INSULAR DE PROMOCIÓN DE LA AUTONOMÍA PERSONAL Y RECUPERACIÓN PSICOSOCIAL EN SALUD MENTAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/917735) (SERVICIO CANARIO DE LA SALUD)
-  - Description: Financia el proyecto de promoción de la autonomía personal, recuperación psicosocial en salud mental y fortalecimiento de la entidad. Está dirigido a la Asociación Majorera por la Salud Mental.
-  - Requirements: Asociación sin ánimo de lucro; Ámbito de actuación insular; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No ser deudora por procedimiento de reintegro
   - notion_id: 43183f94-7b2c-8159-9d32-fe6986cc1756 | Budget: 103.000 € | Reception: 07/07/2026 | Start: 28/04/2026 | End: 31/12/2026
+- [SUBVENCIÓN PROYECTO DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918028) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-8128-bc4d-d5251a703a9b | Budget: 100.000 € | Reception: 08/07/2026 | Start: 01/01/2027 | End: 28/02/2027
+- [SUBVENCIÓN PROYECTO DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918369) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-8121-9e74-ff43a4a06564 | Budget: 93.000 € | Reception: 09/07/2026 | Start: 01/01/2027 | End: 28/02/2027
+- [SUBVENCIONES DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919215) (SERVICIO CANARIO DE LA SALUD)
+  - Description: Subvención nominada dirigida al Cabildo Insular de Lanzarote para financiar el proyecto de atención a las drogodependencias denominado Acciones de Prevención.
+  - Requirements: Cabildo Insular de Lanzarote; Entidades públicas para acciones de prevención; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No ser deudor por resolución firme de procedencia de reintegro; No tener subvenciones o aportaciones pendientes de justificación en los dos ejercicios anteriores
+  - notion_id: 43183f94-7b2c-8159-85c8-f4ee964a882a | Budget: 39.000 € | Reception: 14/07/2026 | Start: 01/01/2027 | End: 28/02/2027
+- [ALABENTE-EQUIPO DE PROFESIONALES PARA EL CENTRO DE DÍA ALABENTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919549) (CONSEJERÍA DE SANIDAD)
+  - Description: Financia el proyecto 'Equipo de profesionales para el Centro de Día Alabente', dirigido a la Asociación para la Liberación de la Anorexia y Bulimia en Tenerife.
+  - Requirements: Asociación para la Liberación de la Anorexia y Bulimia en Tenerife; Inscripción en el Registro de Asociaciones Canarias; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; No hallarse en las circunstancias del artículo 13.2 de la LGS
+  - notion_id: 43183f94-7b2c-8103-b339-c5da5767ee35 | Budget: 150.000 € | Reception: 15/07/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ATEM-ATENCIÓN MULTIDISCIPLINAR 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919550) (CONSEJERÍA DE SANIDAD)
+  - Description: Financia el desarrollo del proyecto “Atención Multidisciplinar 2026” a la Asociación Tinerfeña de Esclerosis Múltiple (ATEM).
+  - Requirements: Asociación inscrita en el Registro de Asociaciones de Canarias; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; No ser deudor por resolución firme de procedencia de reintegro; No hallarse en las circunstancias del artículo 13.2 de la LGS
+  - notion_id: 43183f94-7b2c-81ff-9169-ea1221aedd93 | Budget: 50.000 € | Reception: 15/07/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCION DIABETES AMADI 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920433) (CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS)
-  - Description: Financiamiento para proyectos de investigación y desarrollo en el campo de la diabetes
-  - Requirements: personas físicas; entidades públicas y privadas; entidades no gubernamentales; entidades gubernamentales; entidades de investigación y desarrollo; investigadores y profesionales de la salud; investigadores y profesionales de la educación; investigadores y profesionales de la agricultura y alimentación; investigadores y profesionales de la energía y medio ambiente; investigadores y profesionales de la economía y empresas; investigadores y profesionales de la educación y cultura; investigadores y profesionales de la sanidad y salud
   - notion_id: 43183f94-7b2c-8147-a492-cc3c554d5bae | Budget: 32.000 € | Reception: 20/07/2026 | Start: 27/02/2026 | End: 31/12/2026
+- [SUBVENCIÓN PROYECTO DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/922767) (SERVICIO CANARIO DE LA SALUD)
+  - Description: Financia el proyecto de prevención de adicciones en cooperación con municipios menores de 20.000 habitantes en Gran Canaria. Está dirigida al Cabildo Insular de Gran Canaria para la atención a drogodependientes.
+  - Requirements: Cabildo Insular de Gran Canaria; Entidades públicas o privadas que garanticen la atención a drogodependientes; Entidades públicas para programas de prevención; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No ser deudor por resolución firme de procedencia de reintegro; No tener otras subvenciones o encargos pendientes de justificación en los dos ejercicios anteriores
+  - notion_id: 43183f94-7b2c-8163-8291-e400d8ca630a | Budget: 99.000 € | Reception: 30/07/2026 | Start: 01/01/2027 | End: 28/02/2027
+- [ATENCIÓN MULTIDISCIPLINAR PEQUEÑO VALIENTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923943) (CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS)
+  - notion_id: 43183f94-7b2c-8147-b6f9-f68c232769b5 | Budget: 150.000 € | Reception: 06/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [FCCP-ESTRATEGIA DE PREVENCIÓN TABAQUISMO Y APOYO PACIENTES CÁNCER PULMÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925328) (CONSEJERÍA DE SANIDAD)
   - notion_id: 43183f94-7b2c-81b6-a950-d9f41cc6a99f | Budget: 40.000 € | Reception: 17/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [ALOJAMIENTO ALTERNATIVO PARA PACIENTES DERIVADOS DEL SERVICIO CANARIO DE LA SALUD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914781)
