@@ -1,19 +1,46 @@
 ---
 title: Ayudas para educacion y becas en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 10 ayudas activas en Badajoz para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 17 ayudas activas en Badajoz para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
-count: 10
+count: 17
 publication_date: 2026-10-26
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-badajoz-educacion_y_becas
 ---
 
 # Ayudas para educacion_y_becas en Badajoz para Asociaciones y ong
 
-Ayudas activas (10):
+Ayudas activas (17):
 
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 9 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DEL AMPA DE LA ESCUELA MUNICIPAL DE MÚSICA DE ALMENDRALEJO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940984) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-816f-b60f-e0c4b3639864 | Budget: 5000 € | Reception: 09/11/2026
+- [SUBV. CONCESIÓN DIRECTA 2026 A LA UNIVERSIDAD DE EXTREMADURA PARA COMPENSACIÓN DE PRECIOS PÚBLICOS A LA UEX.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941941) (DIRECCIÓN GENERAL DE UNIVERSIDAD)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8102-a1fc-e01447f71eeb | Budget: 4.576.067 € | Reception: 13/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN MINERVA. OCIO CREATIVO EDUCATIVO MENORES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944300) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
+  - Description: Financia el proyecto RED PIA, Dinamización CREPIA, que promueve la participación infantil y adolescente en Extremadura a través de actividades de ocio creativo educativo.
+  - Requirements: Asociación Minerva, entidad sin ánimo de lucro, debe solicitar la subvención.; Proyecto RED PIA/Dinamización CREPIA, actividades de ocio creativo educativo para menores.; Beneficiarios: niños y niñas 10-17 años en Extremadura, miembros del CREPIA.; Actividades previstas entre abril y noviembre 2026.; No se establecen requisitos tributarios ni de empadronamiento.
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81c2-8b10-c1a9df2bdbe5 | Budget: 45.000 € | Reception: 24/11/2026
+- [SUBV. CONCESIÓN DIRECTA 2026 A LA UNIVERSIDAD DE EXTREMADURA PARA ACTUACIONES DE INVERSIÓN EN INFRAESTRUCTURAS EN CAMPUS UEX.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944314) (DIRECCIÓN GENERAL DE UNIVERSIDAD)
+  - Description: Financia actuaciones de inversión en infraestructuras en los campus de la Universidad de Extremadura para su adecuación y mejora.
+  - Requirements: Ser la Universidad de Extremadura, única entidad beneficiaria; Aceptar expresamente la subvención dentro de los 15 días tras la notificación; Estar al corriente de obligaciones tributarias con Hacienda Estatal, Autonómica y Seguridad Social; Remitir a la Consejería una memoria de ejecución con documentación publicitaria al 31/01/2027; Llevar contabilidad específica y separada de la ayuda FEDER; Emitir certificado de prorrata definitiva del IVA (Modelo 390); Informar continuamente a la Consejería sobre la aplicación de los fondos; Someterse a seguimiento, inspección y control de los órganos competentes; Cumplir con la normativa de identificación, publicidad e información de los Decretos 50/2001 y 7/2002; Obedecer el Reglamento UE 2021/1060 y su anexo IX sobre comunicación y emblema; Aplicar la Orden HFP/1414/2023 sobre gastos subvencionables; Conservar la documentación original de justificación durante cinco años; Justificar gastos y nivel de indicadores para solicitudes de reembolso
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8161-80ed-fb13968509f9 | Budget: 2.700.000 € | Reception: 24/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA UNIVERSIDAD DE EXTREMADURA PARA LA REALIZACIÓN DEL PROYECTO “OFICINA DE DIVERSIDAD LGTBI UEX. UNIVERSIDAD ES DIVERSIDAD”](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944365) (SECRETARÍA GENERAL DE IGUALDAD Y CONCILIACIÓN)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8197-a654-ceab59c881f3 | Budget: 20.000 € | Reception: 24/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE GRANJA DE TORREHERMOSA_REHABILITACIÓN UNIVERSIDAD POPULAR_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944908) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ee-b73f-ec62e6c20e5e | Budget: 47.987 € | Reception: 26/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 26 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN DE ALUMNOS Y EX ALUMNOS DE LA UNIVERSIDAD DE EXTREMADURA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946325) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Subvención nominativa del Ayuntamiento de Almendralejo a la Asociación de Alumnos y Ex Alumnos de la Universidad de Mayores de Extremadura para financiar actividades educativas complementarias y culturales en 2026.
+  - Requirements: Ser entidad sin ánimo de lucro con NIF G44753127; Estar al corriente de obligaciones fiscales con el Ayuntamiento; Estar al corriente de obligaciones con la Seguridad Social; No ser deudor por resolución de procedencia de reintegro; No estar incursa en prohibiciones del artículo 13 de la Ley 38/2003
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81a4-a258-cacda1f58e6f | Budget: 2000 € | Reception: 02/12/2026
 - [SUBVENCIÓN DIRECTA 2026 A LA UNIVERSIDAD DE EXTREMADURA PARA LA FINANCIACIÓN DE LOS INSTITUTOS UNIVERSITARIOS MIXTOS.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926837) (SECRETARÍA GENERAL DE CIENCIA, TECNOLOGÍA E INNOVACIÓN)
   - Description: La subvención busca financiar los Institutos Universitarios Mixtos de la Universidad de Extremadura para reforzar la infraestructura científica y favorecer la investigación en diversas áreas del conocimiento durante la anualidad 2026.
   - Nominative Grant
