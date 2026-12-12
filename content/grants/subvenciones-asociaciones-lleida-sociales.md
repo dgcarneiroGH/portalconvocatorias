@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: sociales
 count: 34
 publication_date: 2026-10-06
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-lleida-sociales
 ---
 
