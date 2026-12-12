@@ -1,18 +1,18 @@
 ---
 title: Ayudas para patrimonio en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 17 ayudas activas en Andalucia para Asociaciones y ong dentro del sector patrimonio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 16 ayudas activas en Andalucia para Asociaciones y ong dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: patrimonio
-count: 17
+count: 16
 publication_date: 2026-11-04
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-andalucia-asociaciones-patrimonio
 ---
 
 # Ayudas para patrimonio en Andalucia para Asociaciones y ong
 
-Ayudas activas (17):
+Ayudas activas (16):
 
 - [SUBV. NOMINATIVA-GTOS. FUNC. Y ACTIVIDADES - ASOC. BIBLIOTECARIOS - 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924169) (CONSEJERÍA DE CULTURA Y DEPORTE)
   - Description: Esta subvención nominativa tiene como objetivo financiar los gastos de funcionamiento y actividades de la Asociación Andaluza de Bibliotecarios para el año 2026, contribuyendo al desarrollo y promoción del patrimonio documental y bibliográfico en Andalucía.
@@ -75,10 +75,6 @@ Ayudas activas (17):
   - Description: Subvención nominativa a través de un convenio de colaboración con la Escuela Taurina Francisco Montes 'Paquiro' para el desarrollo de su proyecto de enseñanza en el año 2026.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-813a-ab57-f5251375d84c | Budget: 5000 € | Reception: 23/09/2026
-- [CONVENIO COLABORACIÓN CON CONSEJO LOCAL DE HERMANDADES Y COFRADÍAS PARA GASTOS PROPIOS DE ACTOS DEL CONSEJO LOCAL Y GESTIÓN DE SUBVENCIÓN A HERMANDADES Y COFRADÍAS PERTENECIENTES AL CONSEJO LOCAL AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931439) (AYUNTAMIENTO DE CHICLANA DE LA FRONTERA)
-  - Description: La subvención tiene como objetivo financiar los gastos propios de actos del Consejo Local de Hermandades y Cofradías y gestionar subvenciones a las hermandades y cofradías pertenecientes al mismo, para el año 2026.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-810d-a351-c8c99902bd26 | Budget: 40.000 € | Reception: 24/09/2026
 - [SUBVENCIÓN NOMINATIVA MUSEO PICASSO MÁLAGA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921599) (CONSEJERÍA DE CULTURA Y DEPORTE)
   - Description: Subvención nominativa destinada a la Fundación Museo Picasso de Málaga para cubrir sus gastos de funcionamiento durante el año 2026.
   - Requirements: Entidad beneficiaria: Fundación Museo Picasso Málaga; Ser una organización sin ánimo de lucro; Cumplir con las obligaciones tributarias y frente a la Seguridad Social; No estar incursa en prohibiciones establecidas por la Ley General de Subvenciones
