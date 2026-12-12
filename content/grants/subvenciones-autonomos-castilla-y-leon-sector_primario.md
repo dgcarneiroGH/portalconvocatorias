@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 9
 publication_date: 2026-09-05
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-autonomos-castilla-y-leon-sector_primario
 ---
 
