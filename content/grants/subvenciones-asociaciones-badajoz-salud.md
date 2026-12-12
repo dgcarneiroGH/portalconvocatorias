@@ -1,19 +1,29 @@
 ---
 title: Ayudas para salud en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 13 ayudas activas en Badajoz para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 16 ayudas activas en Badajoz para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: salud
-count: 13
+count: 16
 publication_date: 2026-10-25
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-badajoz-salud
 ---
 
 # Ayudas para salud en Badajoz para Asociaciones y ong
 
-Ayudas activas (13):
+Ayudas activas (16):
 
+- [SUBVENCIÓN NOMINATIVA 2026. FEAFES EXTREMADURA. PROGRAMA DE  ATENCIÓN A FAMILIAS CON PERSONAS CON TRASTORNOS DE LA SALUD MENTAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941058) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-819c-835a-f96983492793 | Budget: 100.000 € | Reception: 10/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 29 DE OCTUBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN DE FAMILIARES Y ENFERMOS DE PARKINSON DE ALMENDRALEJO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944868) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81b4-8419-c01cae76fad4 | Budget: 5850 € | Reception: 25/11/2026
+- [BASES CON CONVOCATORIA DE LOS X PREMIOS DE LA PROVINCIA DE BADAJOZ  CORRESPONDIENTES AL AÑO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946835) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - Description: Los Premios de la Provincia de Badajoz reconocen a personas, colectivos o instituciones que contribuyen al progreso, bienestar y mejora de la sociedad en el territorio. Se dirigen a quienes mantienen una especial relación con la provincia de Badajoz o sus municipios y trabajan en iniciativas que generan riqueza, empleo o fomentan la igualdad.
+  - Requirements: Personas físicas, colectivos o instituciones; Tener una especial relación con la provincia de Badajoz o sus municipios; Respetar los principios y valores constitucionales y democráticos; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No estar incurso en prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones; No tener obligaciones por reintegro de subvenciones pendientes de pago
+  - notion_id: 43483f94-7b2c-8161-9d36-ec7350879bde | Budget: 24.000 € | Reception: 03/12/2026 | Start: 04/12/2026 | End: 01/03/2027
 - [CONCESIÓN DIRECTA 2026 A FAMUGEX PARA PROMOCIÓN DE LA SALUD EN LA MUJER GITANA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926445) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
   - Description: Subvención destinada a la financiación del programa 'Promoción de la salud en la mujer gitana' a cargo de la Federación de Asociaciones de mujeres gitanas de Extremadura, con el objetivo de mejorar la salud y bienestar de este grupo específico en la Comunidad Autónoma de Extremadura.
   - Requirements: Entidad solicitante debe ser la Federación de Asociaciones de mujeres gitanas de Extremadura; Cumplir con las normativas establecidas en la Ley 62011 de Subvenciones
