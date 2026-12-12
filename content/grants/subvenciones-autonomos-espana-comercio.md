@@ -1,23 +1,19 @@
 ---
 title: Ayudas para comercio en España para Pyme y autónomos
-description: "Recopilatorio de las 6 ayudas activas en España para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 5 ayudas activas en España para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: comercio
-count: 6
+count: 5
 publication_date: 2026-12-09
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-autonomos-espana-comercio
 ---
 
 # Ayudas para comercio en España para Pyme y autónomos
 
-Ayudas activas (6):
+Ayudas activas (5):
 
-- [CONCURSO AMBIENTEMOS LA NAVIDAD EN EL DISTRITO DE PATRAIX](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938526) (AYUNTAMIENTO DE VALENCIA)
-  - Description: La convocatoria tiene como objetivo estimular la ambientación navideña en el distrito de Patraix mediante un concurso para la decoración de escaparates de comercios locales, fomentando la participación de estos comercios y contribuyendo a un ambiente festivo y acogedor que dinamice la actividad económica y social del entorno.
-  - Requirements: Personas físicas y jurídicas titulares de un comercio local en la demarcación de Patraix; No estar incursas en causas de prohibición para obtener la condición de beneficiarios según el artículo 13 de la LGS; Estar al corriente de obligaciones tributarias con Hacienda Estatal, Ayuntamiento de València y Seguridad Social; Cumplir con obligaciones de reintegro de subvenciones
-  - notion_id: 42c83f94-7b2c-81d9-aef2-ea99df05870c | Budget: 900 € | Reception: 28/10/2026 | Start: 29/10/2026 | End: 10/12/2026
 - [RESOLUCIÓN DE 24 DE NOVIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS
 PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN KBIS 2027 LAS VEGAS (ESTADOS UNIDOS) DEL 2 AL 4 DE FEBRERO DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944663) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: La ayuda ICEX tiene como objetivo apoyar la participación de empresas españolas en la feria KBIS 2027 en Las Vegas, facilitando su acceso al mercado estadounidense y promoviendo contactos comerciales.
