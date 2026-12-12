@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: cultura
 count: 15
 publication_date: 2026-09-30
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-valencia-cultura
 ---
 
