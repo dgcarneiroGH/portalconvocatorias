@@ -1,19 +1,124 @@
 ---
 title: Ayudas para cultura en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 26 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 53 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 26
+count: 53
 publication_date: 2026-10-23
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-badajoz-cultura
 ---
 
 # Ayudas para cultura en Badajoz para Asociaciones y ong
 
-Ayudas activas (26):
+Ayudas activas (53):
 
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE FUENTE DE CANTOS. PARTICIPACIÓN EN EL OTOÑO FLAMENCO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941054) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8186-8087-c0a86eecf7e8 | Budget: 8000 € | Reception: 10/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE QUINTANA DE LA SERENA. PARTICIPACIÓN EN EL FESTIVAL GRANIROCK. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941055) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Subvención nominativa de la Junta de Extremadura al Ayuntamiento de Quintana de la Serena para financiar su participación en el Festival Granirock durante el año 2026.
+  - Requirements: Ser el Ayuntamiento de Quintana de la Serena; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; No tener deudas con la Hacienda Autonómica
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ed-aad5-cfdf0813f5a8 | Budget: 10.000 € | Reception: 10/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE JEREZ DE LOS CABALLEROS. FESTIVAL LOS TEMPLARIOS. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941056) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8123-9923-e45c8c1e4913 | Budget: 5000 € | Reception: 10/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN GESTORES CULTURALES DE EXTREMADURA. MUESTRA DE TEATRO Y JORNADAS DE MÚSICA PROFESIONAL. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941703) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81cc-8a6e-d04e1a2aa9d1 | Budget: 135.000 € | Reception: 12/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. FUNDACIÓN TRIÁNGULO. PARTICIPACIÓN EN EL FESTIVAL FANCINEQUEER. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941704) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-816e-8f57-e9dd65502aec | Budget: 22.000 € | Reception: 12/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. SOCIEDAD FILARMÓNICA DE BADAJOZ. FESTIVAL IBÉRICO DE MÚSICA DE BADAJOZ. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941934) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81de-a9f4-f55354933472 | Budget: 42.000 € | Reception: 13/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE MEDELLÍN. PARTICIPACIÓN EN EL METELLIUM MUSIC FESTIVAL. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941937) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8171-b6c2-fa70003c3abc | Budget: 20.000 € | Reception: 13/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 12 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN CULTURAL Y FOLCLÓRICA TIERRA DE BARROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942052) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Financia la realización de acciones de promoción y difusión del folclore local, dirigida a la Asociación Cultural y Folclórica Tierra de Barros de Almendralejo.
+  - Requirements: Ser asociación cultural sin ánimo de lucro (Asociación Cultural y Folclórica Tierra de Barros); Estar al corriente de obligaciones fiscales con el Ayuntamiento; Estar al corriente de obligaciones con la Seguridad Social; No estar incursa en prohibiciones del artículo 13 de la Ley 38/2003; Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones; Mantener la compatibilidad sin que el total de ayudas supere el coste de la actividad
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81f4-b5af-e550b304ce54 | Budget: 39.500 € | Reception: 13/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE TAMUREJO. FESTIVAL SIBERIANA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942566) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8110-b617-fec54d7fda24 | Budget: 11.000 € | Reception: 17/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE PUEBLA DE LA REINA. PARTICIPACIÓN EN EL  FESTIVAL ZOOROCK. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942567) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8160-89cf-ff7574dc8d9d | Budget: 6000 € | Reception: 17/11/2026
+- [CONVOCATORIA ABIERTA DE SUBVENCIONES DE LA DIPUTACIÓN DE BADAJOZ A ASOCIACIONES SIN FINES DE LUCRO  DE LA PROVINCIA DE BADAJOZ PARA LA CELEBRACIÓN DURANTE 2027 DE ACTIVIDADES EDUCATIVAS Y CULTURALES, ASÍ COMO PARA LA CELEBRACIÓN DE FIESTAS POPULARES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942719) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - notion_id: 43483f94-7b2c-8152-9025-ec92d6ac2bac | Budget: 425.000 € | Reception: 17/11/2026 | Start: 18/11/2026 | End: 30/06/2027
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA SOCIEDAD CULTURAL Y RECREATIVA OBRERO EXTREMEÑO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943109) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-818d-905e-dd809669bafb | Budget: 10.000 € | Reception: 18/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 19 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN CULTURAL CSI BADAJOZ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944034) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Financia la promoción y difusión de actividades de juegos de mesa como ocio alternativo, concedida a la Asociación Cultural CSI Badajoz.
+  - Requirements: Ser la Asociación Cultural CSI Badajoz con NIF G06563258; Estar al corriente de obligaciones fiscales con el Ayuntamiento; No estar incursa en prohibiciones del artículo 13 Ley 38/2003; No ser deudor por resolución de reintegro ni estar en falta con la Seguridad Social; Cumplir los objetivos y líneas de actuación del Convenio Regulador; Comunicar al Ayuntamiento en un mes la obtención de otras ayudas finalistas; Someterse a comprobaciones y seguimiento del Servicio de Atención Social y Participación Ciudadana; La subvención es finalista y no puede destinarse a fines distintos a la promoción de juegos de mesa
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ba-8dbb-f3856bd55e1d | Budget: 1500 € | Reception: 23/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CULTURAL DE BAILE FLAMENCO DE EXTREMADURA. PARTICIPACIÓN EN EL CONCURSO INTERNACIONAL DE BAILE FLAMENCO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944443) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81f7-bbc7-c4b0be88f6fa | Budget: 15.000 € | Reception: 24/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN DEL FORO AUDIOVISUAL Y LA CINEMATOGRAFÍA DE EXTREMADURA. PARTICIPACIÓN EN EL FORO HDR. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944584) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81cf-bd76-efebce16a9a7 | Budget: 5000 € | Reception: 25/11/2026
+- [SUBVENCIÓN NOMINATIVA A  LA ASOCIACIÓN DE LA VIRGEN Y MÁRTIR SANTA EULALIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944880) (AYUNTAMIENTO DE MÉRIDA)
+  - Description: Financia actividades de la Asociación de la Virgen y Mártir Santa Eulalia para la promoción de la Semana Santa y tradiciones religiosas y culturales vinculadas a Santa Eulalia, con un importe de 6.000 euros.
+  - Requirements: Beneficiaria: Asociación de la Virgen y Mártir Santa Eulalia.; Debe destinar la subvención a gastos que respondan a la naturaleza de las actividades subvencionadas.; Debe justificar documentalmente el cumplimiento de la finalidad y la aplicación de los fondos percibidos.; Debe cumplir con la obligación de divulgar la financiación municipal.; La subvención se concede mediante convenio de colaboración.
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-814d-898f-dbc26380a8f0 | Budget: 6000 € | Reception: 26/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA A LA ASOCIACIÓN CULTURAL ESMERARTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944898) (AYUNTAMIENTO DE MÉRIDA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8123-b2d5-d11cfbbb9f47 | Budget: 3000 € | Reception: 26/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA AYTO LA ROCA SIERRA. FESTIVAL AVES Y NATURALEZA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944953) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-817d-8805-fcc8b89d4329 | Budget: 10.000 € | Reception: 26/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIONES DE LA DIPUTACIÓN DE BADAJOZ PARA MUNICIPIOS Y EELL MENORES DE LA PROVINCIA DE BADAJOZ DESTINADAS A CELEBRACIÓN DE ACTIVIDADES CULTURALES, FIESTAS POPULARES Y PARA FUNCIONAMIENTO DE ESCUELAS MUNICIPALES DE MÚSICA Y UNIVERSIDADES POPULARES 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945202) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - Description: Subvenciones de la Diputación de Badajoz para municipios y entidades locales menores de la provincia destinadas a la celebración de actividades culturales, fiestas populares y al funcionamiento de escuelas municipales de música y universidades populares.
+  - Requirements: Ser municipio o entidad local menor de la provincia de Badajoz
+  - notion_id: 43483f94-7b2c-81d4-b0d4-c41d41d54b8e | Budget: 2.400.000 € | Reception: 27/11/2026 | Start: 30/11/2026 | End: 28/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE ZAFRA. PARTICIPACIÓN EN PREMIO LITERARIO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945487) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia al Ayuntamiento de Zafra para la organización y desarrollo del Premio Literario "Ciudad de Zafra" durante el año 2026, incluyendo la dotación del premio, la edición de la obra ganadora y la gala de entrega.
+  - Requirements: Ser el Ayuntamiento de Zafra; Aceptar la subvención en el plazo de diez días hábiles; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas con la Hacienda Autonómica
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810e-8480-d2194d2f1cbd | Budget: 7000 € | Reception: 30/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE CAMAPANARIO_FINALIZACIÓN DEL CENTRO CULTURAL_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945489) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia la finalización y adecuación de espacios para uso cultural en el Centro Cultural del Ayuntamiento de Campanario. La ayuda está dirigida exclusivamente a dicho municipio extremeño.
+  - Requirements: Ayuntamiento de Campanario; Estar al corriente de obligaciones tributarias con la Hacienda estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81d8-979c-e8bf51933507 | Budget: 200.000 € | Reception: 30/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 27 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DEL CONSERVATORIO OFICIAL DE MÚSICA "TOMÁS BOTE LAVADO"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946343) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Subvención directa de 8.000 € para financiar el Ciclo de Conciertos del Conservatorio Oficial de Música 'Tomás Bote Lavado' en Almendralejo.
+  - Requirements: Entidad beneficiaria: Conservatorio Oficial de Música 'Tomás Bote Lavado', NIF S0600348G.; Debe estar al corriente de obligaciones fiscales y de la Seguridad Social.; No incurrir en prohibiciones del artículo 13 de la Ley 38/2003.; Cumplir objetivos y líneas de actuación del convenio regulador.; Comunicar en un mes la obtención de otras subvenciones para la misma actividad.; Someterse a control y seguimiento de la actividad y finanzas.; Justificar gastos antes del 28 feb 2027 con memoria y detalle.; No usar fondos para fines distintos a la actividad subvencionada.; No superar el coste total de la actividad subvencionada.; Pago previo a justificación y a estar al corriente de obligaciones tributarias.; Firmar convenio regulador con el Ayuntamiento.; El órgano gestor es Servicio de Atención Social y Participación Ciudadana.
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-819b-8ab3-d518edf5d679 | Budget: 8000 € | Reception: 02/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE VILLAFRANCA DE LOS BARROS. CERTAMEN PEDRO BOTE LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947581) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia el apoyo al Certamen de Pedro Bote durante el año 2026. La ayuda va dirigida exclusivamente al Ayuntamiento de Villafranca de los Barros para la realización de actividades culturales y musicales.
+  - Requirements: Ayuntamiento de Villafranca de los Barros; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas con la Hacienda Autonómica; Aceptar la subvención en el plazo de diez días hábiles
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-817a-aaed-dcd4cf641b88 | Budget: 13.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CINE CLUB FORUM. FESTIVAL INÉDITO DE CINE. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947583) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia la realización del XXI Festival Inédito de Cine durante el año 2026. La ayuda está destinada exclusivamente a la Asociación Cine Club Forum.
+  - Requirements: Beneficiario único: Asociación Cine Club Forum; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas con la Hacienda Autonómica; Aceptar la subvención en el plazo de diez días hábiles desde su notificación
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81a5-a494-f9a7ba937ab3 | Budget: 15.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN GESTORES CULTURALES DE EXTREMADURA. OBSERVATORIO Y CENTRO DE DIFUSIÓN EXTREMEÑO DE LA CULTURA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947586) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia las actividades del Observatorio y Centro de Difusión Extremeño de la Cultura durante el año 2026. La ayuda está destinada exclusivamente a la Asociación Extremeña de Gestores Culturales para cubrir gastos de personal, difusión y desplazamientos.
+  - Requirements: Entidad beneficiaria: Asociación Extremeña de Gestores Culturales; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81fd-99b0-e3dafc0b9928 | Budget: 35.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN EXTREMLAB DESARROLLO CULTURAL. PARTICIPACIÓN EN EL PROYECTO "EXTREMLAB". LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947588) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención nominativa financia la participación de la Asociación Extremlab Desarrollo Cultural en el proyecto "Extremlab" durante el año 2026, incluyendo actividades de creación, exhibición cinematográfica, conciertos, mesas redondas y talleres.
+  - Requirements: Entidad beneficiaria: Asociación Extremlab Desarrollo Cultural; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; Aceptar la subvención en el plazo de diez días hábiles
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-818c-af6d-f32ab9d6e684 | Budget: 18.000 € | Reception: 09/12/2026
+- [BASES CON CONVOCATORIA DE SUBVENCIÓN DEL EXCMO. AYUNTAMIENTO DE ZAFRA DESTINADA A LA PARTICIPACIÓN EN LA CABALGATA DE SSMM LOS REYES
+MAGOS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947851) (AYUNTAMIENTO DE ZAFRA)
+  - Description: Financia la participación con carroza en la Cabalgata de los Reyes Magos 2027. Dirigida a asociaciones, entidades, colectivos, cofradías, grupos o similares sin ánimo de lucro de la ciudad de Zafra.
+  - Requirements: Ser asociación, entidad, colectivo, cofradía o grupo sin ánimo de lucro; Estar domiciliado o empadronado en la ciudad de Zafra
+  - notion_id: 43483f94-7b2c-811a-97da-c75765a10312 | Budget: 1800 € | Reception: 10/12/2026 | Start: 11/12/2026 | End: 23/12/2026
 - [SUBV. PLAN RDEM. NAVE DESTINADA A GIMNASIO Y ALMACEN. CASAS DE DON PEDRO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927579) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - Description: El objetivo de esta convocatoria es establecer un convenio para la gestión de las Casas de D. Pedro, posiblemente con fines culturales o turísticos, dentro de la Diputación de Badajoz.
   - Nominative Grant
