@@ -1,35 +1,23 @@
 ---
 title: Ayudas para patrimonio en Almería para Pyme y autónomos
-description: "Recopilatorio de las 7 ayudas activas en Almería para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Almería para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Almería
 beneficiario: Pyme y autónomos
 tag_seo: patrimonio
-count: 7
+count: 4
 publication_date: 2026-09-21
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-almeria-autonomos-patrimonio
 ---
 
 # Ayudas para patrimonio en Almería para Pyme y autónomos
 
-Ayudas activas (7):
+Ayudas activas (4):
 
-- [COFRADIA CRISTO BUENA MUERTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/889280) (AYUNTAMIENTO DE ROQUETAS DE MAR)
-  - Description: No se proporciona información sobre la convocatoria.
-  - Nominative Grant
-  - notion_id: 3e083f94-7b2c-8190-aaa1-f41b3db85ba6 | Budget: 57.000 € | Reception: 24/02/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [HERMANDAD VIRGEN DEL CARMEN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911191) (AYUNTAMIENTO DE ROQUETAS DE MAR)
-  - Description: No hay información disponible sobre el objetivo o el financiamiento de esta subvención.
-  - Nominative Grant
-  - notion_id: 3e083f94-7b2c-8192-b034-efa1725e68e1 | Budget: 10.000 € | Reception: 08/06/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [PARROQUIA S. JOAQUIN Y STA. ANA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911294) (AYUNTAMIENTO DE ROQUETAS DE MAR)
   - Description: No se proporciona información sobre los objetivos o el uso de la subvención.
   - Nominative Grant
   - notion_id: 3e083f94-7b2c-812a-9b18-ce26a316e541 | Budget: 23.400 € | Reception: 08/06/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [COFRADIA NTRA. SRA. DOLORES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911451) (AYUNTAMIENTO DE ROQUETAS DE MAR)
-  - Description: No hay información disponible sobre el objetivo o la financiación de esta subvención.
-  - Nominative Grant
-  - notion_id: 3e083f94-7b2c-81cb-904a-c3ee8bf13bae | Budget: 10.000 € | Reception: 09/06/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [PARROQUIA STA. TERESA JESUS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911743) (AYUNTAMIENTO DE ROQUETAS DE MAR)
   - Description: No se proporciona información sobre el objetivo de la subvención o lo que financia.
   - Nominative Grant
