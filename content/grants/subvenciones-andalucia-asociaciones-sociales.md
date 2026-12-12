@@ -1,23 +1,19 @@
 ---
 title: Ayudas sociales en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 6 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 5 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 6
+count: 5
 publication_date: 2026-11-11
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-andalucia-asociaciones-sociales
 ---
 
 # Ayudas sociales en Andalucia para Asociaciones y ong
 
-Ayudas activas (6):
+Ayudas activas (5):
 
-- [CONVENIO HERMANDAD DE VALME 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/913973) (AYUNTAMIENTO DE DOS HERMANAS)
-  - Description: Este convenio de colaboración busca otorgar una subvención a la Pontificia, Real e Ilustre Hermandad de Nuestra Señora de Valme Coronada y San Fernando para financiar actividades culturales y festivas durante el ejercicio 2026.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-81ef-8e64-c8395dfbbb52 | Budget: 15.600 € | Reception: 18/06/2026
 - [PRÓRROGA CONVENIO FEDERACIÓN DE ASOCIACIONES DE VECINOS "UNIDAD NAZARENA" 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914200) (AYUNTAMIENTO DE DOS HERMANAS)
   - Description: Subvención destinada a la Federación de Asociaciones Vecinales Unidad Nazarena para apoyar sus actividades de participación ciudadana y colaboración con el Ayuntamiento de Dos Hermanas.
   - Nominative Grant
