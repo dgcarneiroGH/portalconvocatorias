@@ -1,19 +1,27 @@
 ---
 title: Ayudas para familias en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 10 ayudas activas en Badajoz para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 12 ayudas activas en Badajoz para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: familias
-count: 10
+count: 12
 publication_date: 2026-10-27
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-badajoz-familias
 ---
 
 # Ayudas para familias en Badajoz para Asociaciones y ong
 
-Ayudas activas (10):
+Ayudas activas (12):
 
+- [SUBVENCIÓN NOMINATIVA 2026. FUNDACIÓN ICARO. ACOGIDA A MENORES AFECTADOS DE CÁNCER Y SUS FAMILIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941057) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8186-986f-ecf554c6f7e8 | Budget: 15.000 € | Reception: 10/11/2026
+- [SUBVENCIÓN NOMINATIVA A UNRWA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944883) (AYUNTAMIENTO DE MÉRIDA)
+  - Description: Financia el proyecto 'Aulas contra la destrucción: restaurando el acceso a la educación para la infancia refugiada de Palestina en Gaza', dirigido a la Asociación Comité Español de la UNRWA.
+  - Requirements: Organización sin ánimo de lucro con CIF G-84334903; Al corriente de obligaciones tributarias y Seguridad Social; No deudora del Ayuntamiento de Mérida; Cumple requisitos exigidos para beneficiaria
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-811a-8972-c0b0847f6a6d | Budget: 100.000 € | Reception: 26/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CONCESIÓN DIRECTA 2026 A NUESTRA SEÑORA DE LA ASUNCIÓN PARA INTERVENCIÓN SOCIOEDUCATIVA DIRIGIDAS A FAMILIAS CON MENORES EN SITUACIÓN DE EXCLUSIÓN SOCIAL EN EL BARRIO DEL GURUGÚ Y COLORINES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926313) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
   - Description: Esta subvención está destinada a financiar un programa de intervención socioeducativa dirigido a familias con menores en situación de exclusión social en el barrio del Gurugú y Colorines, en la Comunidad Autónoma de Extremadura.
   - Nominative Grant
