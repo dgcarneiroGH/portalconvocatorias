@@ -1,0 +1,192 @@
+---
+title: Ayudas para deportes en Cáceres para Asociaciones y ong
+description: "Recopilatorio de las 53 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+region: Cáceres
+beneficiario: Asociaciones y ong
+tag_seo: deportes
+count: 53
+publication_date: 2026-12-12T11:01:38.194Z
+last_update_date: 2026-12-12
+slug: subvenciones-asociaciones-caceres-deportes
+---
+
+# Ayudas para deportes en Cáceres para Asociaciones y ong
+
+Ayudas activas (53):
+
+- [SUBVENCIÓN NOMINATIVA 2026 A LA REAL FEDERACIÓN EXTREMEÑA DE FÚTBOL PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939780) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81c6-996c-efdf2f652c74 | Budget: 984.900 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE GOLF PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939783) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8129-a294-c28d24fa41d7 | Budget: 27.000 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE KÁRATE Y DA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939786) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8140-a413-df9f70182193 | Budget: 78.750 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TRIATLÓN Y P. M.  PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939896) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8106-b1d9-f9eccfede6e1 | Budget: 94.500 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE DPDF PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939898) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Subvención nominativa de 18.750,00 € para la Federación Extremeña de Deportes para Personas con Discapacidad Física, destinada al desarrollo de sus funciones propias y delegadas y a la organización y desarrollo de los Juegos Extremeños de Deporte (JUDEX) y Juegos Extremeños de Deporte Especial (JEDES) en 2026.
+  - Requirements: Federación Extremeña de Deportes para Personas con Discapacidad Física (NIF G10108645).; Al corriente de obligaciones tributarias y de Seguridad Social, sin deudas con Hacienda Autonómica.; Aceptar la subvención en plazo de cinco días hábiles.; Emplear la ayuda exclusivamente para conceptos subvencionables.; Justificar gastos y pagos según régimen justificativo.; No incurrir en causas de prohibición de la Ley 6/2011.; Presentar proyecto deportivo con solicitud.; Personal técnico cualificado según Ley 15/2015.
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81cb-b4bc-f96876a81116 | Budget: 18.750 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE ATLETISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943137) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8196-946e-c948c4f21942 | Budget: 278.250 € | Reception: 19/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TENIS PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943531) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bf-9b2a-e0a77f022fc1 | Budget: 91.350 € | Reception: 20/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CASARES DE LAS HURDES PARA MEJORA DE INSTALACIONES DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943532) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-816e-8e8a-ca3a233ac38e | Budget: 39.999,99 € | Reception: 20/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CILLEROS PARA PISTAS DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943534) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8122-b389-fefb856ac5ff | Budget: 35.000 € | Reception: 20/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE BALONCESTO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943869) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81a8-b87a-db833e0d5801 | Budget: 499.500 € | Reception: 23/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TAEKWONDO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943876) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-811d-9583-effa15f2cbe1 | Budget: 10.000 € | Reception: 23/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. TORREJONCILLO PARA PISTA DE ATLETISMO DE TARTÁN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944298) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ce-b71c-e7c17c05de94 | Budget: 200.000 € | Reception: 24/11/2026
+- [SUBVENCIÓN NOMINATIVA CAURIA CLUB DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944761) (AYUNTAMIENTO DE CORIA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8111-9783-ec283762e792 | Budget: 400 € | Reception: 25/11/2026 | Start: 20/11/2026 | End: 31/01/2027
+- [SUBVENCIÓN NOMINATIVA C.D. BALONCESTO CIUDAD DE CORIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944768) (AYUNTAMIENTO DE CORIA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8170-96f4-f6fbdb546164 | Budget: 2500 € | Reception: 25/11/2026 | Start: 20/11/2026 | End: 31/01/2027
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE BÁDMINTON PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945922) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81f3-be38-c57c7cf7586c | Budget: 21.000 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE RUGBY PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945926) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8194-8c89-e3b9597a72fd | Budget: 26.250 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE VOLEIBOL PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945932) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-815e-874d-c67f47e9516f | Budget: 352.800 € | Reception: 01/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO.HOLGUERA  PARA CONSTRUCCIÓN DE PISTA DE PÁDEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946065) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81e3-a13e-cee0dc01d922 | Budget: 40.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CORIA PARA MEJORA CAMPO FÚTBOL MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946066) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-819a-b0ae-d0fd8881f83a | Budget: 120.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. BOTIJA PARA COMPLEJO DEPORTIVO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947608) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8153-97fd-df5305a51306 | Budget: 50.000 € | Reception: 10/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. EL TORNO PARA PISTA DE PÁDEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947609) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8109-9dbe-d9ffe453ab7a | Budget: 100.000 € | Reception: 10/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CASATEJADA PARA REMODELACIÓN DE INSTALACIONES DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947614) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-811a-84be-fef36783322d | Budget: 39.930 € | Reception: 10/12/2026
+- [SN A LA ASOCIACIÓN DEPORTIVA MOTOCLUB LAS ARENAS PARA LA FINANCIACIÓN DE LOS GASTOS DERIVADOS DE LA ORGANIZACIÓN DEL CAMPEONATO DE ESPAÑA ÉLITE DE MOTOCROSS DURANTE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921210) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la organización del Campeonato de España Élite de Motocross durante el año 2026, contribuyendo al desarrollo de actividades deportivas en el territorio de la Diputación Provincial de Cáceres.
+  - Requirements: Entidad beneficiaria debe ser Motoclub Las Arenas; CIF: G10329498
+  - notion_id: 40683f94-7b2c-81f4-b8a7-d2f61b5ac6dd | Budget: 10.000 € | Reception: 23/07/2026
+- [SN A LA ASOCIACIÓN DEPORTIVA PICOTA BIKE PARA LA ORGANIZACIÓN DE LA CARRERA PICOTA BIKE RACE DURANTE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921212) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar la organización de la carrera Picota Bike Race durante el año 2026, promoviendo actividades deportivas en el territorio de la Diputación Provincial de Cáceres.
+  - Requirements: Asociación Deportiva Picota Bike con CIF G10456457
+  - notion_id: 40683f94-7b2c-81d6-a96a-c11d69d1326c | Budget: 6000 € | Reception: 23/07/2026
+- [SN A LA FUNDACIÓN JÓVENES Y DEPORTE PARA LA ORGANIZACIÓN DEL PROYECTO DIPUTACIÓN DEPORTIVA DURANTE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921224) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la organización del Proyecto Diputación Deportiva durante el año 2026, que incluye la realización de actividades deportivas en el territorio de la Diputación Provincial de Cáceres.
+  - notion_id: 40683f94-7b2c-8172-a9b2-fc363e19d4fd | Budget: 60.000 € | Reception: 23/07/2026
+- [SN A AMIGOS DE LA GIMNASIA DE EXTREMADURA PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA CELEBRACIÓN DE LA GRAN GALA BENÉFICA 30 GIMNASTRADA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921871) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes derivados de la celebración de la Gran Gala Benéfica 30 Gimnastrada, un espectáculo deportivo y artístico que promueve la gimnasia y los valores del deporte en la sociedad extremeña.
+  - notion_id: 40683f94-7b2c-81ce-9a2d-fa0dc3ecd0d4 | Budget: 2500 € | Reception: 28/07/2026
+- [SN AL CLUB DEPORTIVO JERTE PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA CELEBRACIÓN DE LA CARRERA GARGANTA DE LOS INFIERNOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921877) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar la celebración de la Carrera Garganta de los Infiernos, promoviendo el reconocimiento de la Reserva Natural del Valle del Jerte y fomentando la promoción turística, patrimonial y social de Extremadura.
+  - notion_id: 40683f94-7b2c-810e-9084-e814eb6d744e | Budget: 6000 € | Reception: 28/07/2026
+- [SN A LA ASOC. DE HERMANAMIENTOS DE CORIA PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE LA CARRERA RETO SOLIDARIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921885) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes derivados de la organización y celebración de la Carrera 2026 reto solidario, un evento que promueve la solidaridad, el deporte y el desarrollo económico y social en las ciudades de Les Herberies y Coria, contribuyendo así a la convivencia y al bienestar de los pueblos de la provincia de Cáceres.
+  - notion_id: 40683f94-7b2c-812b-bcd6-cd1368c81920 | Budget: 9000 € | Reception: 28/07/2026
+- [SN A LA FEDERACIÓN EXTREMEÑA DE DEPORTES DE PARÁLISIS CEREBRAL FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL CAMPEONATO DE ESPAÑA DE BOCCIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921897) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar los gastos relacionados con la organización y celebración del Campeonato de España de Boccia 2026, promoviendo tanto el deporte inclusivo como la inclusión de personas con discapacidad por parálisis cerebral, además de generar beneficios económicos para la provincia de Cáceres.
+  - notion_id: 40683f94-7b2c-8132-a5ae-e4077ae183d5 | Budget: 5000 € | Reception: 28/07/2026
+- [SN A LA FEDERACIÓN EXTREMEÑA DE BÁDMINTON PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN DEL CAMPEONATO DE ESPAÑA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921916) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención de 10.000 euros está destinada a financiar los gastos derivados de la organización del Campeonato de España de Bádminton, con el objetivo de impulsar la promoción del deporte en la región y reforzar la proyección institucional de Cáceres como sede de competencias deportivas nacionales.
+  - notion_id: 40683f94-7b2c-814c-8e4d-ddc5b20bd4cf | Budget: 10.000 € | Reception: 28/07/2026
+- [SN A MANCOMUNIDAD TRASIERRA – TIERRAS DE GRANADILLA PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE UN EVENTO DEPORTIVO SOLIDARIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921922) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes de un evento deportivo solidario destinado a recaudar fondos para ayudar a paliar los daños causados por los incendios forestales del verano pasado en los municipios afectados.
+  - notion_id: 40683f94-7b2c-814e-8c1c-d1b37a1007b2 | Budget: 11.500 € | Reception: 28/07/2026
+- [SN AL AYUNTAMIENTO DE SANTIAGO DEL CAMPO PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE UN EVENTO DEPORTIVO Y OTRA SERIE DE ACTIVIDADES DEPORTIVAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921934) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Financiar gastos corrientes para la organización y celebración de un evento deportivo y otras actividades deportivas que fomenten la actividad física, promuevan el turismo local y ofrezcan opciones de ocio saludable.
+  - notion_id: 40683f94-7b2c-817c-a44f-f4883a9787dd | Budget: 4000 € | Reception: 28/07/2026
+- [SN A LA FEDERACIÓN EXTREMEÑA DE ATLETISMO PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL CAMPEONATO DE ESPAÑA SUB23 DE ATLETISMO AL AIRE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921963) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos relacionados con la organización y celebración del Campeonato de España Sub-23 de Atletismo, promoviendo el deporte en la región de Cáceres y mejorando la proyección institucional de la provincia a nivel nacional.
+  - notion_id: 40683f94-7b2c-811e-a99a-ca02cd5c4313 | Budget: 40.000 € | Reception: 28/07/2026
+- [SN A LA ASOCIACIÓN BRIDGE DE EXTREMADURA , PARA LA ORGANIZACIÓN Y CELEBRACIÓN DEL PRIMER TORNEO NACIONAL DE BRIDGE CIUDAD DE CÁCERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923393) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar la organización y celebración del Primer Torneo Nacional de Bridge Ciudad de Cáceres, promoviendo la práctica del Bridge como deporte y beneficiando económicamente a la región de Cáceres.
+  - notion_id: 40683f94-7b2c-81b1-9691-c67232f23660 | Budget: 15.000 € | Reception: 04/08/2026
+- [SN AL AYUNTAMIENTO DE CAMPO LUGAR PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE LA VUELTA CICLISMO JUNIOR AL PORVENIR 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923396) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes para la organización y celebración de la Vuelta Ciclista Junior al Porvenir, promoviendo la actividad física, el turismo local y una alternativa de ocio saludable para la población, especialmente los jóvenes.
+  - Requirements: Ayuntamiento de Campo Lugar como solicitante; Ser un evento deportivo; Contribuir al fomento de hábitos saludables
+  - notion_id: 40683f94-7b2c-815f-853e-c942325cf31b | Budget: 8000 € | Reception: 04/08/2026
+- [SN A LA ENTIDAD DEPORTIVA CÁCERES CIUDAD DEL BALONCESTO PARA LA PARTICIPACIÓN EN LA FASE DE ASCENSO A LA LIGA PRIMERA FEB DE BALONCESTO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923416) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes derivados de la participación en la fase de ascenso a la liga Primera FEB de Baloncesto, promoviendo así la práctica del baloncesto y el beneficio económico para el territorio de Cáceres.
+  - Requirements: Entidad Deportiva Cáceres Ciudad del Baloncesto puede solicitar; Participación en la fase de ascenso a la liga Primera FEB
+  - notion_id: 40683f94-7b2c-81b2-a1ad-c65d56490ecc | Budget: 2000 € | Reception: 04/08/2026
+- [SN A LA ASOC DEPORTIVA VOLEIBOL MIAJADAS PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DEL DEL APOYO FASE DE ASCENSO A PRIMERA NACIONAL SENIOR FEMENINA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923461) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar los gastos corrientes de la Asociación Deportiva Miajadas para apoyar su fase de ascenso a la Primera Nacional Senior Femenina, promoviendo así el deporte del voleibol en la región de Extremadura.
+  - notion_id: 40683f94-7b2c-81de-be6e-eafce7fae99c | Budget: 2000 € | Reception: 04/08/2026
+- [SN A LA ASOC DEPORTIVA Y SOCIOCULTURAL DRAGONAS DEL JERTE PARA LA FINANCIACIÓN DE LOS GASTOS DE INVERSIÓN DERIVADOS DE LA ADQUISICIÓN DE PALAS PARA EL BARCO DRAGÓN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924625) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la adquisición de material deportivo, específicamente palas para el barco dragón, para las actividades de un grupo de mujeres que han sido operadas de cáncer de mama, promoviendo su recuperación y bienestar a través de la actividad física y el trabajo en equipo.
+  - notion_id: 40683f94-7b2c-81b0-bb92-fca6161b11ab | Budget: 1000 € | Reception: 11/08/2026
+- [SN A LA ASOCIACIÓN DEPORTIVA CÁCERES CLUB DE BALONCESTO AL-QAZERES PARA LA PARTICIPACIÓN DEL EQUIPO DE PRIMERA NACIONAL FEMENINO EN LA FASE DE ASCENSO A LA LIGA FEMENINA 2. 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929522) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes derivados de la participación del equipo femenino de baloncesto en la fase de ascenso a la liga femenina 2, promoviendo así el desarrollo del baloncesto y el apoyo a los clubes y equipos femeninos en Cáceres.
+  - Requirements: Asociación Deportiva Cáceres Club de Baloncesto Alqazeres debe estar registrada.; El proyecto debe estar relacionado con la participación en ligas superiores.
+  - notion_id: 40683f94-7b2c-8193-8e0e-ec4a165d109c | Budget: 2500 € | Reception: 15/09/2026
+- [SN A LA FUNDACIÓN DE LA GUARDIA CIVIL PARA LA ORGANIZACIÓN Y CELEBRACIÓN DE LA III CARRERA SOLIDARIA Y ACTOS DEL DÍA DE LA PATRONA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929532) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la organización y celebración de la III Carrera Solidaria y los actos del día de la Patrona en 2026, fomentando las tradiciones culturales y mejorando la convivencia en el territorio provincial a través de actividades culturales, deportivas y de solidaridad.
+  - notion_id: 40683f94-7b2c-81ce-8b63-e535588df73b | Budget: 12.000 € | Reception: 15/09/2026
+- [SN A LA ASOCIACIÓN DEPORTIVA BOMBEROS DE CÁCERES PARA LA PARTICIPACIÓN EN EL CAMPEONATO DE ESPAÑA DE FÚTBOL 7. 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929542) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos relacionados con la participación de la Asociación Deportiva Bomberos Cáceres en el XXV Campeonato de España de Fútbol 7 Bomberos 2026 en Gijón, promoviendo así la práctica del deporte y el intercambio de experiencias entre servicios de bomberos.
+  - Requirements: Asociación Deportiva Bomberos Cáceres; Cumplir con los requisitos establecidos en la Ordenanza General de Subvenciones de la Diputación de Cáceres; Estar al corriente con AEAT, TGSS y Tesorería provincial
+  - notion_id: 40683f94-7b2c-8178-904d-f670ed181aac | Budget: 4000 € | Reception: 15/09/2026
+- [CONVOCATORIA DE SUBVENCIONES PARA EL DESARROLLO Y FOMENTO DE LA ACTIVIDAD DEPORTIVA EN LA CIUDAD DE CÁCERES, TEMPORADA 2.025/26 (DEPORTE BASE)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930782) (AYUNTAMIENTO DE CÁCERES)
+  - Description: El Ayuntamiento de Cáceres ofrece subvenciones para apoyar el desarrollo y fomento de la actividad deportiva en la ciudad durante la temporada 202526, dirigidas principalmente a asociaciones, clubes y entidades deportivas que trabajen con deportistas de 6 a 19 años y personas con discapacidad, sin límite de edad.
+  - notion_id: 40683f94-7b2c-81a6-ac9a-e51a194d9433 | Budget: 185.000 € | Reception: 21/09/2026
+- [SN AL CLUB DEPORTIVO PICKYPADEL & ARS PARA LA ORGANIZACIÓN DEL CAMPEONATO DE ESPAÑA DE SELECCIONES AUTONÓMICAS EN SILLA DE RUEDAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931580) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la organización del Campeonato de España de selecciones autonómicas en silla de ruedas, promoviendo el deporte en la provincia de Cáceres y contribuyendo al desarrollo sostenible y socioeconómico del territorio.
+  - notion_id: 40683f94-7b2c-81a8-aecc-df18746747cc | Budget: 2000 € | Reception: 24/09/2026
+- [SN AL CLUB DEPORTIVO JOSEFINAS TRINITARIAS DE CÁCERES PARA FINANCIAR LA PARTICIPACIÓN EN EL CAMPEONATO DE ESPAÑA MINI 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931585) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención está destinada a financiar los gastos relacionados con la participación del Club Deportivo Josefinas Trinitarias de Cáceres en el Campeonato de España Mini de Baloncesto, con el objetivo de fomentar la práctica del baloncesto y apoyar la representación de Cáceres a nivel nacional.
+  - notion_id: 40683f94-7b2c-81be-a747-c32a31c2c5ae | Budget: 4000 € | Reception: 24/09/2026
+- [SN A LA ASOCIACIÓN DE ENFERMOS DE ESCLEROSIS MÚLTIPLE PARA LA FINANCIACIÓN DE LOS GASTOS INVENTARIABLES DERIVADOS DE LA ADQUISICIÓN E INSTALACIÓN DE UNA SILLA HIDRÁULICA EN LA PISCINA DE LA FACULTAD DE CIENCIAS DEL DEPORTE DE CÁCERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932869) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo la financiación de los gastos para la adquisición e instalación de una silla hidráulica en la piscina de la Facultad de Ciencias del Deporte de Cáceres, permitiendo así el acceso a personas con movilidad reducida para realizar terapias acuáticas y promoviendo la igualdad de oportunidades en la población.
+  - Requirements: Asociación de Enfermos de Esclerosis Múltiple; CIF G75541813; Cumplir con las obligaciones fiscales; Estar al corriente de pagos con la Diputación
+  - notion_id: 40683f94-7b2c-8194-bcb8-d8532634232d | Budget: 1773 € | Reception: 01/10/2026
+- [SN A LA FEDERACIÓN EXTREMEÑA DE BALONCESTO PARA FINANCIAR LA REALIZACIÓN DE ACTIVIDADES DEPORTIVAS EN EL TERRITORIO DE LA PROVINCIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933751) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Subvención nominativa de 7.000 euros para la organización del Torneo Internacional Cáceres Ciudad del Deporte en 2026, con el fin de promover el deporte y contribuir al desarrollo social y económico del territorio en la provincia de Cáceres.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81da-95da-fed44696b8d5 | Budget: 7000 € | Reception: 06/10/2026
+- [SN A LA ASOCIACIÓN DE MAYORES LA LAGUNA HOGAR DEL PENSIONISTA DE PIORNAL PARA LA ADQUISICIÓN DE MATERIAL DEPORTIVO INVENTARIABLE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933757) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la adquisición de material deportivo para promover un envejecimiento activo, saludable y la participación social de personas mayores, contribuyendo al bienestar de la población en la provincia de Cáceres.
+  - Requirements: Asociación de Mayores La Laguna Hogar del Pensionista de Piornal; CIF G10138584; Estar al corriente de obligaciones tributarias y de la Seguridad Social; No tener pendiente reintegros en vía ejecutiva con la Diputación Provincial
+  - notion_id: 40683f94-7b2c-818f-8700-e59360e0729f | Budget: 5000 € | Reception: 06/10/2026
+- [SN A LA ENTIDAD LOCAL MENOR DE VALDESALOR PARA LA REALIZACIÓN DE ACTIVIDADES DEPORTIVAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933758) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Subvención nominativa de 5.000 euros para la realización de actividades deportivas, específicamente un Concurso de Dardos, en la provincia de Cáceres durante 2026. Su objetivo es promover y difundir esta disciplina deportiva.
+  - Requirements: Entidad Local Menor de Valdesalor; Cumplir con los requisitos de la Ordenanza General de Subvenciones de la Diputación de Cáceres
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-810e-9d75-e01b27f18ece | Budget: 5000 € | Reception: 06/10/2026
+- [SN AL CLUB POLIDEPOTIVO BROCENSE PARA FINANCIAR LOS GASTOS DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE ACTIVIDADES DE PROMOCIÓN, DIFUSIÓN Y CAPTACIÓN PARA MANTENIMIENTO DEL CLUB 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935135) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar actividades de promoción, difusión y captación para el mantenimiento del Club Polideportivo Brocense. Busca atraer nuevos deportistas de pueblos cercanos y soportar los gastos relacionados con la actividad deportiva, contribuyendo así al desarrollo social y económico de la región.
+  - notion_id: 40683f94-7b2c-8146-84ce-f28d1c63a2fe | Budget: 5000 € | Reception: 14/10/2026
+- [SN AL CLUB DEPORTIVO MMA REVOLUTUM PARA LA ORGANIZACIÓN DEL V TORNEO REVOLUTUM TIERRA DE CONQUISTADORES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935138) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar la organización del V Torneo Revolutum Tierra de Conquistadores durante 2026, fomentando la promoción del deporte en la provincia de Cáceres y contribuyendo al desarrollo social y económico del territorio.
+  - notion_id: 40683f94-7b2c-8145-bb4e-d51a0cef24d9 | Budget: 3000 € | Reception: 14/10/2026
+- [SN AL CLUB DEPORTIVO CORIA EMISAN PARA LA EJECUCIÓN DE INVERSIONES DE MEJORA, AMPLIACIÓN Y MODERNIZACIÓN DEL ESTADIO LA ISLA DE CORIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935140) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención está destinada a financiar la instalación de un graderío desmontable y otras mejoras en el Estadio La Isla de Coria, con el objetivo de fomentar el deporte base y de élite, así como la educación, formación integral, salud y participación ciudadana en actividades físico-deportivas.
+  - notion_id: 40683f94-7b2c-8102-a55f-f9f1397a0cef | Budget: 200.000 € | Reception: 14/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA  FEDERACIÓN EXTREMEÑA DE TIRO CON ARCO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935668) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: La subvención se destina a la Federación Extremeña de Tiro con Arco para el desarrollo de funciones propias y delegadas, así como para la organización y desarrollo de los Juegos Deportivos Extremeños (JUDEX) y Juegos Extremeños del Deporte Especial (JEDES) durante el ejercicio 2026.
+  - Requirements: La entidad solicitante debe ser la Federación Extremeña de Tiro con Arco.; No estar incursada en causas de prohibición para percibir subvenciones públicas.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8136-8bb5-e5af19c5f569 | Budget: 52.500 € | Reception: 16/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE ESGRIMA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936015) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: La subvención nominativa tiene como objetivo apoyar a la Federación Extremeña de Esgrima en el desarrollo de sus funciones y en la promoción del deporte durante el ejercicio 2026.
+  - Requirements: Federación Extremeña de Esgrima como solicitante; No estar incursa en causa de prohibición para percibir subvenciones públicas
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8170-804f-fbd0c32eeb01 | Budget: 3000 € | Reception: 19/10/2026
