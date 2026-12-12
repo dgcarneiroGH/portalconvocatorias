@@ -5,8 +5,8 @@ region: Canarias
 beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 4
-publication_date: 2026-12-11
-last_update_date: 2026-12-11
+publication_date: 2026-12-12
+last_update_date: 2026-12-12
 slug: subvenciones-autonomos-canarias-empleo
 ---
 
