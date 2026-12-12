@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Tarragona para Asociaciones y ong
-description: "Recopilatorio de las 29 ayudas activas en Tarragona para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 28 ayudas activas en Tarragona para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Tarragona
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 29
+count: 28
 publication_date: 2026-08-27
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-tarragona-cultura
 ---
 
 # Ayudas para cultura en Tarragona para Asociaciones y ong
 
-Ayudas activas (29):
+Ayudas activas (28):
 
 - [CONVENIO DE COLABORACIÓN ENTRE LA ENTIDAD GUUP PESSEBRISTA DEL VENDRELL Y EL AYUNTAMIENTO DEL VENDRELL PARA EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938230) (AYUNTAMIENTO DE VENDRELL, EL)
   - Description: La subvenció té com a objectiu donar suport a entitats que fomenten la cultura, en aquest cas, el Grup Pessebrista del Vendrell, per continuar la tradició de pessebres i diorames i promoure aquesta pràctica entre els infants.
@@ -74,10 +74,6 @@ Ayudas activas (29):
   - Description: No hay información disponible sobre el objetivo de la subvención.
   - Nominative Grant
   - notion_id: 40683f94-7b2c-81a3-90f6-d7d490649cca | Budget: 6900 € | Reception: 21/09/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVENIO DE COLABORACIÓN ENTRE COFRADIA DE LES ANNES Y EL AYUNTAMIENTO DEL VENDRELL PARA EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930675) (AYUNTAMIENTO DE VENDRELL, EL)
-  - Description: No se proporciona información sobre la subvención ni sobre sus objetivos.
-  - Nominative Grant
-  - notion_id: 40683f94-7b2c-8182-acf5-fd7699c15ffb | Budget: 5000 € | Reception: 21/09/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE BORINOT DE FOC DEL VENDRELL Y EL AYUNTAMIENTO DEL VENDRELL PARA EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930685) (AYUNTAMIENTO DE VENDRELL, EL)
   - Description: No se dispone de información sobre la convocatoria.
   - Nominative Grant
