@@ -1,19 +1,50 @@
 ---
 title: Ayudas sociales en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 31 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 37 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 31
+count: 37
 publication_date: 2026-10-22
-last_update_date: 2026-12-11
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-badajoz-sociales
 ---
 
 # Ayudas sociales en Badajoz para Asociaciones y ong
 
-Ayudas activas (31):
+Ayudas activas (37):
 
+- [CONCESIÓN DIRECTA 2026 AL INSTITUTO MUNICIPAL DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DE BADAJOZ PARA LA FINANCIACIÓN DEL PROGRAMA DE DESARROLLO GITANO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940494) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8197-969f-da8194939924 | Budget: 38.114,44 € | Reception: 06/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 11 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA HERMANDAD DE NUESTRO PADRE JESÚS DEL GRAN PODER](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941635) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81f2-9c8d-c69652f7321a | Budget: 2600 € | Reception: 12/11/2026
+- [SUBV. DIRECTA 2026 CRUZ ROJA ESPAÑOLA, COFINAN. PROYECTOS INSERCIÓN LABORAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942569) (SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE))
+  - notion_id: 43483f94-7b2c-81a4-8e75-cf3e9be00916 | Budget: 85.000 € | Reception: 17/11/2026
+- [CONVOCATORIA SUBVENCIONES PARA ASOCIACIONES Y ENTIDADES SIN ÁNIMO DE LUCRO CON SEDE O DELEGACIÓN PERMANENTE EN LA PROVINCIA DE BADAJOZ QUE DESARROLLEN PROYECTOS DE ACCIÓN SOCIAL DURANTE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943079) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - notion_id: 43483f94-7b2c-8114-8438-e5e971e477aa | Budget: 2.000.000 € | Reception: 18/11/2026 | Start: 19/11/2026 | End: 18/12/2026
+- [CONVOCATORIA DE SUBVENCIONES DE LA DIPUTACION DE BADAJOZ ,PARA FINANCIAR INVERSIONES NECESARIAS PARA EL DESARROLLO DE SUS ACTIVIDADES Y/O PROGRAMAS DE CARACTER SOCIAL DUANTE EL EJERCICIO ECONOMICO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943907) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - notion_id: 43483f94-7b2c-81bc-b85b-f773dbbef341 | Budget: 500.000 € | Reception: 23/11/2026 | End: 31/10/2027
+- [CONVENIO POR EL QUE SE ARTICULA LA CONCESIÓN DIRECTA DE UNA SUBVENCIÓN A LA FUNDACIÓN VÍCTIMAS DEL TERRORISMO PARA EL DESARROLLO, DURANTE EL AÑO 2026, DEL PROYECTO DE “SENSIBILIZACIÓN Y FORTALECIMIENTO DE LA CONVIVENCIA SOCIAL EN EL ÁMBITO DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944366) (SECRETARÍA GENERAL - VICEPRESIDENCIA Y C. DE PRESIDENCIA, COORDINACIÓN DE LA ACCIÓN DE GOBIERNO, INTERIOR Y EMERGENCIAS)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8194-a820-d33562ad32bd | Budget: 20.000 € | Reception: 24/11/2026
+- [CONVENIO DE COLABRACION ENTRE EL ILMO AYTO DE DON BENITO Y LA HERMANDAD NTRA SRA DE LAS CRUCES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944367) (AYUNTAMIENTO DE DON BENITO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-815a-b25f-e38dc08b7201 | Budget: 7000 € | Reception: 24/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN DE VECINOS DE LA BARRIADA DE LA PAZ PARA EL AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944870) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81fa-bdff-d0a17c227b16 | Budget: 1500 € | Reception: 25/11/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 26 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE HERMANDAD Y COFRADÍA DE NAZARENOS DEL SANTÍSIMO CRISTO DEL AMPARO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946334) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Financia actividades religiosas y culturales de la Hermandad y Cofradía de Nazarenos del Santísimo Cristo del Amparo y María Santísima de la Piedad durante la Semana Santa 2026.
+  - Requirements: Solo la Hermandad y Cofradía de Nazarenos del Santísimo Cristo del Amparo y María Santísima de la Piedad; Debe estar al corriente de obligaciones fiscales con el Ayuntamiento y la Seguridad Social; Cumplir requisitos del artículo 13 de la Ley General de Subvenciones; Presentar justificación documental antes del 30 de noviembre de 2026; Informar al Ayuntamiento sobre otras subvenciones finalistas para las mismas actividades; Reintegrar fondos si se produce pérdida de derecho según artículo 37 de la LGS; Reflejar la financiación del Ayuntamiento en difusión y actividades públicas
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81c1-86ba-c0cb1a44accd | Budget: 2000 € | Reception: 02/12/2026
+- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN DE VECINOS DE LA BARRIADA DE SAN ANTONIO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947713) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - Description: Concesión de una subvención directa nominativa a la Asociación de Vecinos de la Barriada de San Antonio para la realización de actividades de interés para la localidad en el año 2026.
+  - Requirements: Ser entidad sin ánimo de lucro con NIF válido; Estar al corriente de las obligaciones fiscales con el Ayuntamiento; Estar al corriente de las obligaciones con la Seguridad Social; No ser deudor por resolución de procedencia de reintegro; No estar incursa en las prohibiciones del artículo 13 de la Ley 38/2003
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bb-8604-ec8653e90912 | Budget: 1500 € | Reception: 10/12/2026
 - [CONCESIÓN DIRECTA 2026 A EQUIPO SOLIDARIDAD PARA INSERCIÓN SOCIAL PARA COLECTIVOS EXCLUIDOS O EN RIESGO DE EXCLUSIÓN SOCIAL EN LA CIUDAD DE BADAJOZ Y PEDANÍAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926327) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
   - Description: Subvención destinada a financiar un programa de inserción social para colectivos excluidos o en riesgo de exclusión social en la ciudad de Badajoz y sus pedanías, promovido por la Asociación Equipo Solidaridad.
   - Requirements: Asociación Equipo Solidaridad debe estar registrada; No debe estar incursa en prohibiciones para obtener la condición de beneficiarios; Cumplir con las obligaciones tributarias y de seguridad social; Aplicar para programas sociales de interés regional
@@ -71,10 +102,6 @@ Ayudas activas (31):
   - Description: Este convenio busca la colaboración entre entidades para fortalecer y promover proyectos sociales en la región de Badajoz.
   - Nominative Grant
   - notion_id: 40183f94-7b2c-81e6-b272-e2c413e156e7 | Budget: 36.948,24 € | Reception: 06/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN DE CONCESIÓN DIRECTA POR RAZONES DE INTERÉS PÚBLICO, SOCIAL,CULTURAL Y PATRIMONIAL HERMANDAD SANTIAGO APÓSTOL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933776) (AYUNTAMIENTO DE VILLANUEVA DE LA SERENA)
-  - Description: No hay información disponible sobre el objetivo o la financiación de la subvención.
-  - Nominative Grant
-  - notion_id: 40183f94-7b2c-81ff-bfd2-ff257afacbfa | Budget: 3000 € | Reception: 06/10/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBV. PLAN RDEM. NUEVO CENTRO DE SECCIONAMIENTO SITUADO EN UR UA-S1 23 Y UR UA-S1 24. ALCONERA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934001) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - Description: La subvención tiene como objetivo la coordinación de los servicios municipales y la asistencia económica, jurídica y técnica a los municipios, promoviendo el desarrollo económico y social igualitario, así como el acceso a servicios mínimos de competencia municipal a través de planes provinciales de cooperación.
   - Requirements: Entidades Locales; Preferiblemente las de menor población; Menor capacidad económica y de gestión; Mancomunidades en el ámbito territorial de la Provincia de Badajoz
@@ -128,18 +155,6 @@ Ayudas activas (31):
   - Description: Esta subvención se concede para el desarrollo de la actividad sindical de la Federación de empleados y empleadas de servicios públicos del sindicato Unión General de Trabajadores (FeSP-UGT). Busca garantizar derechos y recursos necesarios para las secciones sindicales en la administración pública.
   - Nominative Grant
   - notion_id: 40183f94-7b2c-8147-b382-f20c422f1ab9 | Budget: 34.149,61 € | Reception: 05/10/2026
-- [SUBVENCIÓN NOMINATIVA 25/2026 HERMANDAD DE SANTA ANA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933529) (AYUNTAMIENTO DE VILLANUEVA DE LA SERENA)
-  - Description: No hay información disponible sobre la subvención.
-  - Nominative Grant
-  - notion_id: 40183f94-7b2c-8115-bd74-daf2eb8772ce | Budget: 5000 € | Reception: 05/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN NOMINATIVA 26/2026 HERMANDAD DE DONANTES DE SANGRE DON BENITO VILLANUEVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933537) (AYUNTAMIENTO DE VILLANUEVA DE LA SERENA)
-  - Description: No se proporciona información sobre la subvención.
-  - Nominative Grant
-  - notion_id: 40183f94-7b2c-8140-8fcf-c9e32ab6bdb1 | Budget: 1200 € | Reception: 05/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN NOMINATIVA 28/2026 HERMANDAD DE SANTIAGO APÓSTOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933542) (AYUNTAMIENTO DE VILLANUEVA DE LA SERENA)
-  - Description: Sin información disponible sobre los objetivos o financiamiento.
-  - Nominative Grant
-  - notion_id: 40183f94-7b2c-81aa-a83b-eafdb32dc415 | Budget: 5000 € | Reception: 05/10/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN DIRECTA 2026 A FSC-CCOO PARA EL DESARROLLO DE SU ACTIVIDAD SINDICAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935428) (DIRECCIÓN GENERAL DE FUNCIÓN PÚBLICA)
   - Description: La subvención tiene como objetivo apoyar el desarrollo de la actividad sindical de la Federación de Servicios a la Ciudadanía de CC. OO. Extremadura, garantizando derechos y recursos para la representación de los trabajadores en la administración pública.
   - Nominative Grant
