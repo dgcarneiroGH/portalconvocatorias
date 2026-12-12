@@ -5,8 +5,8 @@ region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: salud
 count: 16
-publication_date: 2026-12-11
-last_update_date: 2026-12-11
+publication_date: 2026-12-12
+last_update_date: 2026-12-12
 slug: subvenciones-asociaciones-canarias-salud
 ---
 
