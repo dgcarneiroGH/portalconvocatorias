@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Cáceres para Asociaciones y ong
-description: "Recopilatorio de las 53 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 64 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 53
-publication_date: 2026-12-12T11:01:38.194Z
-last_update_date: 2026-12-12
+count: 64
+publication_date: 2026-12-12
+last_update_date: 2026-12-13
 slug: subvenciones-asociaciones-caceres-deportes
 ---
 
 # Ayudas para deportes en Cáceres para Asociaciones y ong
 
-Ayudas activas (53):
+Ayudas activas (64):
 
 - [SUBVENCIÓN NOMINATIVA 2026 A LA REAL FEDERACIÓN EXTREMEÑA DE FÚTBOL PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939780) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
@@ -58,15 +58,50 @@ Ayudas activas (53):
 - [SUBVENCIÓN NOMINATIVA C.D. BALONCESTO CIUDAD DE CORIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944768) (AYUNTAMIENTO DE CORIA)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8170-96f4-f6fbdb546164 | Budget: 2500 € | Reception: 25/11/2026 | Start: 20/11/2026 | End: 31/01/2027
+- [SUBV. NOMINATIVA 2026 AYTO. CARMONITA PARA MEJORAS EN PABELLÓN POLIDEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945215) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8137-9b47-ef532a2552ca | Budget: 60.000 € | Reception: 27/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. VILLA DEL REY  PARA CONSTRUCCIÓN DE PISTA MULTIDEPORTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945488) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Subvención nominativa de la Junta de Extremadura para la construcción de una pista multideporte en el Ayuntamiento de Villa del Rey.
+  - Requirements: Ser Ayuntamiento de la Comunidad Autónoma de Extremadura; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas pendientes con la administración autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8159-b2b5-d9bf7b6822ee | Budget: 70.000 € | Reception: 30/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO.SANTA CRUZ DE PANIAGUA PARA PISTA MULTIDEPORTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945767) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810a-8667-c0edf8f443fc | Budget: 50.000 € | Reception: 01/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. LOSAR DE LA VERA PARA PISCINA MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945768) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8188-81fc-c887d764b692 | Budget: 100.000 € | Reception: 01/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE BÁDMINTON PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945922) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81f3-be38-c57c7cf7586c | Budget: 21.000 € | Reception: 01/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE RUGBY PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945926) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8194-8c89-e3b9597a72fd | Budget: 26.250 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE SALVAMENTO Y SOCORRISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945927) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8190-a101-d0ef5f6ba187 | Budget: 52.500 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE VELA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945931) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8145-b60f-e7d58fa8c614 | Budget: 24.150 € | Reception: 01/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE VOLEIBOL PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945932) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-815e-874d-c67f47e9516f | Budget: 352.800 € | Reception: 01/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CARRASCALEJO PARA MEJORA DE LAS INSTALACIONES D](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945933) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-813c-abb0-fc7adc51bdd7 | Budget: 30.000 € | Reception: 01/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CASAR DE CÁCERES PARA GIMNASIO MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945934) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8107-bfa0-dbbd4d37c559 | Budget: 100.000 € | Reception: 01/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. NAVALMORAL DE LA MATA PARA CERRAMIENTO PISTA CA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945935) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810e-8d47-d208b9b9d189 | Budget: 230.000 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE LUCHA Y DA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946062) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810c-aadb-c1d8d927508d | Budget: 18.900 € | Reception: 02/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE MOTOCICLISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946063) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8142-955c-c25fba300c26 | Budget: 27.000 € | Reception: 02/12/2026
 - [SUBV. NOMINATIVA 2026 AYTO.HOLGUERA  PARA CONSTRUCCIÓN DE PISTA DE PÁDEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946065) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81e3-a13e-cee0dc01d922 | Budget: 40.000 € | Reception: 02/12/2026
