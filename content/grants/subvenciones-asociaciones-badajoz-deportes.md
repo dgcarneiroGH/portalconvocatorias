@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 44 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 53 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 44
+count: 53
 publication_date: 2026-10-24
-last_update_date: 2026-12-12
+last_update_date: 2026-12-13
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
 # Ayudas para deportes en Badajoz para Asociaciones y ong
 
-Ayudas activas (44):
+Ayudas activas (53):
 
 - [SUBV. NOMINATIVA 2026 AYTO. BERLANGA PARA SUSTITUCIÓN DE CÉSPED EN CAMPO DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942194) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
@@ -68,6 +68,11 @@ Ayudas activas (44):
   - Requirements: Ser la Federación Extremeña de Ajedrez; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; No estar incursa en causas de prohibición para obtener subvenciones
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8110-8957-e740844770d9 | Budget: 40.950 € | Reception: 27/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE AUTOMOVILISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945210) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Esta subvención nominativa financia a la Federación Extremeña de Automovilismo para el desarrollo de sus funciones propias y delegadas, así como para la organización y ejecución de los programas JUDEX y JEDES durante el ejercicio 2026.
+  - Requirements: Beneficiario único: Federación Extremeña de Automovilismo; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; No estar incurso en causas de prohibición para obtener subvenciones
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81f1-a177-d129676ac952 | Budget: 23.100 € | Reception: 27/11/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE BOXEO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945211) (DIRECCIÓN GENERAL DE DEPORTES)
   - Description: Esta subvención nominativa financia el desarrollo de las funciones propias y públicas delegadas de la Federación Extremeña de Boxeo durante el ejercicio 2026. El apoyo se destina a cubrir gastos generales y de naturaleza deportiva vinculados a su proyecto deportivo.
   - Requirements: Entidad beneficiaria: Federación Extremeña de Boxeo; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; No estar incursa en causas de prohibición para percibir subvenciones públicas
@@ -78,6 +83,16 @@ Ayudas activas (44):
   - Requirements: Beneficiario exclusivo: Federación Extremeña de Petanca; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; No estar incursa en causas de prohibición para percibir subvenciones públicas
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8113-be6d-cdae609daa0c | Budget: 5000 € | Reception: 27/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. MONTIJO PARA CUBRICIÓN DE GRADA ESTADIO MUNICIPAL EMILIO MACARRO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945216) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Esta subvención nominativa financia la cubrición de la grada del estadio municipal Emilio Macarro. La ayuda está dirigida exclusivamente al Ayuntamiento de Montijo.
+  - Requirements: Ayuntamiento de Montijo; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda autonómica; No estar incurso en prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81cf-98bc-cb30209a7d68 | Budget: 130.000 € | Reception: 27/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. OLIVA DE MÉRIDA PARA CONSTRUCCIÓN PABELLÓN POLI](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945217) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Esta subvención nominativa financia la construcción de un pabellón polideportivo en el municipio de Oliva de Mérida. La ayuda está dirigida exclusivamente al Ayuntamiento de dicha localidad.
+  - Requirements: Ser el Ayuntamiento de Oliva de Mérida; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8169-b4d9-e09814cf8d8e | Budget: 150.000 € | Reception: 27/11/2026
 - [SUBV. NOMINATIVA 2026 AYTO.DON BENITO PARA MEJORA INSTALACIONES CAMPO DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945218) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8171-895b-c0a73a7d22d0 | Budget: 150.000 € | Reception: 27/11/2026
@@ -86,11 +101,24 @@ Ayudas activas (44):
   - Requirements: Ser Club de Ajedrez Magic Extremadura; Destinatarios: menores del CCMJ Marcelo Nessi en Badajoz; Incluye menores de la Comunidad Autónoma tras salir del centro; Actividad desarrollada durante el año 2026
   - Nominative Grant
   - notion_id: 43483f94-7b2c-811c-a360-c7b3b5126097 | Budget: 9000 € | Reception: 27/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. MÉRIDA  PARA PISCINA OLÍMPICA CLIMATIZADA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945766) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Subvención nominativa al Ayuntamiento de Mérida para financiar actuaciones previas y el concurso de proyectos del Centro Acuático con piscina olímpica climatizada.
+  - Requirements: Ser Ayuntamiento de Mérida (NIF P0608300J); Cumplir los requisitos del artículo 12 de la Ley 6/2011 de Subvenciones de Extremadura
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81a0-8270-e08c521ae681 | Budget: 500.000 € | Reception: 01/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE ORIENTACIÓN PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945923) (DIRECCIÓN GENERAL DE DEPORTES)
   - Description: Esta subvención nominativa financia a la Federación Extremeña de Orientación para el desarrollo de sus funciones propias y delegadas, así como para la organización y ejecución de los Juegos Deportivos Extremeños (JUDEX) y los Juegos Extremeños del Deporte Especial (JEDES) durante el ejercicio 2026.
   - Requirements: Beneficiario exclusivo: Federación Extremeña de Orientación; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; No estar incurso en causas de prohibición para obtener la condición de beneficiario
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8124-b8e2-c3ddcb1af100 | Budget: 59.850 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE PATINAJE PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945925) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Financia el desarrollo de funciones propias y delegadas de la Federación Extremeña de Patinaje y la organización de los juegos JUDEX y JEDES durante 2026. Está dirigida a la Federación Extremeña de Patinaje.
+  - Requirements: Federación Extremeña de Patinaje; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones tributarias con la Hacienda Autonómica; Estar al corriente de obligaciones con la Seguridad Social; No incurrir en las causas de prohibición del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81dc-a3a0-cb17a19cb6a4 | Budget: 36.750 € | Reception: 01/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE RENIS DE MESA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945930) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81d8-878d-f96c5534dbfe | Budget: 53.550 € | Reception: 01/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE CICLISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946060) (DIRECCIÓN GENERAL DE DEPORTES)
   - Description: Subvención nominativa dirigida a la Federación Extremeña de Ciclismo para financiar el desarrollo de sus funciones propias y delegadas, así como la organización y desarrollo de los JUDEX y JEDES durante el ejercicio 2026.
   - Requirements: Ser la Federación Extremeña de Ciclismo; Estar al corriente de las obligaciones tributarias con la Hacienda Estatal; Estar al corriente de las obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; Tener cuenta bancaria dada de alta en el Sistema de Terceros de la Junta de Extremadura
@@ -108,6 +136,19 @@ Ayudas activas (44):
   - Requirements: Ser el Ayuntamiento de La Garrovilla; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda autonómica; No estar incurso en prohibiciones del artículo 12 de la Ley 6/2011
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81a7-a6ba-e41062dc319b | Budget: 80.000 € | Reception: 10/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. LA MORERA PARA REPARACIÓN Y PINTADO DE PISTA PO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947611) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Subvención nominativa de la Junta de Extremadura al Ayuntamiento de La Morera para la reparación y pintado de su pista polideportiva municipal.
+  - Requirements: Ser Ayuntamiento de la Comunidad Autónoma de Extremadura; Estar al corriente de obligaciones tributarias con la hacienda estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la hacienda autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8109-b05f-e69ee5726e45 | Budget: 45.000 € | Reception: 10/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. PUEBLA DE ALCOCER PARA CONSTRUCCIÓN GIMNASIO MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947612) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-819f-bb1a-ff4af0cfd7ec | Budget: 100.000 € | Reception: 10/12/2026
+- [SUBV. NOMINATIVA 2026 AYTO. VALENCIA DEL MOMBUEY  PARA FINALIZACIÓN CANCHA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947613) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Esta subvención nominativa financia la finalización de la cancha de tiro olímpico en el municipio de Valencia del Mombuey. La ayuda está dirigida exclusivamente al Ayuntamiento de Valencia del Mombuey.
+  - Requirements: Ayuntamiento de Valencia del Mombuey; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-817d-9651-ec696b43139f | Budget: 150.000 € | Reception: 10/12/2026
 - [SUBVENCIÓN NOMINATIVA ASOCIACIÓN UNIÓN DE FEDERACIONES DEPORTIVAS EXTREMEÑAS, UNIONFEDEX.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948198) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - Description: Financia los gastos corrientes del Programa de Activación Rural Federativa en la provincia de Badajoz, dirigido a la Asociación Unión de Federaciones Deportivas Extremeñas.
   - Requirements: Beneficiario: Asociación Unión de Federaciones Deportivas Extremeñas; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No superar el coste total de la actividad subvencionada; Compatibilidad con otras ayudas siempre que no haya sobrefinanciación; Justificar la ejecución y los gastos dentro del plazo establecido; Comunicar la obtención de otras subvenciones antes de la justificación; Disponer de libros contables y documentación auditada
