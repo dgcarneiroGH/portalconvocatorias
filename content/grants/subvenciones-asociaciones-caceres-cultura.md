@@ -1,0 +1,198 @@
+---
+title: Ayudas para cultura en Cáceres para Asociaciones y ong
+description: "Recopilatorio de las 54 ayudas activas en Cáceres para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+region: Cáceres
+beneficiario: Asociaciones y ong
+tag_seo: cultura
+count: 54
+publication_date: 2026-12-13T11:01:29.568Z
+last_update_date: 2026-12-13
+slug: subvenciones-asociaciones-caceres-cultura
+---
+
+# Ayudas para cultura en Cáceres para Asociaciones y ong
+
+Ayudas activas (54):
+
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE CORIA. FESTIVAL DE TEATRO DE CORIA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938694) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8187-a932-da22f97d5628 | Budget: 6000 € | Reception: 29/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CULTURAL ELGATOALAGUA. FESTIVAL IRISH FLEAD. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939793) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-815c-8c46-cf2f0c52a41c | Budget: 20.000 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE HERVÁS. FESTIVAL DE TITIRITEROS Y TROTAMUNDOS. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939902) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Subvención nominativa de la Junta de Extremadura al Ayuntamiento de Hervás para la realización del Festival de Titiriteros y Trotamundos durante el año 2026.
+  - Requirements: Ser Ayuntamiento de Hervás; Hallarse al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas con la Hacienda Autonómica
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8184-b8af-f4aa8852b1d6 | Budget: 4000 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE PORTAJE. PARTICIPACIÓN EN EL FESTIVAL FLAMENCO CAMARÓN DE LA ISLA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940334) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ca-be6f-dd9200809ac9 | Budget: 3500 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. FUNDACIÓN REBROSS. FESTIVAL DE CINE DE CÁCERES. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940335) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8167-8ed7-ef7373384f54 | Budget: 13.000 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CINE FANTÁSTICO Y DE TERROR. FANTER FILM FESTIVAL CÁCERES. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940336) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8166-8be0-eeb3ea2a557a | Budget: 8000 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. CLAN TESPIS ASOCIACIÓN DIFUSIÓN ARTES ESCÉNICAS. PARTICIPACIÓN EN EL FESTIVAL INTERNACIONAL DE CIRCO CONTEMPORÁNEO "NOSOLOCIRCO". LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940484) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-813c-985a-c7e602487d97 | Budget: 25.000 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. BADILA ASOCIACIÓN CULTURAL. PARTICIPACIÓN EN EL PROYECTO "CINE CAUCE". LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940486) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81fb-a059-e3a5c710da3e | Budget: 12.000 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. BADILA ASOCIACIÓN CULTURAL. BADILA ASOCIACIÓN CULTURAL: PARTICIPACIÓN EN LA MUESTRA DE CINE Y CULTURA DE LA VERA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940487) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8151-8735-d823748b8be4 | Budget: 10.000 € | Reception: 06/11/2026
+- [SN A LA ASOCIACIÓN CULTURAL GATOPARDO PARA FINANCIAR LA CELEBRACIÓN DEL “FESTIVAL DE CINE PERIFERIAS” 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940608) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - notion_id: 43483f94-7b2c-8107-8408-e7f0519a4010 | Budget: 12.500 € | Reception: 08/11/2026
+- [SN A LA ASOCIACIÓN CULTURAL AMIGOS DE LA PASIÓN DE TORRECILLA DE LOS ÁNGELES PARA FINANCIAR LA CELEBRACIÓN DE LA FIESTA POPULAR DE “LA PASIÓN” EN EL MUNICIPIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940616) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - notion_id: 43483f94-7b2c-8126-85e4-caaaa038d2d0 | Budget: 8000 € | Reception: 08/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE ALCÁNTARA. PARTICIPACIÓN FESTIVAL AL-TÍTERE. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941141) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81c6-8098-f93a4cb47253 | Budget: 15.000 € | Reception: 10/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. FUNDACIÓN ATRIO. PROYECTOS CULTURALES CÁCERES 2031. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941939) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8156-87fb-f23e1407e6ae | Budget: 100.000 € | Reception: 13/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE VILLAR DEL PEDROSO. EDIFICIO CULTURAL. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941940) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81a0-93ef-d1b5eba2810e | Budget: 30.000 € | Reception: 13/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN GATOPARDO. FESTIVAL TRANSFRONTERIZO DE LARGOMETRAJES "PERIFERIAS".  VALENCIA DE ALCÁNTARA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942198) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8109-bde6-dcf1e9d14879 | Budget: 10.000 € | Reception: 16/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CULTURAL A DESHORAS. FESTIVAL INTERNACIONAL DE CINE RURAL Y MEDIOAMBIENTAL. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942200) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ce-8dcb-f384db4330d5 | Budget: 6000 € | Reception: 16/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE ALBURQUERQUE. FESTIVAL MEDIEVAL VILLA DE ALBURQUERQUE. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942565) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8112-8ea6-cb2b11f3a9b3 | Budget: 17.000 € | Reception: 17/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 AL AYTO DE CACERES PARA ACCIONES DE PROMOCIÓN CAPITAL EUROPEA CULTURA 2031](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945223) (DIRECCIÓN GENERAL DE TURISMO)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8171-bca2-e8a859676686 | Budget: 40.000 € | Reception: 27/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE VILLAR DEL PEDROSO_CREACIÓN ESPACIO CULTURAL_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945490) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8118-bcdd-c04e680bf568 | Budget: 150.000 € | Reception: 30/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN RAS DE TERRA. PARTICIPACIÓN EN EL PROYECTO "OPERA EN LA VERA". LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946067) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-811b-bef1-d8cc27c2e77e | Budget: 20.000 € | Reception: 02/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE TALAYUELA_EQUIPAMIENTO CINE_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947485) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8114-9dff-f6ec75af9296 | Budget: 100.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ACADEMIA DE CINE DE EXTREMADURA. FOMENTO Y DESARROLLO DEL CINE EXTREMEÑO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947573) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810f-a92d-dd30786b4e1a | Budget: 20.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE NAVEZUELAS_REMODELACIÓN CASA CULTURA Y MEJORA EQUIPAMIENTO_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947574) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81df-b00a-ee312667f134 | Budget: 60.000 € | Reception: 09/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN BADEJAZZ. FESTIVAL BADEJAZZ DE BADAJOZ. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947582) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bc-9799-dac8468dfb32 | Budget: 25.000 € | Reception: 09/12/2026
+- [SN AL CONSORCIO GRAN TEATRO PARA LA FINANCIACIÓN DE LOS GASTOS DERIVADOS DE LA CELEBRACIÓN DEL FESTIVAL WOMAD 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921202) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención está destinada a sufragar los gastos derivados de la celebración del Festival Womad durante el año 2026, promoviendo actividades culturales en la provincia de Cáceres.
+  - notion_id: 40683f94-7b2c-8136-81cb-dbb6c0f80b02 | Budget: 140.641,64 € | Reception: 23/07/2026
+- [SN A LA ASOCIACIÓN DE GESTORES CULTURALES DE EXTREMADURA PARA LA REALIZACIÓN DE ACTIVIDADES DE FOMENTO DE LA CULTURA EN LA PROVINCIA DE CÁCERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921204) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: El objetivo de esta subvención es apoyar la realización de actividades culturales en la provincia de Cáceres, a través de un programa gestionado por la Asociación de Gestores Culturales de Extremadura, fomentando la cultura en al menos dieciséis mancomunidades durante el año 2026.
+  - notion_id: 40683f94-7b2c-8123-98e3-c53e1bccd974 | Budget: 120.000 € | Reception: 23/07/2026
+- [SN A  LA ASOCIACIÓN BANDA DE MÚSICA DE NAVALMORAL DE LA MATA PARA LA REALIZACIÓN DEL I CERTAMEN NACIONAL DE JÓVENES INTÉRPRETES HIPÓLITO FRAILE PEDRAZA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921245) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos derivados de la realización del I Certamen Nacional de Jóvenes Intérpretes Hipólito Fraile Pedraza, organizado por la Asociación Banda de Música de Navalmoral de la Mata, fomentando actividades culturales en la provincia de Cáceres.
+  - Requirements: Asociación Banda de Música de Navalmoral de la Mata; CIF G10422541; No debe haber ejecución simultánea de otras subvenciones
+  - notion_id: 40683f94-7b2c-815b-a096-da73ba3cd32e | Budget: 1500 € | Reception: 23/07/2026
+- [SN A LA UNIÓN CULTURAL EXTREMEÑA ANOIA PARA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE UN VIAJE CULTURAL PARA CONOCER EXTREMADURA Y PROMOCIONAR LA PROVINCIA DE CÁCERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921740) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos necesarios para la organización y celebración de un viaje cultural a Extremadura, promoviendo el conocimiento de la provincia de Cáceres y fomentando el desarrollo económico y social en la región.
+  - notion_id: 40683f94-7b2c-81dc-a5ef-c79300c7b0e7 | Budget: 15.000 € | Reception: 27/07/2026
+- [SN A LA REAL ACADEMIA DE EXTREMADURA DE LAS LETRAS Y LAS ARTES PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL CONGRESO JOSÉ MARÍA VALVERDE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921746) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos derivados de la organización y celebración del Congreso José María Valverde, promoviendo beneficios económicos para la provincia de Cáceres y fomentando el desarrollo del sector servicios y la colaboración entre empresas locales.
+  - notion_id: 40683f94-7b2c-815a-bff8-ec4a01a6fb8d | Budget: 632 € | Reception: 27/07/2026
+- [SN AL AYUNTAMIENTO DE PIORNAL PARA SUFRAGAR LOS GASTOS DE DESPLAZAMIENTO DERIVADOS DE LA ASITENCIA AL FESTIVAL VIBO MASK 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921881) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo impulsar y desarrollar económicamente el municipio de Piornal a través del apoyo a actividades culturales, como el festival VIBO MASK, promoviendo el turismo, la cultura y el desarrollo rural.
+  - Requirements: Ayuntamiento de Piornal como solicitante; Cumplimiento de obligaciones tributarias con la AEAT; Estar al corriente de pago con la Tesorería General de la Seguridad Social; No ser deudor en vía ejecutiva por reintegro de subvenciones
+  - notion_id: 40683f94-7b2c-812c-a31b-e11a2ee1a91c | Budget: 1705 € | Reception: 28/07/2026
+- [SN AL AYUNTAMIENTO DE ACEHÚCHE PARA SUFRAGAR LOS GASTOS DE DESPLAZAMIENTO DERIVADOS DE LA ASISTENCIA AL FESTIVAL VIBO MASK 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921882) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención de 2.150,00 € tiene como objetivo sufragar los gastos de desplazamiento del Ayuntamiento de Acehúche para asistir al Festival Internacional Mascarada Ibérica, promoviendo el desarrollo económico y social, así como la valoración de la cultura y de la vida rural.
+  - Requirements: Ayuntamiento de Acehúche; Cumplir con obligaciones tributarias y de seguridad social; No ser deudor en vía ejecutiva
+  - notion_id: 40683f94-7b2c-81dd-9551-e5641863cbc2 | Budget: 2150 € | Reception: 28/07/2026
+- [SN A LA ASOCIACIÓN “LAS TRES CULTURAS” PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA CELEBRACIÓN DEL FESTIVAL BAREROCK 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921899) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo la financiación de los gastos corrientes relacionados con la celebración del Festival Barerock, cuyo propósito es impulsar la producción artística a través de conciertos de rock and roll, principalmente con bandas extremeñas, promoviendo así el talento local y la creación artística regional.
+  - Requirements: Asociación Las Tres Culturas; Cumplir con las obligaciones fiscales; Estar al corriente con la Agencia Estatal Tributaria; Estar al corriente con la Tesorería General de la Seguridad Social
+  - notion_id: 40683f94-7b2c-813a-8ea3-e698e5c1bdf4 | Budget: 5000 € | Reception: 28/07/2026
+- [SN A LA ASOCIACIÓN CULTURAL ELGATOALAGUA  PARA SUFRAGAR GASTOS DERIVADOS DE LA EJECUCIÓN DEL PROYECTO ALMA DE PIEL Y VIENTO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921903) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención nominativa tiene como objetivo promover la realización de actividades culturales en la provincia de Cáceres y fomentar la cultura en todas sus vertientes, financiando específicamente el proyecto 'Alma de Piel y Viento' de la Asociación Cultural El Gato Al Agua durante el año 2026.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81b7-aa84-ff46442744f6 | Budget: 40.000 € | Reception: 28/07/2026
+- [SN A LA ASOC CULTURAL DE ENCAJERAS LA PICOTA PARA LA ORGANIZACIÓN Y CELEBRACIÓN DEL X ENCUENTRO DE ENCAJERAS EN GALISTEO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921910) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar los gastos derivados de la organización y celebración del X Encuentro de Encajeras en Galisteo, un evento consolidado que promueve la artesanía textil y fomenta el desarrollo cultural y social en zonas rurales.
+  - notion_id: 40683f94-7b2c-81d6-b28a-f9f40f745301 | Budget: 5300 € | Reception: 28/07/2026
+- [SN A LA ASOC CULTURAL EXTREMEÑA ZURBARAN PARA LA FINANCIACIÓN DE LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DE EVENTOS CULTURALES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921983) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar los gastos corrientes derivados de la organización y celebración de eventos culturales que promuevan las tradiciones y la cultura extremeña, particularmente para las comunidades extremeñas en el exterior.
+  - Requirements: Asociaciones culturales; Cumplir con las obligaciones fiscales; No tener pendiente reintegros en vía ejecutiva
+  - notion_id: 40683f94-7b2c-81a4-afae-d5c3b4b58f5b | Budget: 10.000 € | Reception: 28/07/2026
+- [2026 SUBVENCIÓN DIRECTA REAL ACADEMIA EXTREMADURA DE LAS LETRAS Y LAS ARTES,BIBLIOTECA Y EXTENSIÓN BIBLIOTECARIA A DESARROLLAR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923004) (SECRETARÍA GENERAL - C. DE CULTURA, TURISMO Y DEPORTES)
+  - Description: La subvención se concede a la Real Academia de Extremadura de las Letras y las Artes para financiar el proyecto 'Biblioteca de la Real Academia de Extremadura de las Letras y las Artes', que incluye una extensión bibliotecaria a desarrollar durante el año 2026.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8122-b98f-d3cc7a8383bd | Budget: 61.897,07 € | Reception: 31/07/2026
+- [SUBVENCIÓN ASOCIACIONES LOCALES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925725) (AYUNTAMIENTO DE CALZADILLA)
+  - Description: La convocatoria tiene como objetivo conceder ayudas económicas a asociaciones locales sin ánimo de lucro inscritas en el Registro Municipal de Calzadilla, para promocionar actividades sociales, educativas, culturales, de ocio, cultura emprendedora, promoción de la salud y protección animal.
+  - Requirements: Asociaciones locales sin ánimo de lucro; Inscripción en el Registro Municipal de Calzadilla
+  - notion_id: 40683f94-7b2c-81e9-ae56-fc5f56fc0c6c | Budget: 4500 € | Reception: 20/08/2026
+- [SN A LA FUNDACIÓN UNIVERSIDAD – SOCIEDAD PARA LA ORGANIZACIÓN Y EJECUCIÓN DEL PROGRAMA VIVE LA UEX COMO PLAN DE DINAMIZACIÓN DE LA VIDA Y LA CULTURA UNIVERSITARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928988) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención está destinada a financiar la organización y ejecución del Programa VIVE LA UEX, que tiene como objetivo fomentar la dinamización de la Vida y la Cultura Universitaria a través de diversas actividades culturales, deportivas y formativas, buscando crear un entorno atractivo e inclusivo para el estudiantado universitario.
+  - notion_id: 40683f94-7b2c-8186-badf-d66b190c92bd | Budget: 42.050 € | Reception: 11/09/2026
+- [SN AL AYUNTAMIENTO DE VALENCIA DE ALCÁNTARA PARA FINANCIAR LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL XXI FESTIVAL TRANSFRONTERIZO BODA REGIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929562) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos corrientes derivados de la organización y celebración del XXI Festival Transfronterizo Boda Regia, un evento cultural y turístico importante que impulsa el desarrollo económico, social y cultural del municipio.
+  - notion_id: 40683f94-7b2c-8100-aa7d-f4f45f9f2a33 | Budget: 10.000 € | Reception: 15/09/2026
+- [SN AL AYUNTAMIENTO DE VALDEFUENTES PARA FINANCIAR LOS GASTOS CORRIENTES DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL EVENTO CULTURAL «SABOR A VALDEFUENTES» 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929564) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos de organización y celebración del Evento Cultural 'Sabor a Valdefuentes', que busca promover y valorar la localidad a través de sus recursos históricos, culturales y turísticos.
+  - notion_id: 40683f94-7b2c-81d1-9ec5-f86257a5938e | Budget: 10.000 € | Reception: 15/09/2026
+- [SN AL ADC BALONCESTO CÁCERES PARA FINANCIAR SU PARTICIPACIÓN EN EL PORTUGAL BASKETBALL FESTIVAL. 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930088) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención tiene como objetivo financiar los gastos del Club ADC Baloncesto Cáceres para su participación en el Portugal Basketball Festival, promoviendo así la práctica del baloncesto y contribuyendo al desarrollo deportivo, económico y turístico de la provincia de Cáceres.
+  - notion_id: 40683f94-7b2c-81cf-bb75-de13efbe8c10 | Budget: 4000 € | Reception: 17/09/2026
+- [SUBVENCIÓN NOMINATIVA 2026. FEDERACIÓN EXTREMEÑA DE CORALES. FOMENTO Y DIFUSIÓN DE LA MÚSICA CORAL EXTREMEÑA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931677) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: La subvención está destinada a fomentar y difundir la música coral extremeña durante el año 2026, con un presupuesto total de 18.000 euros para la Federación Extremeña de Corales.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81aa-be71-db1c1f243b87 | Budget: 18.000 € | Reception: 25/09/2026
+- [SN A LA ASOCIACIÓN DE LA 3ª EDAD DE SAN ANTONIO PARA FINANCIAR LOS GASTOS CORRIENTES DERIVADOS DE LA REALIZACIÓN DE ACTIVIDADES CULTURALES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932864) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Subvención destinada a la Asociación de la 3 edad de San Antonio para financiar actividades culturales en 2026, enfocadas en el ocio de las personas mayores en el entorno rural, fomentando el desarrollo social, turístico y económico en la provincia de Cáceres.
+  - notion_id: 40683f94-7b2c-8141-99a5-e0108571d2a7 | Budget: 10.000 € | Reception: 01/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. FEDERACIÓN EXTREMEÑA DE BANDAS DE MÚSICA. PROMOCIÓN Y DIFUSIÓN DE LAS BANDAS DE MÚSICA EN EXTREMADURA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933391) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención tiene como objetivo fomentar y difundir las bandas de música en la Comunidad Autónoma de Extremadura durante el año 2026, a través de la financiación de diferentes actividades necesarias para su funcionamiento.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81c9-b0e1-c416794f3b70 | Budget: 35.000 € | Reception: 05/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE ALCÁNTARA. FESTIVAL DE TEATRO CLÁSICO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933394) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención está destinada a financiar la realización del Festival de Teatro Clásico de Alcántara en 2026, cuyo objetivo es promover la cultura a través de representaciones teatrales y actividades relacionadas.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8140-9371-ce2a17a3e0e5 | Budget: 45.000 € | Reception: 05/10/2026
+- [SN AL AYUNTAMIENTO DE PORTAJE PARA FINANCIAR LOS GASTOS DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL XXVI EDICIÓN DEL FESTIVAL FLAMENCO «CAMARÓN DE LA ISLA» 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933739) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: La subvención busca financiar los gastos corrientes para la organización y celebración de la XXVI Edición del Festival Flamenco Camarón de la Isla, promoviendo así los festivales musicales en la provincia de Cáceres y fomentando la participación ciudadana.
+  - Requirements: Entidad beneficiaria: Ayuntamiento de Portaje; Actividades relacionadas con el festival; Cumplimiento de obligaciones fiscales; No tener pendiente reintegros en vía ejecutiva con la Diputación
+  - notion_id: 40683f94-7b2c-8164-8399-cb0639b2ad92 | Budget: 9000 € | Reception: 06/10/2026
+- [SN A LA FUNDACIÓN RE BROSS PARA LA ORGANIZACIÓN Y PUESTA EN MARCHA DEL PROYECTO CINECLUB CÁCERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933763) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención tiene como objetivo financiar gastos corrientes para la organización del Proyecto CineClub Cáceres, que busca revitalizar el concepto de cineclubes en la ciudad, ofreciendo un espacio cultural para compartir experiencias cinematográficas y fomentando la difusión cultural.
+  - notion_id: 40683f94-7b2c-81d8-8ecf-d22d6b21cd96 | Budget: 6000 € | Reception: 06/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE PINOFRANQUEADO FESTIVAL DE TEATRO Y CIRCO DE LAS HURDES. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934529) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Subvención nominativa al Ayuntamiento de Pinofranqueado para la realización del Festival de Teatro y Circo de las Hurdes durante el año 2026.
+  - Requirements: Ayuntamiento de Pinofranqueado solicitan la subvención; Cumplimiento de los requisitos de la entidad solicitante
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8143-8f5b-ecfd72557efc | Budget: 2500 € | Reception: 09/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE MONTÁNCHEZ. DIÁLOGOS DE CULTURA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935123) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Esta subvención tiene como objetivo financiar la realización de Encuentros en Montánchez, bajo el nombre 'Diálogos de Cultura', durante el año 2026, con una dotación de 15.000 euros del presupuesto de la Comunidad Autónoma de Extremadura.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81c8-b933-f09dac5ee266 | Budget: 15.000 € | Reception: 14/10/2026
+- [SN AL AYUNTAMIENTO DE ZORITA PARA FINANCIAR LOS GASTOS DERIVADOS DE LA ORGANIZACIÓN Y CELEBRACIÓN DEL III MERCADO MEDIEVAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935141) (DIPUTACIÓN PROVINCIAL DE CÁCERES)
+  - Description: Esta subvención busca financiar los gastos corrientes para la celebración del III Mercado Medieval en Zorita, promoviendo el desarrollo económico, social y cultural de la localidad, facilitando un encuentro entre artesanos locales y actividades turísticas y culturales para la población.
+  - Requirements: Ayuntamiento de Zorita; Cumplir con obligaciones fiscales; No tener reintegros en vía ejecutiva con la institución
+  - notion_id: 40683f94-7b2c-8126-bf10-f1c69b4cf3c4 | Budget: 10.000 € | Reception: 14/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CULTURAL 24 FOTOGRAMAS. FESTIVAL PLASENCIA EN CORTO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936019) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: Subvención nominativa para la Asociación Cultural 24 Fotogramas destinada a la realización del Festival Plasencia en Corto durante el año 2026, con un importe total de 20.000 euros.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-8124-9e4a-ea1aa83022cd | Budget: 20.000 € | Reception: 19/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN DE AMIGOS DEL BLUES. CÁCERES BLUES FESTIVAL. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933823) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: La subvención tiene como objetivo financiar la realización del Cáceres Blues Festival durante el año 2026, promovido por la Asociación Amigos del Blues de Cáceres, con una dotación total de 20.000 euros.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-816b-9972-f74d4d02bf93 | Budget: 20.000 € | Reception: 06/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE MORALEJA. FESTIVAL GATA NEGRA. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936942) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: La subvención tiene como objetivo financiar la participación del Ayuntamiento de Moraleja en el Festival Gata Negra en 2026, con una dotación de 4.000 euros.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81f2-9b27-ecf02719d4b7 | Budget: 4000 € | Reception: 21/10/2026
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE SALORINO. PARTICIPACIÓN EN EL FESTIVAL DE COPLAS DE SALORINO . LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936946) (SECRETARÍA GENERAL DE CULTURA)
+  - Description: La subvención tiene como objetivo financiar la participación del Ayuntamiento de Salorino en el Festival de Coplas de Salorino durante el año 2026, con una dotación de 5.000 euros.
+  - Nominative Grant
+  - notion_id: 40683f94-7b2c-81d3-8769-e2a763268e7b | Budget: 5000 € | Reception: 21/10/2026
