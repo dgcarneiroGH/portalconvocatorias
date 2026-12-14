@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 30 ayudas activas en Canarias para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 34 ayudas activas en Canarias para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 30
-publication_date: 2026-12-13
-last_update_date: 2026-12-13
+count: 34
+publication_date: 2026-12-14
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-canarias-deportes
 ---
 
 # Ayudas para deportes en Canarias para Asociaciones y ong
 
-Ayudas activas (30):
+Ayudas activas (34):
 
 - [FUNDACIÓN CANARIA C.D. TENERIFE - SUBVENCIÓN DIRECTA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/917741) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
   - Nominative Grant
@@ -52,13 +52,21 @@ Ayudas activas (30):
   - notion_id: 43183f94-7b2c-811b-bfc8-c62fc603d0dd | Budget: 30.000 € | Reception: 19/08/2026 | Start: 01/01/2026 | End: 30/12/2026
 - [SNFD43 FEDERACIÓN CANARIA DE TAEKWONDO-NOMIN BLQ 4 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928166) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
   - notion_id: 43183f94-7b2c-81ab-addb-ee39b6674355 | Budget: 45.000 € | Reception: 07/09/2026 | Start: 01/01/2026 | End: 30/12/2026
+- [CAMPEONATOS INTERUNIVERSITARIOS ULL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928578) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
+  - notion_id: 43183f94-7b2c-81ab-806a-f48fcd7ce8bf | Budget: 17.500 € | Reception: 09/09/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CLUBES DE ÉLITE 2026 -C.D. BALONMANO MAHAY](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935000) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
   - notion_id: 43183f94-7b2c-8108-ab14-ca3451def805 | Budget: 27.336,52 € | Reception: 13/10/2026
+- [CLUBES DE ÉLITE 2026 - C.D. SEMILLITAS DE TENERIFE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935585) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
+  - notion_id: 43183f94-7b2c-8153-a018-f74cb82628ee | Budget: 23.203,07 € | Reception: 15/10/2026
+- [CLUBES DE ÉLITE 2026 -C.D. SAYRE MAYSER GRAN CANARIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936302) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
+  - notion_id: 43183f94-7b2c-819e-b81d-fbb36e7d9bd3 | Budget: 46.285,65 € | Reception: 19/10/2026
 - [SUBVENCIÓN NOMINADA A FAVOR DE ACAGEDE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936612) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
   - Description: Financia los gastos del Proyecto de Apoyo a Promoción actividad física y está dirigida a la Asociación Canaria de Gestores deportivos.
   - Requirements: Asociación Canaria de Gestores deportivos; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; No estar incursa en las prohibiciones de la Ley 38/2003
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81f2-acb8-c09f1e6f4a28 | Budget: 65.000 € | Reception: 20/10/2026 | Start: 01/06/2026 | End: 31/12/2026
+- [CLUBES DE ÉLITE 2026 - C.D. CATECA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938899) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
+  - notion_id: 43183f94-7b2c-8122-8704-f1e73c68945f | Budget: 3732,54 € | Reception: 29/10/2026
 - [ORDEN DEL CONSEJERO DE EDUCACIÓN, FP, ACTIVIDAD FÍSICA Y DEPORTES, POR LA QUE SE CONCEDE SUBVENCIÓN NOMINADA A LA FEDERACIÓN DEPORTIVA CANARIA DE KÁRATE Y DISCIPLINAS ASOCIADAS, POR 35.000,00 € PARA GASTOS DE GESTIÓN, PROYECTOS Y TECNIFICACIÓN.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939175) (CONSEJERÍA DE EDUCACIÓN, FORMACIÓN PROFESIONAL, ACTIVIDAD FÍSICA Y DEPORTES)
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81b2-ad9d-e27d11f6586f | Budget: 35.000 € | Reception: 30/10/2026
