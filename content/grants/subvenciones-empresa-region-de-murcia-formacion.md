@@ -5,8 +5,8 @@ region: Región de murcia
 beneficiario: Empresa
 tag_seo: formacion
 count: 1
-publication_date: 2026-12-13
-last_update_date: 2026-12-13
+publication_date: 2026-12-14
+last_update_date: 2026-12-14
 slug: subvenciones-empresa-region-de-murcia-formacion
 ---
 
