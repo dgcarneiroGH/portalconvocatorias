@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Cáceres para Asociaciones y ong
-description: "Recopilatorio de las 64 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 71 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 64
+count: 71
 publication_date: 2026-12-12
-last_update_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-caceres-deportes
 ---
 
 # Ayudas para deportes en Cáceres para Asociaciones y ong
 
-Ayudas activas (64):
+Ayudas activas (71):
 
 - [SUBVENCIÓN NOMINATIVA 2026 A LA REAL FEDERACIÓN EXTREMEÑA DE FÚTBOL PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939780) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
@@ -23,6 +23,12 @@ Ayudas activas (64):
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE KÁRATE Y DA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939786) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8140-a413-df9f70182193 | Budget: 78.750 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TIRO OLÍMPICO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939791) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81d3-9ed1-dad9a96d7fba | Budget: 20.000 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE DPPC PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939895) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-819f-999a-c17f91c55a89 | Budget: 60.000 € | Reception: 04/11/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TRIATLÓN Y P. M.  PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939896) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8106-b1d9-f9eccfede6e1 | Budget: 94.500 € | Reception: 04/11/2026
@@ -31,6 +37,9 @@ Ayudas activas (64):
   - Requirements: Federación Extremeña de Deportes para Personas con Discapacidad Física (NIF G10108645).; Al corriente de obligaciones tributarias y de Seguridad Social, sin deudas con Hacienda Autonómica.; Aceptar la subvención en plazo de cinco días hábiles.; Emplear la ayuda exclusivamente para conceptos subvencionables.; Justificar gastos y pagos según régimen justificativo.; No incurrir en causas de prohibición de la Ley 6/2011.; Presentar proyecto deportivo con solicitud.; Personal técnico cualificado según Ley 15/2015.
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81cb-b4bc-f96876a81116 | Budget: 18.750 € | Reception: 04/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE ACTIVIDADES SUBACUÁTICAS PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943135) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81ef-ab62-e6ad41c26871 | Budget: 8000 € | Reception: 19/11/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE ATLETISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943137) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8196-946e-c948c4f21942 | Budget: 278.250 € | Reception: 19/11/2026
@@ -46,9 +55,23 @@ Ayudas activas (64):
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE BALONCESTO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943869) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81a8-b87a-db833e0d5801 | Budget: 499.500 € | Reception: 23/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE FISICOCULTURISMO Y FITNESS PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943871) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bc-9b03-ce189e841b72 | Budget: 7000 € | Reception: 23/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE MONTAÑA Y ESCALADA PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943873) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-817f-9e27-c640ba3c4a92 | Budget: 106.050 € | Reception: 23/11/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE TAEKWONDO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943876) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-811d-9583-effa15f2cbe1 | Budget: 10.000 € | Reception: 23/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. PUEBLONUEVO DE MIRAMONTES PARA CUBRICIÓN PISTA POLIDEPORTIVA MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943880) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8135-8a3f-c2ff0af9042f | Budget: 100.000 € | Reception: 23/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. CASAS DEL CASTAÑAR PARA PISCINA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944296) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Subvención nominativa de la Junta de Extremadura para la construcción o mejora de una piscina en el Ayuntamiento de Casas del Castañar.
+  - Requirements: Ser Ayuntamiento de Casas del Castañar; Estar al corriente de obligaciones tributarias con la Hacienda Estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas pendientes con la administración autonómica; No estar incurso en las prohibiciones del artículo 12 de la Ley 6/2011
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bc-8b96-c642fc5ba8cb | Budget: 49.996,51 € | Reception: 24/11/2026
 - [SUBV. NOMINATIVA 2026 AYTO. TORREJONCILLO PARA PISTA DE ATLETISMO DE TARTÁN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944298) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81ce-b71c-e7c17c05de94 | Budget: 200.000 € | Reception: 24/11/2026
