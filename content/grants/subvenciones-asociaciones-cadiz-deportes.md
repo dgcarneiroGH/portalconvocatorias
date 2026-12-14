@@ -1,19 +1,22 @@
 ---
 title: Ayudas para deportes en Cádiz para Asociaciones y ong
-description: "Recopilatorio de las 33 ayudas activas en Cádiz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 38 ayudas activas en Cádiz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Cádiz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 33
+count: 38
 publication_date: 2026-12-11
-last_update_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-cadiz-deportes
 ---
 
 # Ayudas para deportes en Cádiz para Asociaciones y ong
 
-Ayudas activas (33):
+Ayudas activas (38):
 
+- [SUBV NOMINATIVA AYTO ZAHARA DE LA SIERRA - CRONOMETRADA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934951) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-817e-827d-fa926d6429a6 | Budget: 7000 € | Reception: 13/10/2026 | Start: 19/05/2026 | End: 30/12/2026
 - [SUBV NOM FEDERACIÓN ANDALUZA DE FÚTBOL - VARIOS CAMPEONATOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934952) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Description: Financia los gastos derivados de la realización del proyecto deportivo “Varios campeonatos 2026” durante el año 2026. La ayuda está dirigida a la Real Federación Andaluza de Fútbol.
   - Requirements: Real Federación Andaluza de Fútbol; Entidad privada sin ánimo de lucro; Inscrita en el Registro Andaluz de Entidades Deportivas; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; Cumplir la legislación sectorial de seguridad, medio ambiente y salud
@@ -23,6 +26,8 @@ Ayudas activas (33):
 - [SUBVENCIÓN NOMINATIVA AYTO PATERNA (DEPORTES) - MODIF. PRESUP. JUNIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934962) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Nominative Grant
   - notion_id: 43283f94-7b2c-81b3-917f-fdcaf03e5204 | Budget: 72.000 € | Reception: 13/10/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUVB NOMIN - REAL CLUB NAUTICO SANLUCAR BARRAMEDA - GRAN TROFEO INFANTE D A. ORLEANS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936818) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
+  - notion_id: 43283f94-7b2c-81fe-8f32-cf71dc0bdc92 | Budget: 6000 € | Reception: 21/10/2026 | Start: 10/08/2026 | End: 31/12/2026
 - [SUBV NOMINATIVA CLUB ACTIVIDADES NAUTICAS ESLORA - ADQUISICIÓN DIVERSO MATERIAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936819) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Description: Financia la adquisición de diversos materiales y equipamientos para el Club de Actividades Naúticas Eslora durante el ejercicio 2026. La ayuda está dirigida específicamente a esta entidad deportiva sin ánimo de lucro.
   - Requirements: Club de Actividades Naúticas Eslora (entidad sin ánimo de lucro); Con domicilio social en Sanlúcar de Barrameda; Sector de actividades náuticas y deportivas; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Cumplir la legislación sectorial en materia de seguridad, medio ambiente y salud
@@ -35,17 +40,26 @@ Ayudas activas (33):
   - notion_id: 43283f94-7b2c-8184-b210-daee70a883ce | Budget: 12.000 € | Reception: 30/10/2026 | Start: 21/08/2026 | End: 31/12/2026
 - [SUBV NOM FEDERACIÓN ANDALUZA DE NATACIÓN - VARIOS CAMPEONATOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941100) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-818d-bfd3-cf0e407ce825 | Budget: 10.000 € | Reception: 10/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA - CLUB REMO MAR LA LINEA - ADQUISICIÓN BARCO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941102) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-81b8-baea-c0951942f7ae | Budget: 18.000 € | Reception: 10/11/2026 | Start: 12/08/2026 | End: 31/12/2026
 - [SUBV NOM AYTO ALCALA DEL VALLE-VERANO DEPORTIVO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941104) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-81a2-a54e-d25d97695665 | Budget: 10.000 € | Reception: 10/11/2026 | Start: 24/09/2026 | End: 31/12/2026
 - [SUBV NOM GASOL FUNDATION-INAUGURACIÓN PISTA DE ATLETISMO DE LA LÍNEA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941105) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-81aa-b9bb-e292ffe23f19 | Budget: 30.000 € | Reception: 10/11/2026 | Start: 24/09/2026 | End: 31/12/2026
 - [SUBV NOM FEDERACIÓN ESPAÑOLA DE BALONCESTO - VARIAS ACTIVIDADES DEPORTIVAS Y SALÓN  DE LA FAMA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941241) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-81cf-9b7f-ed88cee3d963 | Budget: 195.000 € | Reception: 10/11/2026 | Start: 01/01/2026 | End: 30/12/2026
+- [SUBV NOMINATIVA FEDERACIÓN ANDALUZA REMO - VARIAS COMPETICIONES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941242) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8128-8133-cd33c8c15ef0 | Budget: 54.000 € | Reception: 10/11/2026 | Start: 13/08/2026 | End: 31/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL EXCMO. AYUNTAMIENTO DE SAN FERNANDO Y EL CLUB DEPORTIVO SAN FERNANDO 1940 PARA EL APOYO A LA PRÁCTICA FEDERADA Y DE PROMOCIÓN DEL FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941648) (AYUNTAMIENTO DE SAN FERNANDO)
   - Nominative Grant
   - notion_id: 43283f94-7b2c-81e1-b5df-ee14c4b2c7ec | Budget: 40.000 € | Reception: 12/11/2026
 - [SUBV NOM ASOCIACIÓN APROPADIS 2.0 (G72240625) - ADQUISICIÓN DE SILLA DEPORTIVA ADAPTADA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942463) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-81aa-8b8d-db0398d6689f | Budget: 5200 € | Reception: 16/11/2026 | Start: 21/08/2026 | End: 31/12/2026
+- [SUBV NOMINATIVA - ESCUDERIA DEL SUR - SUBIDA AUTOMOVILISTICA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943073) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
+  - Nominative Grant
+  - notion_id: 43283f94-7b2c-8185-a7c8-eef75f362e58 | Budget: 8000 € | Reception: 18/11/2026 | Start: 10/08/2026 | End: 31/12/2026
 - [SUBV NOMINATIVA - CN TROCADERO - TROFEO ALMIRANTE CERVERA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945824) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Nominative Grant
   - notion_id: 43283f94-7b2c-813d-96b3-f45e446ca5fc | Budget: 5000 € | Reception: 01/12/2026 | Start: 10/08/2026 | End: 31/12/2026
