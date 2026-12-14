@@ -1,19 +1,22 @@
 ---
 title: Ayudas para cultura en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 53 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 57 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 53
+count: 57
 publication_date: 2026-10-23
-last_update_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-badajoz-cultura
 ---
 
 # Ayudas para cultura en Badajoz para Asociaciones y ong
 
-Ayudas activas (53):
+Ayudas activas (57):
 
+- [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE CAMPANARIO. PREMIO BARTOLOMÉ J. GALLARDO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941053) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-817c-af94-f39adf580fe8 | Budget: 3000 € | Reception: 10/11/2026
 - [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE FUENTE DE CANTOS. PARTICIPACIÓN EN EL OTOÑO FLAMENCO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941054) (SECRETARÍA GENERAL DE CULTURA)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8186-8087-c0a86eecf7e8 | Budget: 8000 € | Reception: 10/11/2026
@@ -50,9 +53,14 @@ Ayudas activas (53):
   - notion_id: 43483f94-7b2c-8160-89cf-ff7574dc8d9d | Budget: 6000 € | Reception: 17/11/2026
 - [CONVOCATORIA ABIERTA DE SUBVENCIONES DE LA DIPUTACIÓN DE BADAJOZ A ASOCIACIONES SIN FINES DE LUCRO  DE LA PROVINCIA DE BADAJOZ PARA LA CELEBRACIÓN DURANTE 2027 DE ACTIVIDADES EDUCATIVAS Y CULTURALES, ASÍ COMO PARA LA CELEBRACIÓN DE FIESTAS POPULARES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942719) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - notion_id: 43483f94-7b2c-8152-9025-ec92d6ac2bac | Budget: 425.000 € | Reception: 17/11/2026 | Start: 18/11/2026 | End: 30/06/2027
+- [SUBVENCIÓN NOMINATIVA 2026_AYUNTAMIENTO DE PUEBLA DEL PRIOR_ADECUACIÓN ESPACIOS PARA USO CULTURAL_LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943057) (SECRETARÍA GENERAL DE CULTURA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-810f-b7fc-d414d0aaa858 | Budget: 40.000 € | Reception: 18/11/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA SOCIEDAD CULTURAL Y RECREATIVA OBRERO EXTREMEÑO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943109) (AYUNTAMIENTO DE ALMENDRALEJO)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-818d-905e-dd809669bafb | Budget: 10.000 € | Reception: 18/11/2026
+- [ACUERDO DE JUNTA DE GOBIERNO LOCAL DE 18 DE NOVIEMBRE DE 2026 DEL AYUNTAMIENTO DE ALMENDRALEJO, POR EL QUE SE APRUEBAN LAS BASES DE CONVOCATORIA DEL CONCURSO DE DECORACIÓN DE CALLES, FACHADAS Y BALCONES – NAVIDAD 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943152) (AYUNTAMIENTO DE ALMENDRALEJO)
+  - notion_id: 43483f94-7b2c-810a-bcf0-f34138da1f5d | Budget: 800 € | Reception: 19/11/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 19 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN CULTURAL CSI BADAJOZ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944034) (AYUNTAMIENTO DE ALMENDRALEJO)
   - Description: Financia la promoción y difusión de actividades de juegos de mesa como ocio alternativo, concedida a la Asociación Cultural CSI Badajoz.
   - Requirements: Ser la Asociación Cultural CSI Badajoz con NIF G06563258; Estar al corriente de obligaciones fiscales con el Ayuntamiento; No estar incursa en prohibiciones del artículo 13 Ley 38/2003; No ser deudor por resolución de reintegro ni estar en falta con la Seguridad Social; Cumplir los objetivos y líneas de actuación del Convenio Regulador; Comunicar al Ayuntamiento en un mes la obtención de otras ayudas finalistas; Someterse a comprobaciones y seguimiento del Servicio de Atención Social y Participación Ciudadana; La subvención es finalista y no puede destinarse a fines distintos a la promoción de juegos de mesa
@@ -61,6 +69,9 @@ Ayudas activas (53):
 - [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN CULTURAL DE BAILE FLAMENCO DE EXTREMADURA. PARTICIPACIÓN EN EL CONCURSO INTERNACIONAL DE BAILE FLAMENCO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944443) (SECRETARÍA GENERAL DE CULTURA)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81f7-bbc7-c4b0be88f6fa | Budget: 15.000 € | Reception: 24/11/2026
+- [SUBVENCIÓN NOMINATIVA A LA FUNDACIÓN PRIMERA FILA PROYECTO "3VA"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944477) (AYUNTAMIENTO DE MÉRIDA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81e6-8c80-f0b4bab39eed | Budget: 50.000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026. ASOCIACIÓN DEL FORO AUDIOVISUAL Y LA CINEMATOGRAFÍA DE EXTREMADURA. PARTICIPACIÓN EN EL FORO HDR. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944584) (SECRETARÍA GENERAL DE CULTURA)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81cf-bd76-efebce16a9a7 | Budget: 5000 € | Reception: 25/11/2026
