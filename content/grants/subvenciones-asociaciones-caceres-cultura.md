@@ -5,8 +5,8 @@ region: Cáceres
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 count: 54
-publication_date: 2026-12-13T11:01:29.568Z
-last_update_date: 2026-12-13
+publication_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-caceres-cultura
 ---
 
