@@ -1,19 +1,22 @@
 ---
 title: Ayudas para formacion en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 6 ayudas activas en Canarias para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 7 ayudas activas en Canarias para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: formacion
-count: 6
-publication_date: 2026-12-13
-last_update_date: 2026-12-13
+count: 7
+publication_date: 2026-12-14
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-espana-formacion
 ---
 
 # Ayudas para formacion en Canarias para Asociaciones y ong
 
-Ayudas activas (6):
+Ayudas activas (7):
 
+- [SUBVENCIÓN NOMINADA FECAM 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/910785) (INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA)
+  - Nominative Grant
+  - notion_id: 43183f94-7b2c-8172-864c-c165cc4a0e67 | Budget: 228.059 € | Reception: 04/06/2026 | Start: 16/03/2026 | End: 31/01/2027
 - [PARTICIPACIÓN DE CCOO PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920435) (CONSEJERÍA DE TURISMO Y EMPLEO)
   - notion_id: 43183f94-7b2c-81c4-8585-fc4fd979680a | Budget: 100.000 € | Reception: 20/07/2026 | Start: 04/06/2026 | End: 31/12/2026
 - [PARTICIPACIÓN DE CEOE PROGRAMA DE SENSIBILIZACIÓN PRL EN FP CANARIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924385) (CONSEJERÍA DE TURISMO Y EMPLEO)
