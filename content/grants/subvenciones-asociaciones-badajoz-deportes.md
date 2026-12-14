@@ -1,22 +1,27 @@
 ---
 title: Ayudas para deportes en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 53 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 58 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 53
+count: 58
 publication_date: 2026-10-24
-last_update_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
 # Ayudas para deportes en Badajoz para Asociaciones y ong
 
-Ayudas activas (53):
+Ayudas activas (58):
 
 - [SUBV. NOMINATIVA 2026 AYTO. BERLANGA PARA SUSTITUCIÓN DE CÉSPED EN CAMPO DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942194) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-810a-b0d5-f2f41f81bf2b | Budget: 150.000 € | Reception: 16/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO. TRUJILLANOS PARA AMPLIACIÓN DE GIMNASIO MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942195) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Description: Financia la ampliación del gimnasio municipal del Ayuntamiento de Trujillanos, mediante una subvención nominativa de 80.000 €, dirigida al propio ayuntamiento.
+  - Requirements: Ayuntamiento de Trujillanos como entidad local solicitante; Estar al corriente de obligaciones tributarias con la Hacienda estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la hacienda autonómica; No estar incursa en prohibiciones del artículo 12 de la Ley 6/2011; Presentar memoria técnica, plano, presupuesto y certificación de cumplimiento de obligaciones; Ejecutar la obra entre el 1 de enero de 2026 y el 30 de septiembre de 2029
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81de-ae1a-ffd2f285c4ee | Budget: 80.000 € | Reception: 16/11/2026
 - [SUBV. NOMINATIVA 2026 AYTO. FUENTES DE LEON PARA PISTA DE TENIS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942563) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-814f-a292-e7d0048bf92e | Budget: 44.395 € | Reception: 17/11/2026
@@ -33,6 +38,12 @@ Ayudas activas (53):
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE FÚTBOL AMERICANO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DE LAS FUNCIONES PÚBLICAS QUE EJERCE POR DELEGACIÓN DE LA ADMINISTRACIÓN DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943138) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81de-b022-df3505417f8f | Budget: 5000 € | Reception: 19/11/2026
+- [SUBV. NOMINATIVA 2026 AYTO.  SALVATIERRA DE LOS BARROS PARA REHABILITACIÓN Y MEJORA DE LA PISCINA MUNICIPAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943535) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-81bc-a2bc-e889cebeed16 | Budget: 150.000 € | Reception: 20/11/2026
+- [SUBVENCIÓN NOMINATIVA AL CLUB DE PIRAGÜISMO BADAJOZ PARA EL PROYECTO DE PIRAGÜISMO INCLUSIVO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943624) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8192-b484-daf3938dbb19 | Budget: 5000 € | Reception: 20/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 A LA  FEDERACIÓN EXTREMEÑA DE BALONMANO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943870) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-812d-a9ff-d8c764ef62f4 | Budget: 326.550 € | Reception: 23/11/2026
@@ -42,6 +53,9 @@ Ayudas activas (53):
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE NATACIÓN PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943874) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81a6-bca2-d2241852bf46 | Budget: 217.800 € | Reception: 23/11/2026
+- [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE PIRAGÜISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943875) (DIRECCIÓN GENERAL DE DEPORTES)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8123-a2fc-c6add83ef770 | Budget: 78.750 € | Reception: 23/11/2026
 - [BASES REGULADORAS Y CONVOCATORIAS PARA LA CONCESIÓN DE AYUDAS A DEPORTISTAS Y ENTIDADES DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944032) (AYUNTAMIENTO DE MÉRIDA)
   - notion_id: 43483f94-7b2c-81b5-b08d-ec7d92a46f3a | Budget: 70.000 € | Reception: 23/11/2026 | Start: 24/11/2026 | End: 21/12/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DEL CLUB DEPORTIVO EXTREMADURA FEMENINO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944396) (AYUNTAMIENTO DE ALMENDRALEJO)
@@ -53,6 +67,9 @@ Ayudas activas (53):
   - Requirements: Ser la Asociación Atletas Populares de Mérida; Ser entidad sin ánimo de lucro; Estar vinculada a la promoción del atletismo social
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8193-8a71-ed32aa7aa1aa | Budget: 15.000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA AL CLUB POLIDEPORTIVO DON BOSCO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944482) (AYUNTAMIENTO DE MÉRIDA)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8176-a5df-d0a841939f4c | Budget: 80.000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CONVOCATORIA DE SUBVENCIONES DE LA DIPUTACIÓN DE BADAJOZ DESTINADAS A LAS FEDERACIONES DEPORTIVAS DE EXTREMADURA PARA LA EJECUCIÓN DE PROYECTOS DEPORTIVOS Y DE CIRCUITOS DEPORTIVOS PROVINCIALES DURANTE EL AÑO 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944710) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - notion_id: 43483f94-7b2c-8109-86ab-cb5612ce6779 | Budget: 670.000 € | Reception: 25/11/2026 | Start: 26/11/2026 | End: 28/12/2026
 - [SUBVENCIÓN NOMINATIVA A LA ASOCIACIÓN DEPORTIVA LGTBI+DIVERCERES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944916) (AYUNTAMIENTO DE MÉRIDA)
