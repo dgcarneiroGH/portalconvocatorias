@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: patrimonio
 count: 4
 publication_date: 2026-09-21
-last_update_date: 2026-12-13
+last_update_date: 2026-12-14
 slug: subvenciones-almeria-autonomos-patrimonio
 ---
 
