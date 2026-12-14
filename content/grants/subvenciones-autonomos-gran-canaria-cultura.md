@@ -5,8 +5,8 @@ region: Gran canaria
 beneficiario: Pyme y autónomos
 tag_seo: cultura
 count: 2
-publication_date: 2026-12-13
-last_update_date: 2026-12-13
+publication_date: 2026-12-14
+last_update_date: 2026-12-14
 slug: subvenciones-autonomos-gran-canaria-cultura
 ---
 
