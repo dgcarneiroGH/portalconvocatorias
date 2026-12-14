@@ -1,21 +1,23 @@
 ---
 title: Ayudas para salud en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 16 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 20 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: salud
-count: 16
-publication_date: 2026-12-13
-last_update_date: 2026-12-13
+count: 20
+publication_date: 2026-12-14
+last_update_date: 2026-12-14
 slug: subvenciones-asociaciones-canarias-salud
 ---
 
 # Ayudas para salud en Canarias para Asociaciones y ong
 
-Ayudas activas (16):
+Ayudas activas (20):
 
 - [PROGRAMA INSULAR DE PROMOCIÓN DE LA AUTONOMÍA PERSONAL Y RECUPERACIÓN PSICOSOCIAL EN SALUD MENTAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/917735) (SERVICIO CANARIO DE LA SALUD)
   - notion_id: 43183f94-7b2c-8159-9d32-fe6986cc1756 | Budget: 103.000 € | Reception: 07/07/2026 | Start: 28/04/2026 | End: 31/12/2026
+- [AMATE-PROYECTO INTEGRAL PARA PERSONAS CON TP Y FAMILIARES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/917750) (CONSEJERÍA DE SANIDAD)
+  - notion_id: 43183f94-7b2c-81ca-844c-c6c27c3f44fa | Budget: 52.574,36 € | Reception: 07/07/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN PROYECTO DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918028) (SERVICIO CANARIO DE LA SALUD)
   - notion_id: 43183f94-7b2c-8128-bc4d-d5251a703a9b | Budget: 100.000 € | Reception: 08/07/2026 | Start: 01/01/2027 | End: 28/02/2027
 - [SUBVENCIÓN PROYECTO DE ATENCIÓN A LAS DROGODEPENDENCIAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918369) (SERVICIO CANARIO DE LA SALUD)
@@ -40,8 +42,14 @@ Ayudas activas (16):
   - notion_id: 43183f94-7b2c-8163-8291-e400d8ca630a | Budget: 99.000 € | Reception: 30/07/2026 | Start: 01/01/2027 | End: 28/02/2027
 - [ATENCIÓN MULTIDISCIPLINAR PEQUEÑO VALIENTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923943) (CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS)
   - notion_id: 43183f94-7b2c-8147-b6f9-f68c232769b5 | Budget: 150.000 € | Reception: 06/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [PROMOCIÓN Y PREVENCIÓN DE HÁBITOS DE VIDA SALUDABLE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924791) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-8162-92e8-cf6b4cd42af5 | Budget: 10.000 € | Reception: 12/08/2026 | Start: 19/05/2026 | End: 31/12/2026
+- [ADACEA TFE-ATENCIÓN A PERSONAS AFECTADAS POR DCA, FAMILARES Y CUIDADORES/AS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925327) (CONSEJERÍA DE SANIDAD)
+  - notion_id: 43183f94-7b2c-8197-b0e8-fbfce0328232 | Budget: 55.000 € | Reception: 17/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [FCCP-ESTRATEGIA DE PREVENCIÓN TABAQUISMO Y APOYO PACIENTES CÁNCER PULMÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925328) (CONSEJERÍA DE SANIDAD)
   - notion_id: 43183f94-7b2c-81b6-a950-d9f41cc6a99f | Budget: 40.000 € | Reception: 17/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [TEIDELA-ITINERARIO DE ACCESO A RECURSOS PARA PERSONAS CON ELA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925820) (CONSEJERÍA DE SANIDAD)
+  - notion_id: 43183f94-7b2c-81a5-893f-df9f1fb42fe2 | Budget: 50.000 € | Reception: 20/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [ALOJAMIENTO ALTERNATIVO PARA PACIENTES DERIVADOS DEL SERVICIO CANARIO DE LA SALUD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914781)
   - notion_id: 39283f94-7b2c-812a-a82b-c8addc4c2291 | Budget: 535.863 € | Reception: 23/06/2026 | Start: 12/05/2026 | End: 31/12/2026
 - [ATENCIÓN A LA DIABETES Y PREVENCIÓN DE SUS COMPLICACIONES EN CANARIAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/910127)
