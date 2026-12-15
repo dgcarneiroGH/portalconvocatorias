@@ -1,18 +1,18 @@
 ---
 title: Ayudas para salud en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 20 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 25 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: salud
-count: 20
-publication_date: 2026-12-14
-last_update_date: 2026-12-14
+count: 25
+publication_date: 2026-12-15
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-canarias-salud
 ---
 
 # Ayudas para salud en Canarias para Asociaciones y ong
 
-Ayudas activas (20):
+Ayudas activas (25):
 
 - [PROGRAMA INSULAR DE PROMOCIÓN DE LA AUTONOMÍA PERSONAL Y RECUPERACIÓN PSICOSOCIAL EN SALUD MENTAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/917735) (SERVICIO CANARIO DE LA SALUD)
   - notion_id: 43183f94-7b2c-8159-9d32-fe6986cc1756 | Budget: 103.000 € | Reception: 07/07/2026 | Start: 28/04/2026 | End: 31/12/2026
@@ -42,8 +42,18 @@ Ayudas activas (20):
   - notion_id: 43183f94-7b2c-8163-8291-e400d8ca630a | Budget: 99.000 € | Reception: 30/07/2026 | Start: 01/01/2027 | End: 28/02/2027
 - [ATENCIÓN MULTIDISCIPLINAR PEQUEÑO VALIENTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923943) (CONSEJERÍA DE BIENESTAR SOCIAL, IGUALDAD, JUVENTUD, INFANCIA Y FAMILIAS)
   - notion_id: 43183f94-7b2c-8147-b6f9-f68c232769b5 | Budget: 150.000 € | Reception: 06/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SEGURO COLECTIVO DE RESPONSABILIDAD CIVIL PROFECIONAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924619) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-819d-9e2e-dc1103558187 | Budget: 148.449 € | Reception: 11/08/2026 | Start: 27/04/2026 | End: 31/12/2026
+- [SEGURO DE RESPONSABILIDAD CIVIL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924790) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-81b9-a929-dfa8d4fa989b | Budget: 30.000 € | Reception: 12/08/2026 | Start: 06/05/2026 | End: 31/12/2026
 - [PROMOCIÓN Y PREVENCIÓN DE HÁBITOS DE VIDA SALUDABLE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924791) (SERVICIO CANARIO DE LA SALUD)
   - notion_id: 43183f94-7b2c-8162-92e8-cf6b4cd42af5 | Budget: 10.000 € | Reception: 12/08/2026 | Start: 19/05/2026 | End: 31/12/2026
+- [SEGURO DE RESPONSABILIDAD CIVIL PROFESIONAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924792) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-81e8-90b9-f13781b99d72 | Budget: 148.449 € | Reception: 12/08/2026 | Start: 21/05/2026 | End: 31/12/2026
+- [PÓLIZA DE RESPONSABILIDAD CIVIL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924971) (SERVICIO CANARIO DE LA SALUD)
+  - notion_id: 43183f94-7b2c-81a5-8276-ed789a0f4640 | Budget: 30.000 € | Reception: 13/08/2026 | Start: 29/07/2026 | End: 31/12/2026
+- [AFTEC-A CABALLO CON MI CLASE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925326) (CONSEJERÍA DE SANIDAD)
+  - notion_id: 43183f94-7b2c-8120-9197-fd98ec92e61d | Budget: 10.000 € | Reception: 17/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [ADACEA TFE-ATENCIÓN A PERSONAS AFECTADAS POR DCA, FAMILARES Y CUIDADORES/AS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925327) (CONSEJERÍA DE SANIDAD)
   - notion_id: 43183f94-7b2c-8197-b0e8-fbfce0328232 | Budget: 55.000 € | Reception: 17/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [FCCP-ESTRATEGIA DE PREVENCIÓN TABAQUISMO Y APOYO PACIENTES CÁNCER PULMÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925328) (CONSEJERÍA DE SANIDAD)
