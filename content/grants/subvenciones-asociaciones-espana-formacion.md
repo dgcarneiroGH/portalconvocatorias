@@ -5,8 +5,8 @@ region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: formacion
 count: 7
-publication_date: 2026-12-14
-last_update_date: 2026-12-14
+publication_date: 2026-12-15
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-espana-formacion
 ---
 
