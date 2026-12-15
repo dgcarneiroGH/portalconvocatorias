@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 71
 publication_date: 2026-12-12
-last_update_date: 2026-12-14
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-caceres-deportes
 ---
 
