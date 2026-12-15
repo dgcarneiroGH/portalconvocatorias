@@ -1,18 +1,18 @@
 ---
 title: Ayudas sociales en Lleida para Asociaciones y ong
-description: "Recopilatorio de las 34 ayudas activas en Lleida para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 35 ayudas activas en Lleida para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Lleida
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 34
+count: 35
 publication_date: 2026-10-06
-last_update_date: 2026-12-14
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-lleida-sociales
 ---
 
 # Ayudas sociales en Lleida para Asociaciones y ong
 
-Ayudas activas (34):
+Ayudas activas (35):
 
 - [SUBVENCIÓN NOMINATIVA FUNDACIÓ ANTISIDA DE LLEIDA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934201) (AYUNTAMIENTO DE LLEIDA)
   - Description: Financia el programa de servicios de ayuda para personas en riesgo de exclusión social y está dirigida a la Fundació Antisida de Lleida.
@@ -34,6 +34,11 @@ Ayudas activas (34):
   - Requirements: Ser la Parroquia Transfiguración del Señor de Juneda; Haber presentado la correspondiente solicitud y factura de gastos
   - Nominative Grant
   - notion_id: 43383f94-7b2c-8191-a13f-d47757f99cce | Budget: 2000 € | Reception: 23/10/2026
+- [SUBVENCIÓN NOMINATIVA A LA FUNDACIÓ BANC DELS ALIMENTS DE LES COMARQUES DE LLEIDA, PARA EL PROGRAMA EL PALET. EL VALOR DELS ALIMENTS I SUPORT ESTRUCTURAL A LES ENTITATS DISTRIBUÏDORES D’ALIMENTS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938380) (AYUNTAMIENTO DE LLEIDA)
+  - Description: Financia el programa «El Palet. El valor dels aliments i suport estructural a les entitats distribuïdores d’aliments» en el ejercicio 2026. Está dirigida exclusivamente y de forma nominativa a la Fundació Banc dels Aliments de les Comarques de Lleida.
+  - Requirements: Subvención nominativa dirigida a la Fundació Banc dels Aliments de les Comarques de Lleida; Estar al corriente de las obligaciones tributarias y fiscales ante la Agencia Tributaria y la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43383f94-7b2c-81e6-bcc1-e057e9017433 | Budget: 127.936,01 € | Reception: 28/10/2026
 - [AJUT DIRECTE-ASSOC. CULT. I SOCIAL LO PORTAL DE SUDANELL-CATALÀ PER LA COHESIÓ SOCIAL, ANUALITAT 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941401) (FUNDACIÓ PÚBLICA INSTITUT D'ESTUDIS ILERDENCS)
   - Description: Ayuda directa a la Associació Cultural i Social Lo Portal de Sudanell para el proyecto Català per la cohesió social. Financia actuaciones de utilidad pública o interés social que promuevan finalidades públicas durante la anualidad 2025.
   - Requirements: Ser una persona pública o privada; Ejecutar un proyecto o actividad de utilidad pública o interés social; Adoptar una conducta éticamente ejemplar y abstenerse de prácticas corruptas; Comunicar inmediatamente cualquier posible situación de conflicto de intereses; No influir ni ofrecer ventajas a cargos o empleados públicos para la concesión; Facilitar la información necesaria para el seguimiento y evaluación del cumplimiento; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
