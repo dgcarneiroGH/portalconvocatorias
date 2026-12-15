@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 58 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 59 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 58
+count: 59
 publication_date: 2026-10-24
-last_update_date: 2026-12-14
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
 # Ayudas para deportes en Badajoz para Asociaciones y ong
 
-Ayudas activas (58):
+Ayudas activas (59):
 
 - [SUBV. NOMINATIVA 2026 AYTO. BERLANGA PARA SUSTITUCIÓN DE CÉSPED EN CAMPO DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942194) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
@@ -22,6 +22,9 @@ Ayudas activas (58):
   - Requirements: Ayuntamiento de Trujillanos como entidad local solicitante; Estar al corriente de obligaciones tributarias con la Hacienda estatal; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la hacienda autonómica; No estar incursa en prohibiciones del artículo 12 de la Ley 6/2011; Presentar memoria técnica, plano, presupuesto y certificación de cumplimiento de obligaciones; Ejecutar la obra entre el 1 de enero de 2026 y el 30 de septiembre de 2029
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81de-ae1a-ffd2f285c4ee | Budget: 80.000 € | Reception: 16/11/2026
+- [SUBVENCIÓN NOMINATIVA GRUPO LÓPEZ BOLAÑOS FS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942417) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
+  - Nominative Grant
+  - notion_id: 43483f94-7b2c-8156-92a0-effd9491b92b | Budget: 5000 € | Reception: 16/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBV. NOMINATIVA 2026 AYTO. FUENTES DE LEON PARA PISTA DE TENIS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942563) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-814f-a292-e7d0048bf92e | Budget: 44.395 € | Reception: 17/11/2026
