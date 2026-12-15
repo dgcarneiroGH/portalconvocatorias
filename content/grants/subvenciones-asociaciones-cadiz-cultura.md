@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Cádiz para Asociaciones y ong
-description: "Recopilatorio de las 43 ayudas activas en Cádiz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 42 ayudas activas en Cádiz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Cádiz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 43
-publication_date: 2026-12-14T11:01:32.174Z
-last_update_date: 2026-12-14
+count: 42
+publication_date: 2026-12-14
+last_update_date: 2026-12-15
 slug: subvenciones-asociaciones-cadiz-cultura
 ---
 
 # Ayudas para cultura en Cádiz para Asociaciones y ong
 
-Ayudas activas (43):
+Ayudas activas (42):
 
 - [SUBVENCIÓN NOMINATIVA RECREACIÓN HISTÓRICA ZAHARA DE LA SIERRA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934950) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Nominative Grant
@@ -39,9 +39,6 @@ Ayudas activas (43):
   - notion_id: 43283f94-7b2c-812a-bd64-c149c666fd87 | Budget: 60.000 € | Reception: 30/10/2026 | Start: 28/09/2026 | End: 31/12/2026
 - [SUBV NOM AYTO BENAOCAZ ¿ FERIA Y FIESTAS TRADICIONALES DE BENAOCAZ 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939072) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - notion_id: 43283f94-7b2c-8167-8d1d-ec243e81ccef | Budget: 60.000 € | Reception: 30/10/2026 | Start: 28/09/2026 | End: 31/12/2026
-- [CONVENIO DE SUBVENCIÓN EN ESPECIE A FORMALIZAR CON LA ASOCIACIÓN CULTURAL PALAMÓS CONECTA, CON LA FINALIDAD COMÚN DE FACILITAR EL DESPLAZAMIENTO Y EL CONTACTO DE LA CIUDADANÍA DE PALAMÓS Y SANT JOAN CON EL MUNICIPIO HERMANADO DE RHEDA-WIEDENBRÜCK](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939126) (AYUNTAMIENTO DE PALAMÓS)
-  - Nominative Grant
-  - notion_id: 43283f94-7b2c-8183-84a4-c25e646429b2 | Budget: 3001 € | Reception: 30/10/2026 | Start: 04/12/2026 | End: 13/12/2026
 - [SUBVENCIÓN NOMINATIVA FEDERACIÓN PEÑAS FLAMENCAS (ZAMBOBAS 2026)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941093) (DIPUTACIÓN PROVINCIAL DE CÁDIZ)
   - Nominative Grant
   - notion_id: 43283f94-7b2c-8125-886c-f23acd605601 | Budget: 60.000 € | Reception: 10/11/2026 | Start: 01/01/2026 | End: 31/12/2026
