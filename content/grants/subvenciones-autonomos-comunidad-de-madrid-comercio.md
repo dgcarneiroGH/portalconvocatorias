@@ -1,18 +1,18 @@
 ---
 title: Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
-description: "Recopilatorio de las 9 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 8 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: comercio
-count: 9
+count: 8
 publication_date: 2026-09-13
-last_update_date: 2026-12-15
+last_update_date: 2026-12-16
 slug: subvenciones-autonomos-comunidad-de-madrid-comercio
 ---
 
 # Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
 
-Ayudas activas (9):
+Ayudas activas (8):
 
 - [ACUERDO DE LA JGL DE 11/11/2026 POR EL QUE SE CONVOCAN A TRAVÉS DEL PROCEDIMIENTO DE CONCURRENCIA COMPETITIVA, SUBVENCIONES PARA EL FOMENTO DE LA ACTIVIDAD COMERCIAL MEDIANTE AYUDAS DESTINADAS A FINANCIA EL COSTE DE LA 1ª HORA DE APARCAMIENTO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941610) (AYUNTAMIENTO DE POZUELO DE ALARCÓN)
   - Description: La convocatoria tiene como objetivo regular la concesión de subvenciones para financiar el coste de la primera hora de estacionamiento en los aparcamientos de uso público del área comercial urbana de Pozuelo de Alarcón, incentivando así la actividad comercial en esta zona.
@@ -29,10 +29,6 @@ Ayudas activas (9):
   - Description: El VII concurso de escaparates navideños de Villanueva del Pardillo busca fomentar la creatividad de los comerciantes locales en la decoración de sus escaparates durante la Navidad, creando un ambiente festivo en el municipio.
   - Requirements: Comercios ubicados en Villanueva del Pardillo; Ser mayor de edad para participar como vecino; Enviar el formulario antes del 9 de diciembre de 2026 para comercios y antes del 10 de enero de 2026 para vecinos
   - notion_id: 42783f94-7b2c-816a-812d-fd29dcdb4979 | Budget: 900 € | Reception: 20/11/2026 | Start: 16/11/2026 | End: 10/01/2027
-- [XIII CONCURSO DE ESCAPARATES Y DECORACIÓN NAVIDEÑA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943924) (AYUNTAMIENTO DE LOECHES)
-  - Description: El objetivo de esta subvención es premiar la creatividad y la decoración navideña a través del XIII Concurso de escaparates, fomentando la participación de los establecimientos comerciales en Loeches.
-  - Requirements: Establecimientos comerciales en Loeches; Participar en el XIII Concurso de escaparates y decoración navideña
-  - notion_id: 42783f94-7b2c-8169-a285-eec047e5f58f | Budget: 1000 € | Reception: 23/11/2026 | Start: 03/12/2026 | End: 14/12/2026
 - [ORDEN DISPONIBILIDAD DE CRÉDITO COMERCIO 2026 LÍNEA 2 MANT. ESTABLEC.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/905547) (CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL)
   - Description: Este programa no contiene información específica sobre su objetivo o financiamiento.
   - notion_id: 3da83f94-7b2c-819a-87f2-d47451691dd6 | Budget: 350.000 € | Reception: 13/05/2026 | Start: 01/01/2026 | End: 31/12/2026
