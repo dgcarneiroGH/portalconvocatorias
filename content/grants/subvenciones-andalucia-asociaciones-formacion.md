@@ -5,8 +5,8 @@ region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: formacion
 count: 3
-publication_date: 2026-12-15
-last_update_date: 2026-12-15
+publication_date: 2026-12-16
+last_update_date: 2026-12-16
 slug: subvenciones-andalucia-asociaciones-formacion
 ---
 
