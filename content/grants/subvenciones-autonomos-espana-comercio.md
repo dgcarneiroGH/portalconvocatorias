@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: comercio
 count: 5
 publication_date: 2026-12-09
-last_update_date: 2026-12-15
+last_update_date: 2026-12-16
 slug: subvenciones-autonomos-espana-comercio
 ---
 
