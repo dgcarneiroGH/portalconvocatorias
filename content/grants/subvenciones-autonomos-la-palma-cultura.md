@@ -5,8 +5,8 @@ region: La palma
 beneficiario: Pyme y autónomos
 tag_seo: cultura
 count: 5
-publication_date: 2026-12-15
-last_update_date: 2026-12-15
+publication_date: 2026-12-16
+last_update_date: 2026-12-16
 slug: subvenciones-autonomos-la-palma-cultura
 ---
 
