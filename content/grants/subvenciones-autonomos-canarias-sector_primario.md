@@ -5,8 +5,8 @@ region: Canarias
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 11
-publication_date: 2026-12-15
-last_update_date: 2026-12-15
+publication_date: 2026-12-16
+last_update_date: 2026-12-16
 slug: subvenciones-autonomos-canarias-sector_primario
 ---
 
