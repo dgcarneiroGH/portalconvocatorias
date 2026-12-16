@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: patrimonio
 count: 12
 publication_date: 2026-12-01
-last_update_date: 2026-12-15
+last_update_date: 2026-12-16
 slug: subvenciones-autonomos-bizkaia-patrimonio
 ---
 
