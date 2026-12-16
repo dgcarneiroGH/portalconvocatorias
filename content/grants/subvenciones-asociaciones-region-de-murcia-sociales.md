@@ -5,8 +5,8 @@ region: Región de murcia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
 count: 27
-publication_date: 2026-12-15T11:01:39.443Z
-last_update_date: 2026-12-15
+publication_date: 2026-12-15
+last_update_date: 2026-12-16
 slug: subvenciones-asociaciones-region-de-murcia-sociales
 ---
 
