@@ -1,24 +1,19 @@
 ---
 title: Ayudas para comercio en España para Pyme y autónomos
-description: "Recopilatorio de las 5 ayudas activas en España para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en España para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: comercio
-count: 5
+count: 4
 publication_date: 2026-12-09
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-autonomos-espana-comercio
 ---
 
 # Ayudas para comercio en España para Pyme y autónomos
 
-Ayudas activas (5):
+Ayudas activas (4):
 
-- [RESOLUCIÓN DE 24 DE NOVIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS
-PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN KBIS 2027 LAS VEGAS (ESTADOS UNIDOS) DEL 2 AL 4 DE FEBRERO DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944663) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
-  - Description: La ayuda ICEX tiene como objetivo apoyar la participación de empresas españolas en la feria KBIS 2027 en Las Vegas, facilitando su acceso al mercado estadounidense y promoviendo contactos comerciales.
-  - Requirements: Empresas legalmente constituidas en España; No se admiten solicitudes posteriores al 15 de diciembre de 2026; No se pueden solicitar ayudas superiores a 30.000€
-  - notion_id: 42c83f94-7b2c-817e-b035-e4d77ac61069 | Budget: 20.000 € | Reception: 25/11/2026 | Start: 25/11/2026 | End: 15/12/2026
 - [RESOLUCIÓN DE 24 DE NOVIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS
 PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA ASOCIACIÓN FIBO COLONIA DEL 8 AL 11 DE ABRIL 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944669) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: Esta convocatoria busca financiar la participación de empresas españolas en la feria FA FIBO en Colonia, Alemania, dedicada al sector del fitness y wellness, promoviendo la presentación de novedades y el establecimiento de contactos comerciales.
