@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: cultura
 count: 57
 publication_date: 2026-10-23
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-badajoz-cultura
 ---
 
