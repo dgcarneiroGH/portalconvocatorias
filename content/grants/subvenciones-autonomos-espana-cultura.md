@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en España para Pyme y autónomos
-description: "Recopilatorio de las 8 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 7 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: cultura
-count: 8
+count: 7
 publication_date: 2026-12-06
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-autonomos-espana-cultura
 ---
 
 # Ayudas para cultura en España para Pyme y autónomos
 
-Ayudas activas (8):
+Ayudas activas (7):
 
 - [CONVENIO REGULADOR DE LA SUBVENCIÓN DIRECTA A LA ASOCIACIÓN CASINO MENESTRAL FIGUERENC EN MOTIVO DE LA ORGANIZACIÓN DEL EVENTO “FIRA 1 DE MAIG” DE FIGUERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931045) (AYUNTAMIENTO DE FIGUERES)
   - Description: Esta subvención tiene como objetivo principal apoyar la organización de la Fira 1 de maig en Figueres, promoviendo la dinamización del comercio y la economía local a través de eventos culturales y tradicionales.
@@ -40,7 +40,3 @@ Ayudas activas (8):
   - Description: Esta subvención tiene como objetivo aumentar la dotación del fondo de provisiones técnicas de CREA SGR para reforzar la solvencia de la sociedad y permitir un mejor acceso a la financiación por parte de las pymes del sector audiovisual.
   - Nominative Grant
   - notion_id: 42c83f94-7b2c-81be-9fd7-de1ce4413bc2 | Budget: 1.000.000 € | Reception: 23/11/2026
-- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DE 23-10-2026, POR EL QUE SE APRUEBAN LAS BASES REGULADORAS QUE HAN DE REGIR EL IV CONCURSO DEL CARTEL DE LA SEMANA SANTA DEL ALCALÁ DE HENARES DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939550) (AYUNTAMIENTO DE ALCALÁ DE HENARES)
-  - Description: El IV concurso del Cartel de la Semana Santa de Alcalá de Henares tiene como objetivo seleccionar el cartel anunciador para el año 2027, invitando a participantes a presentar obras originales e inéditas relacionadas con la temática de la Semana Santa.
-  - Requirements: Cualquier persona física mayor de edad puede participar.; Personas mayores de 16 años pueden participar con autorización de un padre, madre o tutor legal.; Se puede presentar un máximo de tres obras.; Las obras deben ser originales e inéditas.
-  - notion_id: 42783f94-7b2c-81de-b78f-fde78ae6c884 | Budget: 1500 € | Reception: 03/11/2026 | Start: 04/11/2026 | End: 15/12/2026
