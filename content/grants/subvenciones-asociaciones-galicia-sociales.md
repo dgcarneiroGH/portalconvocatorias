@@ -1,35 +1,27 @@
 ---
 title: Ayudas sociales en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 11 ayudas activas en Galicia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 8 ayudas activas en Galicia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 11
+count: 8
 publication_date: 2026-11-05
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-galicia-sociales
 ---
 
 # Ayudas sociales en Galicia para Asociaciones y ong
 
-Ayudas activas (11):
+Ayudas activas (8):
 
 - [29_CONVENIO AÑO 2025 ENTRE EL AYUNTAMIENTO DE NARÓN Y EL FONDO GALEGO DE COOPERACION EN MATERIA DE ACCION SOCIAL E COOPERACION INTERNACIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926058) (AYUNTAMIENTO DE NARÓN)
   - Description: El convenio entre el Concello de Narón y el Fondo Galego de Cooperación e Solidariedade tiene como objetivo desarrollar un programa de ayudas de emergencia y cooperación internacional para el desarrollo social, enfocado en colectivos específicos que requieren atención especializada.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-8114-a7dd-eb35f5aa2252 | Budget: 11.000 € | Reception: 24/08/2026
-- [CONVENIO ENTRE A CONSELLERÍA DÉ POLITICA  SOCIAL E IGUALDADE E A FEDERACION ALCER GALICIA PARA O DESENVOLVEMENTO DUN PROGRAMA DE INTERVENCIÓN PSICOSOCIOEDUCATIVA EN MENORES CON ENFERMIDADE RENAL CRONICA ( MEDRO CON ALCER)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926579) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
-  - Description: El objetivo del convenio es desarrollar un programa de intervención psicosocioeducativa para menores con enfermedad renal crónica en Galicia, facilitando apoyo y asistencia social a esta población específica.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-81b6-8cec-f1f01deca57a | Budget: 40.000 € | Reception: 26/08/2026 | Start: 01/01/2025 | End: 15/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE A CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDADE E A UNIVERSIDADE DA CORUÑA PARA O FINANCIAMENTO DE ESTUDOS DA UNIVERSIDADE SÉNIOR NO EXERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926657) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
   - Description: Este convenio tiene como objetivo el financiamiento de estudios en la Universidad Sénior durante el ejercicio 2026, promoviendo la educación y el bienestar en la comunidad.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-81f6-9888-fff890b8abfb | Budget: 32.000 € | Reception: 27/08/2026
-- [CONVENIO DE COLABORACIÓN ENTRE A CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDADE E A ASOCIACIÓN EDUCANDO EN FAMILIA PARA O DESENVOLVEMENTO DUN PROGRAMA DE INTERVENCIÓN EDUCATIVO-FAMILIAR NO ANO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926994) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
-  - Description: Este convenio de colaboración busca desarrollar un programa de intervención educativo-familiar durante el año 2026, promoviendo la asistencia social y el bienestar familiar en la Comunidad Autónoma de Galicia.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-8102-909c-cde6960c86ca | Budget: 40.000 € | Reception: 31/08/2026 | Start: 01/01/2026 | End: 15/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE A CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDADE E A FUNDACIÓN SECRETARIADO GITANO PARA A EXECUCIÓN DE DETERMINADAS ACCIÓNS DIRIXIDAS A POBOACIÓN XITANA DURANTE O EXERCICIO 2026 NO MARCO DO PLAN DE DESENVOLVEMENTO XITANO DO MINI](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927452) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
   - Description: Este convenio busca colaborar entre la Consellería de Política Social e Igualdade y la Fundación Secretariado Gitano para ejecutar acciones dirigidas a la población gitana en el marco del Plan de Desarrollo Gitano del Ministerio de Derechos Sociales, Consumo y Agenda 2030 durante el año 2026.
   - Nominative Grant
@@ -54,8 +46,3 @@ Ayudas activas (11):
   - Description: El objetivo principal de esta subvención es desarrollar un programa de actuaciones destinadas a la protección y promoción de los derechos de la infancia en Galicia para el año 2026.
   - Nominative Grant
   - notion_id: 40983f94-7b2c-8186-a0f9-e0685965b61a | Budget: 59.680 € | Reception: 23/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE FENE Y LA ENTIDAD "ASPANEPS" PARA GASTOS DE MANTENIMIENTO Y FUNCIONAMIENTO DE LA ASOCIACIÓN AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935898) (AYUNTAMIENTO DE FENE)
-  - Description: Esta subvención está destinada a cubrir los gastos de mantenimiento y funcionamiento de la Asociación ASPANEPS durante el año 2026, en el marco de un convenio establecido con el Concello de Fene.
-  - Requirements: Ser la entidad ASPANEPS; Estar al corriente de las obligaciones tributarias y fiscales; No estar incursa en causa de incapacidad o incompatibilidad; Presentar la documentación requerida según la convocatoria
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-81eb-8768-c05c59b36be6 | Budget: 7200 € | Reception: 16/10/2026 | End: 15/12/2026
