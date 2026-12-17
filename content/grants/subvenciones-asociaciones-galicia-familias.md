@@ -1,23 +1,19 @@
 ---
 title: Ayudas para familias en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 4 ayudas activas en Galicia para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 3 ayudas activas en Galicia para Asociaciones y ong dentro del sector familias, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: familias
-count: 4
+count: 3
 publication_date: 2026-11-14
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-galicia-familias
 ---
 
 # Ayudas para familias en Galicia para Asociaciones y ong
 
-Ayudas activas (4):
+Ayudas activas (3):
 
-- [CONVENIO DE COLABORACIÓN ENTRE A CONSELL DE POLIT SOCIAL E IGUALDADE E A FUNDACIÓN INGADA PARA O DESENVOLVEMENTO DUN PROGRAMA DE ASESORAMENTO ÁS FAMILIAS  NO ANO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927109) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
-  - Description: Este convenio de colaboración tiene como objetivo el desarrollo de un programa de asesoramiento para familias que incluyen a miembros con TDAH y trastornos asociados durante el año 2026.
-  - Nominative Grant
-  - notion_id: 40983f94-7b2c-811d-94de-dca553d9b1c6 | Budget: 80.000 € | Reception: 31/08/2026 | Start: 01/01/2026 | End: 15/12/2026
 - [CONVENIO DE COLABORACIÓN PARA O ANO 2026, ENTRE A CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDADE E A AGRUPACIÓN CONSTITUÍDA POLAS ENTIDADES FUNDACIÓN ALDABA E MANAIA ASOCIACIÓN GALEGA DE ADOPCIÓN E ACOLLEMENTO PARA O DESENVOLVEMENTO DO PROGRAMA DE EXPERIENCIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928098) (CONSELLERÍA DE POLÍTICA SOCIAL E IGUALDAD)
   - Description: El objetivo de este convenio es el desarrollo del programa de experiencias familiares de referencia 'En Familia', en colaboración entre la Consellería de Política Social e Igualdade y varias entidades de apoyo a la adopción y acogimiento en Galicia.
   - Nominative Grant
