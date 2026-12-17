@@ -1,19 +1,207 @@
 ---
 title: Ayudas para deportes en Valladolid para Asociaciones y ong
-description: "Recopilatorio de las 11 ayudas activas en Valladolid para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 49 ayudas activas en Valladolid para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Valladolid
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 11
+count: 49
 publication_date: 2026-10-11
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-valladolid-deportes
 ---
 
 # Ayudas para deportes en Valladolid para Asociaciones y ong
 
-Ayudas activas (11):
+Ayudas activas (49):
 
+- [DECRETO DE LA PRESIDENCIA Nº 4229 DE 27 DE JULIO POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL C.D. INFINITY TENIS, PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923748) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Convenio de colaboración entre la Diputación de Valladolid y el Club de Tenis Infinity Tennis Club para financiar su programa de actividades deportivas en 2026, incluyendo la organización del Open Villa de las Ferias.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en la provincia de Valladolid; Ser club deportivo dedicado a la práctica del tenis; Cumplir las obligaciones de la Ley 38/2003 y el Real Decreto 887/2006
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-810f-b5b6-fe229934ebce | Budget: 3600 € | Reception: 06/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 3950 DE 10 DE JULIO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL CLUB DE ATLETISMO DE VALLADOLID PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926557) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Esta convocatoria financia el programa de actividades deportivas del Club de Atletismo Valladolid para el año 2026. El objetivo es promover la práctica deportiva, la formación, la igualdad y hábitos saludables en la provincia de Valladolid.
+  - Requirements: Entidad beneficiaria: Club de Atletismo Valladolid; Ubicación: Valladolid; Persona jurídica sin actividad económica; Justificar documentalmente la realización de las actividades; Presentar memoria justificativa y cuenta justificativa de gastos
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81af-b34c-fe4b6520821f | Budget: 4320 € | Reception: 26/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 4219 DE 24 DE JULIO POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL C.D. RUGBY ARROYO PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926560) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Subvención nominativa para el Club Rugby Arroyo 7 destinada a financiar su programa de actividades deportivas de 2026. Incluye el proyecto Rugby en el Pueblo para fomentar este deporte entre los niños de los municipios de la provincia de Valladolid.
+  - Requirements: Ser el Club Rugby Arroyo 7; Realizar el programa de actividades deportivas y el proyecto Rugby en el Pueblo durante el año 2026; Cumplir con las obligaciones para beneficiarios de la Ley 38/2003 y el Real Decreto 887/2006; Facilitar medios materiales y humanos para actividades de promoción deportiva organizadas por la Diputación; Difundir la colaboración de la Diputación de Valladolid en la publicidad y en las instalaciones de las actividades
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8168-af6f-d512fe89ccff | Budget: 4320 € | Reception: 26/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 4069 DE 17 DE JULIO POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL C.D. BALONCESTO CIUDAD DE VALLADOLID, PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926568) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Subvención directa al Club Baloncesto Ciudad de Valladolid para financiar los gastos corrientes de su Programa de Actividades Deportivas de 2026, fomentando el deporte y su acercamiento a la provincia.
+  - Requirements: Ser el Club Baloncesto Ciudad de Valladolid; Cumplir con las obligaciones establecidas en la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8106-b9e3-e3d8191d8248 | Budget: 35.000 € | Reception: 26/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº4446 DEL 5 DE AGOSTO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL C.D. FUTBOL MOJADOS, PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926569) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Financia la organización y desarrollo de jornadas y torneos deportivos del Club de Fútbol Mojados durante 2026, dirigido al club como entidad sin ánimo de lucro en Valladolid.
+  - Requirements: Personas jurídicas sin actividad económica; Situadas en la provincia de Valladolid; Al corriente de obligaciones tributarias y con la Seguridad Social; No superar el coste total de las actividades con la subvención; Compatibilidad con otras ayudas siempre que no excedan el coste
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-813c-bb90-e8e7424b1cd1 | Budget: 4200 € | Reception: 26/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 4443 DE 5 DE AGOSTO POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL AYUNTAMIENTO DE TUDELA DE DUERO, PROGRAMA PISCINAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929882) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Financia la organización y ejecución de actividades de natación y salvamento en la piscina cubierta de Tudela de Duero, dentro del Programa de Juegos Escolares, dirigida a niños y niñas de la provincia de Valladolid.
+  - Requirements: Ayuntamiento de Tudela de Duero, persona jurídica sin actividad económica.; Provincia de Valladolid.; Sector: prestación de servicios a la comunidad.; Finalidad: servicios sociales y promoción social.; Instrumento: subvención y entrega dineraria sin contraprestación.; Debe justificar documentalmente la ejecución de las actividades subvencionadas.
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81ab-994f-ce2e43a4c522 | Budget: 4500 € | Reception: 16/09/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 2378 DE 6 DE  MAYO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN CON EL CLUB RUGBY EL SALVADOR PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929884) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Financia la realización del programa de actividades deportivas del Club de Rugby El Salvador en Valladolid durante 2026, incluyendo equipos de honor y la promoción del rugby en la provincia.
+  - Requirements: Ser persona jurídica sin actividad económica; Tener domicilio o sede en la provincia de Valladolid; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Cumplir la Ley 38/2003 y el Real Decreto 887/2006; Ser entidad del sector de prestación de servicios a la comunidad; No haber recibido otras subvenciones incompatibles sin justificación
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8180-bce8-eb888f2c40e9 | Budget: 48.960 € | Reception: 16/09/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº4461 DE 6 DE AGOSTO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL C. D. BALONCESTO PONCE, PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929885) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Esta convocatoria consiste en una subvención directa otorgada por la Diputación de Valladolid al Club Deportivo Ponce Valladolid Baloncesto. Su finalidad es financiar el programa de actividades deportivas del club durante el año 2026, incluyendo la gestión de escuelas de formación y la organización de competiciones escolares en la provincia.
+  - Requirements: Beneficiario específico: Club Deportivo Ponce Valladolid Baloncesto; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Cumplir con las obligaciones establecidas en la Ley 38/2003 y el Real Decreto 887/2006; Destinar los fondos exclusivamente a gastos corrientes; Someterse a las actuaciones de comprobación y control financiero de la Diputación
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81a5-9344-fc2b1f323ecf | Budget: 3600 € | Reception: 16/09/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 4471 DE 7 DE AGOSTO POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y LA FEDERACIÓN DE BALONMANO DE CYL PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929886) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Esta subvención directa financia el programa de actividades deportivas de la Federación de Balonmano de Castilla y León para el año 2026. El objetivo es promover el balonmano en la provincia de Valladolid mediante jornadas de perfeccionamiento técnico y formación especializada.
+  - Requirements: Entidad beneficiaria: Federación de Balonmano de Castilla y León; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Cumplir con las obligaciones de la Ley 38/2003 General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81eb-bce7-f949728276b6 | Budget: 14.400 € | Reception: 16/09/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE LA PRESIDENCIA Nº 4654 DE 19 DE AGOSTO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL AYUNTAMIENTO DE PEDRAJAS DE SAN ESTEBAN PARA LA REALIZACIÓN DE PIÑON RACE, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935463) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Financia la organización de la prueba deportiva Piñon Race 2026 en Pedrajas de San Esteban, mediante una subvención de 10.000 € a cargo de la Diputación Provincial de Valladolid, dirigida al Ayuntamiento de Pedrajas de San Esteban.
+  - Requirements: Ayuntamiento de Pedrajas de San Esteban, entidad jurídica sin actividad económica; Situado en la provincia de Valladolid; Cumplir la Ley 38/2003 y el Real Decreto 887/2006; Estar al corriente de obligaciones tributarias y con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8144-9dd4-f6a3c038d729 | Budget: 10.000 € | Reception: 15/10/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [POR EL DECRETO Nº 5789 DE 19/10/2026 POR EL QUE SE APRUEBA EL CONVENIO CON EL AYUNTAMIENTO DE PEÑAFIEL PARA EL DESARROLLO DE ACTIVIDADES CONTENIDAS EN EL PROGRAMA DE PISCINAS 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937720) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Convenio de colaboración entre la Diputación Provincial de Valladolid y el Ayuntamiento de Peñafiel para financiar el Programa de Piscinas 2026, que ofrece actividades de natación y salvamento a niños y niñas de la provincia. La subvención cubre gastos corrientes de la actividad sin contraprestación.
+  - Requirements: Personas jurídicas sin actividad económica (Diputación y Ayuntamiento) pueden solicitar.; Ubicación: Provincia de Valladolid.; Niños y niñas nacidos 2018, 2019, 2021, 2021, residentes en municipios <20.000 habitantes.; Edad 8-14 años.; Experiencia acuática previa requerida.; Inscripción obligatoria en Deporte Escolar.; Seguro médico obligatorio para participar.; Transporte a cargo de los participantes.; Solo gastos corrientes subvencionables, no inversión.; Cumplir con la Ordenanza General de Subvenciones.
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81d3-9752-f3ffc96bfa6a | Budget: 4500 € | Reception: 26/10/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE PRESIDENCIA Nº 4952/26 DE 3/9/26 POR EL QUE SE APRUEBA CONVENIO CON AYTO DE OLMEDO PARA EL DESARROLLO DE LA PRUEBA `V MARCHA BTT EL CABALLERO DE OLMEDO`, 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944786) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Subvención nominativa directa al Ayuntamiento de Olmedo para financiar los gastos corrientes derivados de la organización y desarrollo de la prueba deportiva ciclista denominada V Marcha BTT El Caballero de Olmedo durante el año 2026.
+  - Requirements: Ser el Ayuntamiento de Olmedo; Organizar y desarrollar la actividad conforme al programa presentado; Abonar todos los gastos necesarios para el desarrollo de la prueba; Incorporar el logotipo de la Diputación de Valladolid en materiales de publicidad y difusión; Poner a disposición medios materiales y humanos para la promoción deportiva provincial; Cumplir las obligaciones establecidas en la Ley General de Subvenciones; Aportar fondos propios o de otras instituciones para cubrir el coste total de la actividad; Someterse a las actuaciones de comprobación y control financiero de la Diputación Provincial
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8175-ba0b-e6b4734b72f1 | Budget: 2000 € | Reception: 25/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD VRAC 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945335) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el CD VRAC 2027 para el desarrollo de actividades deportivas y recreativas en la ciudad.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación o ámbito territorial en Valladolid; Sector de actividades deportivas, recreativas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81a9-b7c4-c040618671fe | Budget: 139.863 € | Reception: 27/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLAODOLID Y CD PATINAJE EN LÍNEA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945339) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Esta subvención de concesión directa financia actuaciones de carácter económico en el ámbito de las actividades deportivas, recreativas y de entretenimiento. Está dirigida a personas jurídicas que no desarrollan actividad económica en Valladolid.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81d6-a1ba-c6e61d2facc9 | Budget: 81.301,32 € | Reception: 27/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD BALONMANO AULA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945352) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club Deportivo Balonmano Aula 2027 para el desarrollo de actividades deportivas. Está dirigido a personas jurídicas sin ánimo de lucro dedicadas al sector deportivo en el ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Dedicarse a actividades deportivas, recreativas o de entretenimiento; Estar ubicado en el ámbito territorial de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81a9-a3a4-c5a8c60a0e31 | Budget: 125.538,6 € | Reception: 27/11/2026
+- [CNVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD FEDERADO BEISBOL CBS FIVE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945357) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club Deportivo Federado CBS Five para el ejercicio 2027. Financia actividades deportivas mediante subvención directa a una entidad sin ánimo de lucro.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-811f-ae76-f333ac767407 | Budget: 6600 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD ESGRIMA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945367) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Subvención de concesión directa del Ayuntamiento de Valladolid articulada mediante convenio con el CD Esgrima 2027. Está dirigida a entidades sin ánimo de lucro para el desarrollo de actividades deportivas, recreativas y de entretenimiento en Valladolid.
+  - Requirements: Personas jurídicas que no desarrollen actividad económica; Actuar en el sector de actividades deportivas, recreativas y de entretenimiento; Ámbito territorial de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81bb-8b48-f202bafa9896 | Budget: 28.672,49 € | Reception: 27/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD BALONCESTO EN SILLA DE RUEDAS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945368) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club Deportivo Baloncesto en Silla de Ruedas 2027 para el desarrollo de actividades deportivas.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación o ámbito territorial en Valladolid; Sector de actividades deportivas, recreativas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-816d-9639-c2fa67b655b2 | Budget: 38.930,38 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD BALONMANO ATLÉTICO VALLADOLID 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945372) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el CD Balonmano Atlético Valladolid 2027 para el apoyo a actividades deportivas. Está dirigido a personas jurídicas sin actividad económica en el ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicado en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8165-b414-c21b2f3667f7 | Budget: 225.619,25 € | Reception: 27/11/2026
+- [CONVENIO ENTRE  EL AYUNTAMIENTO DE VALLADOLID Y CD RUGBY EL SALVADOR 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945375) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de subvención directa entre el Ayuntamiento de Valladolid y el Club Deportivo de Rugby El Salvador para el ejercicio 2027, destinado a financiar actividades deportivas.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicado en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8117-b8c9-d569b18814c0 | Budget: 165.895,32 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD CISNE PIRAGÜISMO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945380) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Esta convocatoria financia actuaciones de carácter económico para actividades deportivas, recreativas y de entretenimiento. Está dirigida a personas jurídicas que no desarrollan actividad económica en Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar ubicado en el ámbito territorial de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81f4-b372-f6c2a277accb | Budget: 11.373,62 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD ROLLING LEMONS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945383) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y la entidad CD Rolling Lemons 2027 para el desarrollo de actividades deportivas, recreativas y de entretenimiento en el ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar vinculada a actividades deportivas, recreativas o de entretenimiento; Operar en el ámbito territorial de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-813e-9478-e7f6bb162cae | Budget: 12.407,58 € | Reception: 27/11/2026
+- [CNVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y EL CD RACING VALLADOLID ATLETISMO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945386) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Concesión directa de una subvención y entrega dineraria sin contraprestación al CD Racing Valladolid Atletismo 2027. Está dirigida a personas jurídicas sin actividad económica en el ámbito de las actividades deportivas.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Dedicarse a actividades deportivas, recreativas o de entretenimiento; Estar ubicado en el ámbito territorial de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8130-a365-ed4102966662 | Budget: 7500 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD ARCO CLUB VALLADOLID 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945388) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el CD Arco Club Valladolid 2027 para el desarrollo de actividades deportivas y recreativas en la ciudad.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicado en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8146-9c38-ed955e02f23b | Budget: 3221,6 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD LA VICTORIA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945391) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club Deportivo La Victoria 2027 para el desarrollo de actividades deportivas. Está dirigido a personas jurídicas sin ánimo de lucro del ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar ubicado en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas o de entretenimiento; No tener deudas pendientes de pago en vía ejecutiva con el Ayuntamiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81a8-86f8-d22db4b858ff | Budget: 5584,64 € | Reception: 27/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD VALLADOLID CLUB VOLEIBOL 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945394) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el CD Valladolid Club Voleibol 2027 para el desarrollo de actividades deportivas. Está dirigido a personas jurídicas sin actividad económica en el ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicado en el ámbito territorial de Valladolid; Dedicarse a actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-810d-84b2-e22566372012 | Budget: 5850 € | Reception: 27/11/2026
+- [CONVENIO CON CD UNIÓN ESGUEVA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945395) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Concesión directa de una subvención al Club Deportivo Unión Esgueva para el ejercicio 2027, destinada a financiar actividades deportivas y recreativas en el ámbito territorial de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-815b-9999-e885b1971054 | Budget: 4628,75 € | Reception: 27/11/2026
+- [CONVENIO CON CD BILLAR 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945396) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Financia actuaciones de carácter económico dirigidas a entidades sin ánimo de lucro que desarrollen actividades deportivas, recreativas o de entretenimiento en el municipio de Valladolid.
+  - Requirements: Ser una persona jurídica que no desarrolle actividad económica; Estar ubicada o empadronada en Valladolid; Desarrollar actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8196-8e76-e4ea12062ec0 | Budget: 3895,05 € | Reception: 27/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD TIERNO GALVÁN 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945432) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de subvención directa entre el Ayuntamiento de Valladolid y el CD Tierno Galván para el ejercicio 2027, destinado a financiar actividades deportivas y recreativas.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar al corriente de las obligaciones tributarias con el Ayuntamiento de Valladolid
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8163-91ab-de1ce42b5a31 | Budget: 6600 € | Reception: 30/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD GIMNASIA ACROBÁTICA VALLADOLID 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945438) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Financia la entrega dineraria sin contraprestación a entidades sin ánimo de lucro del sector deportivo, recreativo o de entretenimiento en Valladolid, mediante un convenio de concesión directa del Ayuntamiento.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar domiciliada en Valladolid; Desarrollar actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81f3-af03-ff7b6c528c80 | Budget: 5500 € | Reception: 30/11/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE VALLADOLID Y CD HAND VALL 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945459) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Financia la realización de actividades deportivas, recreativas y de entretenimiento en Valladolid mediante una subvención sin contraprestación dirigida a personas jurídicas que no desarrollan actividad económica.
+  - Requirements: Personas jurídicas sin actividad económica; Ubicación en el municipio de Valladolid; Desarrollar actividades deportivas, recreativas o de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-81ab-bad7-fbf6016e16cb | Budget: 9900 € | Reception: 30/11/2026
+- [CNVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD ATLETISMO VALLADOLID 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945463) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Financia la entrega de subvenciones en forma de ayuda económica a entidades sin ánimo de lucro del sector deportivo, recreativo y de entretenimiento, para el año 2027, en el municipio de Valladolid.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Desarrollar actividades deportivas, recreativas o de entretenimiento; Estar ubicada en el municipio de Valladolid
+  - notion_id: 43983f94-7b2c-816d-9aff-d96113ecf6c3 | Budget: 13.000 € | Reception: 30/11/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD AJEDREZ PROMESAS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945467) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club de Ajedrez Promesas 2027 para el desarrollo de actividades deportivas y recreativas en la ciudad.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación o ámbito territorial en Valladolid; Sector de actividades deportivas, recreativas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-818c-9f75-ffe737bb9cd2 | Budget: 3725,7 € | Reception: 30/11/2026
+- [DECRETO DE LA PRESIDENCIA Nº 3124 DE 9 DE JUNIO, POR EL QUE SE APRUEBA CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y LA FEDERACIÓN DE CAZA DE CYL PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946078) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Convenio de colaboración entre la Diputación de Valladolid y la Federación de Caza de Castilla y León para financiar su programa de actividades deportivas en 2026.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial de Valladolid; Sector de prestación de servicios a la comunidad en general
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8114-8a6e-ea6517134a05 | Budget: 3000 € | Reception: 02/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO ENTRE AYUNTAMIENTO DE VALLADOLID Y CD SAN JOSÉ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946898) (AYUNTAMIENTO DE VALLADOLID)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Valladolid y el Club Deportivo San José para la financiación de actividades deportivas, recreativas y de entretenimiento en el ámbito territorial de Valladolid.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación o ámbito territorial en Valladolid; Actividad en el sector de deportes, recreación y entretenimiento
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8145-a1b0-c07f2a279e97 | Budget: 2000 € | Reception: 04/12/2026
+- [DECRETO DE PRESIDENCIA Nº 5618/2026 A 09/10/2026, POR EL QUE SE APRUEBA CONVENIO DE COLABORACIÓN CON LA ASOCIACIÓN MUNICIPAL DE DEPORTES DEL AYUNTAMIENTO DE PEÑAFIEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948347) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Convenio de colaboración entre la Diputación Provincial de Valladolid y Gesdeporte Peñafiel, S.L. para financiar actividades deportivas en el año 2026. Está dirigido a la entidad municipal de deportes del Ayuntamiento de Peñafiel.
+  - Requirements: Ser la Sociedad Municipal de Deportes del Ayuntamiento de Peñafiel (Gesdeporte Peñafiel, S.L.); Tener sede en Peñafiel (Valladolid); Ser persona jurídica que no desarrolla actividad económica; Dedicarse a la prestación de servicios a la comunidad en general; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Cumplir la Ley 38/2003 y el Real Decreto 887/2006 para beneficiarios de subvenciones
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8197-bb38-d484fc1c0d58 | Budget: 8742 € | Reception: 14/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [DECRETO DE PRESIDENCIA Nº 5414/2026 A 01/10/2026 POR EL QUE SE APRUEBA EL CONVENIO CON ASOCIACIÓN VALL-KIRIAS PISUERGA PARA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948349) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Subvención directa de la Diputación Provincial de Valladolid destinada a la Asociación Vall-Kirias Pisuerga para financiar el desarrollo de su programa de actividades deportivas y sociales durante el año 2026.
+  - Requirements: Dirigida exclusivamente a la Asociación Vall-Kirias Pisuerga (concesión directa nominativa); Cumplir con las obligaciones legales establecidas para beneficiarios de subvenciones públicas
+  - Nominative Grant
+  - notion_id: 43983f94-7b2c-8125-bd5a-ffaf67279f5d | Budget: 22.500 € | Reception: 14/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ACUERDO DE PLENO Nº 76/26 DE 24 DE ABRIL POR EL QUE SE APRUEBAN LA BASES QUE HAN DE REGIR LA CONVOCATORIA DEL PLAN V, EJERCICIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948383) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
+  - Description: Esta convocatoria financia actividades artísticas, deportivas y de entretenimiento en la provincia de Valladolid. Está dirigida a personas jurídicas que no desarrollan actividad económica.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación en Valladolid; Actividades artísticas deportivas y de entretenimiento
+  - notion_id: 43983f94-7b2c-8155-8745-e8ecff6760e7 | Budget: 4.494.368 € | Reception: 14/12/2026 | Start: 04/05/2026 | End: 30/12/2026
 - [DECRETO DE LA PRESIDENCIA Nº 4555 DE FECHA 13 DE AGOSTO, POR EL QUE SE APRUEBA EL CONVENIO DE COLABORACIÓN ENTRE LA DIPUTACIÓN DE VALLADOLID Y EL CLUB DEPORTIVO BALONCESTO LA FLECHA, PARA LA REALIZACIÓN DE SU PROGRAMA DE ACTIVIDADES DEPORTIVAS, AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929887) (DIPUTACIÓN PROVINCIAL DE VALLADOLID)
   - Description: Subvención nominativa al Club Baloncesto La Flecha para el desarrollo de su programa de actividades deportivas en el año 2026.
   - Requirements: Club Baloncesto La Flecha debe estar al corriente de sus obligaciones tributarias; No se mencionan restricciones de edad u otras exclusiones
