@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: salud
 count: 16
 publication_date: 2026-10-25
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-badajoz-salud
 ---
 
