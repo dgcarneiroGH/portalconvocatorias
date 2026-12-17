@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: urgencias
 count: 89
 publication_date: 2026-11-24
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-autonomos-caceres-urgencias
 ---
 
