@@ -1,26 +1,22 @@
 ---
 title: Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
-description: "Recopilatorio de las 8 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 7 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: comercio
-count: 8
+count: 7
 publication_date: 2026-09-13
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-autonomos-comunidad-de-madrid-comercio
 ---
 
 # Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
 
-Ayudas activas (8):
+Ayudas activas (7):
 
 - [ACUERDO DE LA JGL DE 11/11/2026 POR EL QUE SE CONVOCAN A TRAVÉS DEL PROCEDIMIENTO DE CONCURRENCIA COMPETITIVA, SUBVENCIONES PARA EL FOMENTO DE LA ACTIVIDAD COMERCIAL MEDIANTE AYUDAS DESTINADAS A FINANCIA EL COSTE DE LA 1ª HORA DE APARCAMIENTO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941610) (AYUNTAMIENTO DE POZUELO DE ALARCÓN)
   - Description: La convocatoria tiene como objetivo regular la concesión de subvenciones para financiar el coste de la primera hora de estacionamiento en los aparcamientos de uso público del área comercial urbana de Pozuelo de Alarcón, incentivando así la actividad comercial en esta zona.
   - notion_id: 42783f94-7b2c-819d-86e8-e3a48a424089 | Budget: 84.000 € | Reception: 12/11/2026 | Start: 13/11/2026
-- [VII CONCURSO DE ESCAPARATES POR NAVIDAD, EN SAN LORENZO LO TIENES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942248) (AYUNTAMIENTO DE SAN LORENZO DE EL ESCORIAL)
-  - Description: Convocar el Concurso de Escaparates Por Navidad: En San Lorenzo LO TIENES 2026, con el objetivo de premiar los escaparates más creativos y representativos del espíritu navideño, impulsando así la actividad comercial del Municipio.
-  - Requirements: Establecimientos comerciales con escaparate visible desde la vía pública
-  - notion_id: 42783f94-7b2c-81e6-a285-eaf74863a3c6 | Budget: 598 € | Reception: 16/11/2026 | Start: 24/11/2026 | End: 15/12/2026
 - [BASES Y CONVOCATORIA REGULADORAS DE LOS PREMIOS QUE SE OTORGUEN CON MOTIVO DEL CONCURSO DE ESCAPARATES NAVIDEÑOS 2026-2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942895) (AYUNTAMIENTO DE HUMANES DE MADRID)
   - Description: El objeto de la convocatoria es regular el Concurso de Escaparates de Navidad 2026-2027, con el fin de embellecer los escaparates de los comercios durante la navidad y fomentar la actividad comercial en el municipio de Humanes de Madrid.
   - Requirements: Comercios locales (personas físicas o jurídicas) de Humanes de Madrid; Inscripción del 16 de noviembre al 4 de diciembre de 2026
