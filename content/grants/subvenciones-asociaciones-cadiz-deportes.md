@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 38
 publication_date: 2026-12-11
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-cadiz-deportes
 ---
 
