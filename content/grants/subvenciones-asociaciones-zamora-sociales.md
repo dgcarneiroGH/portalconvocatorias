@@ -5,8 +5,8 @@ region: Zamora
 beneficiario: Asociaciones y ong
 tag_seo: sociales
 count: 27
-publication_date: 2026-12-16T11:01:49.839Z
-last_update_date: 2026-12-16
+publication_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-asociaciones-zamora-sociales
 ---
 
