@@ -1,23 +1,19 @@
 ---
 title: Ayudas para formacion en Valencia para Particulares
-description: "Recopilatorio de las 6 ayudas activas en Valencia para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 5 ayudas activas en Valencia para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Valencia
 beneficiario: Particulares
 tag_seo: formacion
-count: 6
+count: 5
 publication_date: 2026-09-02
-last_update_date: 2026-12-16
+last_update_date: 2026-12-17
 slug: subvenciones-particulares-valencia-formacion
 ---
 
 # Ayudas para formacion en Valencia para Particulares
 
-Ayudas activas (6):
+Ayudas activas (5):
 
-- [CONVOCATORIA DE LAS BASES DEL XXVII CONCURSO ESCOLAR DE NARRATIVA Y POESÍA INFANTIL-JUVENIL LES PENYETES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921802) (AYUNTAMIENTO DE XIRIVELLA)
-  - Description: Estos premios tienen como objetivo fomentar el uso de la escritura en valenciano en el ámbito escolar del municipio de Xirivella, dirigiéndose a escolares de diversas etapas educativas.
-  - Requirements: Escolares de Educación Infantil (2, 3, 4 y 5 años); Escolares de Educación Primaria (1.º a 6.º); Escolares de Educación Secundaria Obligatoria (1.º a 4.º); Aulas UECO de centros educativos de Xirivella
-  - notion_id: 3cf83f94-7b2c-810c-8077-c3d73972057f | Budget: 3000 € | Reception: 27/07/2026 | Start: 27/07/2026 | End: 15/12/2026
 - [CONCESIÓN BECAS ÉFESO. ITIN. C001.OP055.E012 OPERACIONES BÁSICAS RTE-BAR 2ª EDICIÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924789) (AYUNTAMIENTO DE VALENCIA)
   - Description: El proyecto 'Éfeso València' tiene como objetivo proporcionar itinerarios formativos personalizados para mejorar la inserción laboral de personas desempleadas, especialmente aquellas de colectivos alejados del mercado laboral, a través de becas de formación financiadas por el Fondo Social Europeo Plus.
   - Requirements: Ser desempleado inscrito como demandante de empleo; Carecer de rentas o ingresos iguales o superiores al 75% del IPREM; Haber sido seleccionado para participar en los cursos del programa Éfeso; Asistir al curso con un mínimo del 75% de asistencia; No tener deudas pendientes con el Ayuntamiento de València; Haber justificado cualquier subvención anterior del Ayuntamiento; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
