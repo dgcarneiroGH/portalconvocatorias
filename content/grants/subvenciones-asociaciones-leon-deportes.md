@@ -1,0 +1,271 @@
+---
+title: Ayudas para deportes en León para Asociaciones y ong
+description: "Recopilatorio de las 53 ayudas activas en León para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+region: León
+beneficiario: Asociaciones y ong
+tag_seo: deportes
+count: 53
+publication_date: 2026-12-18T11:01:43.107Z
+last_update_date: 2026-12-18
+slug: subvenciones-asociaciones-leon-deportes
+---
+
+# Ayudas para deportes en León para Asociaciones y ong
+
+Ayudas activas (53):
+
+- [ACUERDO DE 9 DE JUNIO DE 2026, DE LA JUNTA DE GOBIERNO LOCAL, POR EL QUE SE CONCEDE SUBVENCIÓN NOMINATIVA A FAVOR DE LA FUNDACION RECUPERACION DE MATERIALES DIVERSOS PARA LA ORGANIZACION AJEDREZ PEQUEÑOS GIGANTES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/913422) (AYUNTAMIENTO DE ZAMORA)
+  - Description: Concesión directa de una subvención nominativa a la Fundación Recuperación de Materiales Diversos para financiar la organización del torneo Ajedrez Pequeños Gigantes. La ayuda se enmarca en el fomento de actividades deportivas por parte del Ayuntamiento de Zamora.
+  - Requirements: Ser la Fundación Recuperación de Materiales Diversos; Personas jurídicas que no desarrollan actividad económica; No encontrarse incurso en las prohibiciones de la Ley General de Subvenciones; Cumplir los requisitos de los artículos 9 y 10 de la Ordenanza General de Subvenciones de Zamora; Presentar la documentación necesaria para justificar la concesión de la subvención
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-817a-8b1e-f95052233a55 | Budget: 10.000 € | Reception: 16/06/2026
+- [RESOLUCIÓN DE 17 DE JUNIO DE 2026 DE LA ALCALDIA POR LA QUE SE CONVOCAN SUBVENCIONES DESTINADAS A ASOCIACIONES SIN ÁNIMO DE LUCRO DE AMBITO MUNICIPAL DE  MANSILLA DE LAS MULAS PARA LA REALIZACIÓN DE ACTIVIDADES CULTURALES, EDUCATIVAS Y DEPORTIVAS.AÑO 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914059) (AYUNTAMIENTO DE MANSILLA DE LAS MULAS)
+  - Description: Convocatoria de subvenciones del Ayuntamiento de Mansilla de las Mulas dirigida a asociaciones sin ánimo de lucro locales. Su objetivo es financiar la realización de actividades culturales, educativas y deportivas durante el ejercicio 2025.
+  - Requirements: Asociaciones sin ánimo de lucro; Tener sede en el municipio de Mansilla de las Mulas; Promover actividades culturales, educativas y deportivas; Realizar las actividades dentro del marco legal aplicable; No tener restringida la participación en la asociación; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas pendientes con el Ayuntamiento de Mansilla de las Mulas; No estar incurso en prohibiciones de la Ley General de Subvenciones
+  - notion_id: 43a83f94-7b2c-813b-b2c4-e703ebf9f0b7 | Budget: 11.600 € | Reception: 18/06/2026 | Start: 19/06/2026
+- [SUBV. MAGISTRAL Y OPEN DE AJEDREZ PARA SUFRAGAR GASTOS DEL XXXIX TORNEO MAGISTRAL A FAVOR DE CLUB DE AJEREZ CIUDAD DE LEÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914704) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León destinada a sufragar los gastos del XXXIX Torneo Magistral de Ajedrez, dirigida al Club de Ajedrez Ciudad de León.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Ser el Club de Ajedrez Ciudad de León; Desarrollar actividades deportivas en el ámbito de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81ca-b2a4-e3ab51a3a14e | Budget: 35.000 € | Reception: 22/06/2026
+- [SUBV. C.D. POPULAR SPORT3 LEON PARA SUFRAGAR GASTOS DEL XXIII TORNEO INTERNACIONAL CIUDAD DE LEÓN A FAVOR DEL C.D. POPULAR SPORT3LEON](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914705) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la cobertura de los gastos del XXIII Torneo Internacional de la Ciudad de León a favor del Club Deportivo Popular Sport3 León. La ayuda está dirigida a entidades sin ánimo de lucro del sector deportivo con sede en el municipio de León.
+  - Requirements: Ser persona jurídica sin actividad económica; Tener domicilio o sede en el municipio de León; Desarrollar actividades deportivas; Ser entidad sin ánimo de lucro del deporte
+  - notion_id: 43a83f94-7b2c-81e0-a112-f6397899469e | Budget: 10.000 € | Reception: 22/06/2026
+- [SUB. NOMINATIVA TREPALIO LEON SALA, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914706) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la cobertura de gastos de la temporada 2025/2026 a clubes y entidades deportivas sin ánimo de lucro del municipio de León.
+  - Requirements: Personas jurídicas que no desarrollen actividad económica; Entidades dedicadas a actividades deportivas; Con domicilio o sede en el municipio de León; Ser beneficiaria de la subvención directa para la temporada 2025/2026
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81e5-99d6-d52b0bb37537 | Budget: 3500 € | Reception: 22/06/2026
+- [SUBV. RITMO, PARA SUFRAGAR GASTOS DEPORTIVOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914709) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subv. ritmo, para sufragar gastos deportivos de la temporada 2025/2026. Convocada por Ayuntamiento de León (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades deportivas. Ámbito: León.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: León; Sector de actividad: Actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8108-b66e-fb4458ffad86 | Budget: 20.000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA FUNDACIÓN EUSEBIO SACRISTAN PARA SUFRAGAR GASTOS DEPORTIVOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914710) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la cobertura de gastos deportivos de la temporada 2025/2026 para entidades sin ánimo de lucro del sector deportivo en el municipio de León, mediante una subvención nominativa de la Fundación Eusebio Sacristán.
+  - Requirements: Entidades jurídicas sin actividad económica; Domiciliadas o empadronadas en León; Desarrollen actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81ab-a808-d9dfa990a57f | Budget: 5000 € | Reception: 22/06/2026
+- [SUBV. C.D. MARAGATOS BIKE, PARA SUFRAGAR GASTOS DE L MMR POWER RACE LEON 2026 COPA ESPAÑA DE GRAVEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914711) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria financia al C.D. Maragatos Bike para sufragar los gastos de la MMR Power Race León 2026 de la Copa España de Gravel. Va dirigida a personas jurídicas que no desarrollan actividad económica en el ámbito de las actividades deportivas.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Actividades deportivas; Ámbito territorial León
+  - notion_id: 43a83f94-7b2c-8163-8979-e306137402d7 | Budget: 18.000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA FUND. MANUEL MARTINEZ, PARA SUFRAGAR GASTOS DE EVENTOS DURANTE EL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914712) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa del Fondo Manuel Martínez para sufragar gastos de eventos deportivos en León durante 2026, dirigida a clubes y federaciones deportivas sin actividad económica.
+  - Requirements: Personas jurídicas sin actividad económica; Clubes y federaciones deportivas; Ubicación territorial: León; No se requiere contraprestación
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81b8-9397-d5a858ce3678 | Budget: 28.000 € | Reception: 22/06/2026
+- [SUBV. NOM. FUND. REINO DE LEÓN DE CICLISMO PARA SUFRAGAR GASTOS TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914713) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención destinada a clubes de ciclismo sin ánimo de lucro en León para sufragar gastos de la temporada 2025/2026.
+  - Requirements: Personas jurídicas sin actividad económica.; Entidades deportivas de ciclismo.; Domicilio social en la provincia de León.
+  - notion_id: 43a83f94-7b2c-8101-b05e-d90b18ae3499 | Budget: 2000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA ACUATICO LEÓN, PARA SUFRAGAR GASTOS TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914714) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la subvención directa para sufragar los gastos de la temporada 2025/2026 del club acuático León, dirigida a entidades deportivas sin actividad económica.
+  - Requirements: personas jurídicas sin actividad económica; sector actividades deportivas; ubicación territorial León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81e2-91c6-dcaacd664217 | Budget: 1500 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA FED. JUDO DE CYL, PARA SUFRAGAR GASTOS DE LOS EVENTOS DEL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914715) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria del Ayuntamiento de León financia gastos de eventos deportivos organizados en 2026. Está dirigida a entidades y federaciones deportivas del sector.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en León; Sectores de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81ea-b8dc-fb933ec635cd | Budget: 2000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA TORNEO CATEGORIAS SUPERIORES FUTBOL FEMENINO - C.D. OLIMPICO DE LEÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914716) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria financia de forma nominativa el Torneo de Categorías Superiores de Fútbol Femenino organizado por el C.D. Olímpico de León. Está dirigida a dicha entidad deportiva sin ánimo de lucro dentro del ámbito municipal.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Actividades deportivas; León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8126-a1a2-fe54c3195f78 | Budget: 5000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA C.D. BOXEO LEÓN FUERTE Y CONSTANTE, PARA SUFRAGAR GASTOS TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914717) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria del Ayuntamiento de León financia gastos de la temporada 2025/2026 del C.D. Boxeo León Fuerte y Constante. Va dirigida específicamente a esta entidad sin ánimo de lucro del sector deportivo.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Sector de actividades deportivas; Ubicación en León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8171-bbe9-e16dd5a0a1c9 | Budget: 3000 € | Reception: 22/06/2026
+- [SUBV. NOMINATIVA C.D. OLIMPICO DE LEON - TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914718) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa concedida por el Ayuntamiento de León destinada a financiar actividades deportivas de carácter económico para la temporada 2025/2026. Está dirigida a entidades específicas que no desarrollan actividad económica.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en León; Sectores de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-817c-a3b6-e36b2326dac0 | Budget: 4000 € | Reception: 22/06/2026
+- [SUBVENCIÓN NOMINATIVA AL CLUB DEPORTIVO OLÍMPICO 2026 TORNEO DE FUTBOL FEMENINO OLIMPICO GIRLS CUP](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914719) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta subvención financia la organización de la quinta edición del torneo de fútbol femenino alevín Olímpico Girls Cup en León. Está dirigida específicamente al Club Deportivo Olímpico de León con el fin de incrementar la participación de mujeres y niñas en el deporte municipal.
+  - Requirements: Beneficiario exclusivo: Club Deportivo Olímpico de León; No estar incurso en las causas del artículo 13.2 de la Ley General de Subvenciones; Cumplir con la obligación de realizar la actividad prevista durante la temporada 2026; Justificar la aplicación de los fondos antes del 31 de julio de 2026
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81c7-abd0-ec1b4900fd3a | Budget: 20.000 € | Reception: 22/06/2026
+- [SUBVENCIONES NOMINATIVAS CLUBES DEPORTIVOS Y ESCUELAS DEPORTIVAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921337) (AYUNTAMIENTO DE PONFERRADA)
+  - Description: Concesión directa de subvenciones nominativas del Ayuntamiento de Ponferrada para financiar proyectos de fomento del deporte, escuelas deportivas de base y actividades de tiempo libre de clubes locales en 2026.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica.; Estar nominado expresamente en el Plan Estratégico de Subvenciones del Ayuntamiento de Ponferrada.; Presentar la documentación preceptiva y la solicitud dentro del plazo establecido.
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-812c-8f61-d5dfbefd6d82 | Budget: 240.440 € | Reception: 24/07/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE CUBILLOS DEL SIL Y EL CLUB DEPORTIVO RAYO CUBILLOS (AJEDREZ) REGULADOR DE LAS CONDICIONES DE CONCESIÓN DE SUBVENCIÓN NOMINATIVA AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926812) (AYUNTAMIENTO DE CUBILLOS DEL SIL)
+  - Description: El Ayuntamiento de Cubillos del Sil concede una subvención nominativa al Club Deportivo Rayo Cubillos para financiar la participación y organización de torneos, campeonatos, entrenamientos y clases de ajedrez durante el ejercicio 2026.
+  - Requirements: Club Deportivo Rayo Cubillos; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; No ser deudor por resolución de procedencia de reintegro; No tener deudas con la Hacienda Local o Provincial; No hallarse incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-816f-a044-e919425c2158 | Budget: 4000 € | Reception: 27/08/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONCESIÓN POR EL AYUNTAMIENTO DE CAMPONARAYA DE SUBVENCIONES
+A ENTIDADES SIN ÁNIMO DE LUCRO PARA EL AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927523) (AYUNTAMIENTO DE CAMPONARAYA)
+  - Description: Estas subvenciones financian actividades culturales, educativas y deportivas organizadas por entidades sin ánimo de lucro en el municipio de Camponaraya durante el año 2026. Están dirigidas a asociaciones, clubes y grupos que promuevan el interés general a través de eventos, cursos o competiciones en dichas áreas.
+  - Requirements: Ser una asociación, club o grupo sin ánimo de lucro; Tener domicilio social en el municipio de Camponaraya; Realizar las actividades subvencionables dentro del municipio de Camponaraya; Estar legalmente constituidas e inscritas en los registros públicos correspondientes; Estar inscritas en el Registro de asociaciones del Ayuntamiento de Camponaraya; Tener fines culturales, educativos o deportivos acreditados en sus estatutos; No incurrir en las prohibiciones del artículo 13.2 de la Ley General de Subvenciones; No estar incursas en causas de exclusión de la Ley Orgánica reguladora del Derecho de Asociación; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
+  - notion_id: 43a83f94-7b2c-819d-a2a5-e15d890bf88b | Budget: 6300 € | Reception: 02/09/2026
+- [SUBVENCION NOMINATIVA CLUB DEPORTIVO BALONCESTO 6,25 (PARTE II)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943019) (AYUNTAMIENTO DE PONFERRADA)
+  - Description: Subvención nominativa del Ayuntamiento de Ponferrada para el Club Deportivo Baloncesto 6,25 destinada al fomento del deporte y la ocupación del tiempo libre en el municipio.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar vinculada al desarrollo de proyectos de fomento del deporte; No estar incursa en las prohibiciones del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-812d-ad77-f5ffabc62284 | Budget: 15.000 € | Reception: 18/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBV. NOMINATIVA MIROEVENTS, PARA SUFRAGAR GASTOS  DEL FARINATO RACE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946102) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa concedida por el Ayuntamiento de León destinada a sufragar los gastos del evento deportivo Farinato Race 2026. Va dirigida a Miroevents.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica o pymes o personas físicas que desarrollan actividad económica; Actividades del sector deportivo; Ámbito territorial en León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81de-9811-f0ecfef0e447 | Budget: 10.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA SPRINT ATLETISMO LEÓN, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946105) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa nominativa del Ayuntamiento de León dirigida al Club Sprint Atletismo León para sufragar los gastos correspondientes a la temporada deportiva 2025/2026.
+  - Requirements: Ser el Club Sprint Atletismo León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81f3-9842-fb5dd995b399 | Budget: 70.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA REINO DE LEÓN BALONCESTO, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946110) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta subvención nominativa del Ayuntamiento de León financia los gastos de la temporada 2025/2026 del Reino de León Baloncesto. Está dirigida a entidades que no desarrollan actividad económica dentro del sector de actividades deportivas en León.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en León; Sector de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81e5-90b9-ea36b794224e | Budget: 19.000 € | Reception: 02/12/2026
+- [SUBV. DIRECTA PUENTE CASTRO FC SUGRAGAR GASTOS DEL MEMORIAL LUIS QUIJADA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946111) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subv. directa puente castro fc sugragar gastos del memorial luis quijada. Convocada por Ayuntamiento de León (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades deportivas. Ámbito: León.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: León; Sector de actividad: Actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81de-8808-f5c824d0e5b5 | Budget: 6000 € | Reception: 02/12/2026
+- [SUBV. DIRECTA FEDERACIÓN DE PADEL DE CYL PARA SUFRAGAR GASTOS DE TORNEO INTERNACIONAL DE MENORES PÁDEL LEÓN  Y CAMPEONATO DE CASTILLA Y LEÓN DE SELECCIONES ABSOLUTAS Y VETERANAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946112) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León a la Federación de Pádel de Castilla y León para sufragar los gastos del Torneo Internacional de Menores Pádel León y el Campeonato de Castilla y León de Selecciones Absolutas y Veteranas.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Ser la Federación de Pádel de Castilla y León; Dedicarse a actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8110-8bbf-cd6b8fa094c8 | Budget: 6000 € | Reception: 02/12/2026
+- [SUBV. ADEMAR LEON BALONMANO, PARA SUFRAGAR GASTOS DEPORTIVOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946150) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León destinada a sufragar los gastos deportivos de la temporada 2025/2026 de la entidad AdeMAR León Balonmano. Está dirigida a personas jurídicas que no desarrollan actividad económica y opera en el ámbito territorial de León dentro del ámbito de las actividades deportivas. Se trata de una concesión directa instrumental mediante entrega dineraría. La convocatoria forma parte de la modificación del plan estratégico de subvenciones de la ConcejalÍA de Deportes para el ejercicio 2026, aprobada por la Junta de Gobierno Local.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada o actuar en el ámbito territorial de León; Dedicarse a actividades deportivas; Ser la entidad AdeMAR León Balonmano
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-818f-bd66-f1184ebdce69 | Budget: 250.000 € | Reception: 02/12/2026 | End: 31/12/2026
+- [SUBV. CULTURAL Y DEPORTIVA LEONESA (BALONCESTO), PARA SUFRAGAR GASTOS DEPORTIVOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946151) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León para sufragar gastos deportivos de la temporada 2025/2026 en la modalidad de baloncesto. Está dirigida a personas físicas y jurídicas, incluidas pymes y entidades sin ánimo de lucro, que desarrollen actividad deportiva en el ámbito territorial de León.
+  - Requirements: Ser persona física o jurídica, pyme o entidad sin ánimo de lucro; Desarrollar actividad en el sector de actividades deportivas; Ejercer la actividad en el ámbito territorial de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8101-b56f-ce0116f55615 | Budget: 100.000 € | Reception: 02/12/2026
+- [SUBV. CULTURAL Y DEPORTIVA LEONESA S.A.D FÚTBOL, PARA SUFRAGAR GASTOS DE FÚTBOL DE LA 2ª DIVISIÓN PARA LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946152) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la cobertura de los gastos del club de fútbol de la 2ª División de León para la temporada 2025/2026, dirigida a entidades deportivas y a personas físicas o jurídicas del ámbito leonés.
+  - Requirements: Ser entidad jurídica sin actividad económica, pyme o persona física con actividad económica; Tener domicilio o sede en el municipio de León; Desarrollar actividad deportiva de fútbol en la 2ª División dentro de León
+  - notion_id: 43a83f94-7b2c-819d-a9b6-c088b93f65df | Budget: 300.000 € | Reception: 02/12/2026
+- [SUBV NOMINATIVA CLEBA, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946153) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la cobertura de gastos de la temporada 2025/2026 a clubes y entidades deportivas sin ánimo de lucro del municipio de León.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Desarrollar actividades deportivas; Tener domicilio o sede en el municipio de León; Estar incluida en la relación de beneficiarios nominativos del Ayuntamiento
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-819f-b115-d4585a09433e | Budget: 48.000 € | Reception: 02/12/2026
+- [SUBV. BFL- BALONCESTO FEMENINO LEÓN, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946154) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria financia los gastos de la temporada 2025/2026 del equipo Baloncesto Femenino León. Está dirigida a personas jurídicas que no desarrollan actividad económica en el ámbito de las actividades deportivas.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en León; Sector de actividades deportivas
+  - notion_id: 43a83f94-7b2c-818a-9f71-cbcd1f01ba8d | Budget: 35.000 € | Reception: 02/12/2026
+- [SUBV. FED. KARATE CYL, PARA SUFRAGAR GASTOS DEL CAMPEONATO PROVINCIAL DE EDADES LEON 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946155) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León a la Federación de Karate de Castilla y León para financiar los gastos del Campeonato Provincial de Edades 2026. La ayuda fomenta la promoción del deporte y la ejecución de eventos deportivos en el municipio.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Federación de Karate de Castilla y León; Ámbito territorial de León; Sector de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8117-ac44-f788ddef5b85 | Budget: 2000 € | Reception: 02/12/2026 | End: 31/12/2026
+- [SUBV. FEBRUARY CHALLENGE 2026 A FAVOR DE LA ENTIDAD BUILDING EVENTS SL, PARA SUFRAGAR GASTOS DE FEBRUARY CHALLENGE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946156) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria financia los gastos de la entidad Building Events SL para la celebración del evento February Challenge 2026. Está dirigida a apoyar actividades deportivas en el ámbito del Ayuntamiento de León.
+  - Requirements: Dirigido a la entidad Building Events SL
+  - notion_id: 43a83f94-7b2c-810f-a069-fba06c4505e1 | Budget: 20.000 € | Reception: 02/12/2026
+- [SUBV. MEDIA MARATON Y 10 KM 2026, A FAVOR DE LA FEDERACIÓN DE ATLETISMO DE CYL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946157) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León a la Federación de Atletismo de Castilla y León para la organización de la Media Maratón y los 10 KM de 2026.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Ser la Federación de Atletismo de Castilla y León; Dedicarse a actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8116-bde0-f236838ff140 | Budget: 25.000 € | Reception: 02/12/2026 | End: 31/12/2026
+- [SUBV. FEBRUARY HIP HOP 2026 - A FAVOR DE BUILDING EVENTS S.L. PARA SUFRAGAR GASTOS DEL FEBRUARY HIP HOP 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946158) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa nominativa del Ayuntamiento de León a favor de Building Events S.L. para sufragar los gastos de organización del evento deportivo February Hip Hop 2026.
+  - Requirements: Ser la entidad Building Events S.L. designada como beneficiaria directa.; Organizar el evento deportivo February Hip Hop 2026 en el ámbito territorial de León.
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8170-afaf-ff49696e27b8 | Budget: 20.000 € | Reception: 02/12/2026
+- [SUBV. LIONESS BASKETBALL, PARA SUFRAGAR GASTOS DE LA TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946159) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León destinada a sufragar los gastos de la temporada 2025/2026 del club Lioness Basketball. La ayuda busca financiar la actividad de esta entidad deportiva en el municipio.
+  - Requirements: Ser la entidad Lioness Basketball; Personas jurídicas que no desarrollan actividad económica; Pertenecer al sector de actividades deportivas; Ámbito territorial de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-815b-a3d1-e405df59de2d | Budget: 10.000 € | Reception: 02/12/2026
+- [SUBV. NOM. A FAVOR DEL C.D. ATKMOTORSPORT, PARA SUFRAGAR GASTOS DEL RALLYE REINO DE LEÓN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946160) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa del Ayuntamiento de León destinada a sufragar los gastos del Rallye Reino de León 2026, dirigida al Club Deportivo ATK Motorsport.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Ser el Club Deportivo ATK Motorsport; Dedicarse a actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8143-9587-e92cfb4777ac | Budget: 55.000 € | Reception: 02/12/2026
+- [SUBV. NOM. C.D.ENEICAT, PARA SUFRAGAR GASTOS DEL III GRAN PRIMEIO AYTO LEON- COPA DE ESPAÑA FÉMINAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946161) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta convocatoria del Ayuntamiento de León financia gastos del III Gran Premio Ayuntamiento de León de la Copa de España Féminas. Va dirigida específicamente al C.D. Eneicat en régimen de concesión directa nominativa.
+  - Requirements: Destinado al Club Deportivo Eneicat; Ámbito territorial en León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8163-9417-dfc65eb20fc1 | Budget: 12.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA CLUB NATACIÓN LEON SUFRAGAR GASTOS TEMPORADA 2025-2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946171) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta subvención nominativa concedida por el Ayuntamiento de León financia los gastos de la temporada 2025-2026 del Club Natación León. Está dirigida específicamente a dicha entidad deportiva dentro del ámbito municipal.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Pertenecer al sector de actividades deportivas; Estar ubicado en León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-816d-a757-e49f92b31b1c | Budget: 1500 € | Reception: 02/12/2026
+- [SUBV. DIRECTA C.D. SAN MARCELO PARA GASTOS XXVIII CAMPEONATO DE ESPAÑA BTT PARA POLICÍA LOCALES A CELEBRAR EL 26 DE SEPTIEMBRE DE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946172) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención directa del Ayuntamiento de León destinada a cubrir los gastos de organización del XXVIII Campeonato de España de BTT para Policías Locales, que se celebrará el 26 de septiembre de 2026. Está dirigida al Club Deportivo San Marcelo como entidad beneficiaria.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Ser el Club Deportivo San Marcelo; Dedicarse a actividades deportivas; Estar ubicado en el ámbito territorial de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8105-8719-d9a0d80645de | Budget: 10.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA CLUB LUCHA BERNESGA - TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946173) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa del Ayuntamiento de León destinada a financiar la actividad deportiva del Club Lucha Bernesga durante la temporada 2025/2026.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Ser el Club Lucha Bernesga; Desarrollar actividades deportivas; Estar ubicado en el ámbito territorial de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8163-b295-e7afdba8c8bf | Budget: 3500 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA FEDERACIÓN DE LUCHA LEONESA CYL - GASTOS EVENTOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946174) (AYUNTAMIENTO DE LEÓN)
+  - Description: El Ayuntamiento de León financia mediante subvención directa los gastos de eventos de la Federación de Lucha Leonesa CYL para el año 2026. Esta ayuda está dirigida a personas jurídicas que no desarrollan actividad económica en el sector de las actividades deportivas.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Ámbito territorial en León; Sector de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8109-8b8d-fa237ef227d9 | Budget: 10.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA FEDERACIÓN DE BALONCESTO CYL - GASTOS EVENTOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946175) (AYUNTAMIENTO DE LEÓN)
+  - Description: El Ayuntamiento de León financia mediante subvención directa gastos de eventos deportivos para el año 2026. Está dirigida a personas jurídicas que no desarrollan actividad económica en el sector de actividades deportivas.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Entidades del sector de actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8140-a9b2-e2dbe8bffb26 | Budget: 22.600 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA C.D,  PADEL PARK LEON - GASTOS PADEL MASTER LEÓN Y TORNEO PADEL MÁSTER LEÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946177) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa del Ayuntamiento de León destinada a Pádel Park León, S.L. para cubrir los gastos de organización del evento Pádel Master León y el Torneo Pádel Máster León en 2026.
+  - Requirements: Ser persona jurídica que desarrolla actividad económica; Ser Pádel Park León, S.L. (B24641003); Estar ubicado en el ámbito territorial de León; Dedicarse a actividades deportivas
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8107-94d1-df9ada76baa7 | Budget: 10.000 € | Reception: 02/12/2026
+- [SUBV.  FED. DEPORTES AUTOCTONOS, PARA SUFRAGAR GASTOS EVENTOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946178) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la organización de eventos deportivos autóctonos en 2026 mediante subvenciones directas a entidades jurídicas sin ánimo de lucro del sector deportivo ubicadas en el municipio de León.
+  - Requirements: Entidades jurídicas sin ánimo de lucro; Dedicadas a actividades deportivas; Con domicilio o sede en el municipio de León; No desarrollan actividad económica
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8131-b7ca-ed7cb5f2b3c0 | Budget: 8000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA LEON RUGBY CLUB - TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946179) (AYUNTAMIENTO DE LEÓN)
+  - Description: Financia la temporada 2025/2026 del León Rugby Club, destinando una ayuda económica directa a la entidad deportiva sin ánimo de lucro del municipio de León.
+  - Requirements: Ser persona jurídica sin actividad económica; Estar constituida como club deportivo; Tener domicilio o sede en el municipio de León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8173-9d29-dd471b041639 | Budget: 3000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA ATLETISMO EN LA CALLE A FAVOR DE  C.D. SPRINT ATLETISMO LEÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946180) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta subvención nominativa del Ayuntamiento de León financia el evento de atletismo en la calle organizado por el C.D. Sprint Atletismo León.
+  - Requirements: Dirigida a C.D. Sprint Atletismo León.; Persona jurídica que no desarrolla actividad económica.; Ámbito territorial en León.; Sectores de actividades deportivas.
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8120-9f98-c281118740d1 | Budget: 8000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA CLUB TEAM LEGIO PARA SUFRAGAR GASTOS EVENTOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946182) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa concedida por el Ayuntamiento de León destinada a sufragar los gastos de eventos organizados por el Club Team Legio en el año 2026. Está dirigida a esta entidad deportiva sin ánimo de lucro dentro del ámbito territorial de León.
+  - Requirements: Ser una persona jurídica que no desarrolla actividad económica; Pertenecer al sector de actividades deportivas; Estar ubicado en León; Ser el Club Team Legio beneficiario de la subvención nominativa
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81f6-a51c-f7d8f37af67d | Budget: 2000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA C.D. PICO AZUL- TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946183) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa concedida por el Ayuntamiento de León destinada a financiar actividades deportivas de carácter económico para la temporada 2025/2026. Está dirigida a entidades y personas jurídicas del sector deportivo en el ámbito local.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Actividades deportivas; Ámbito territorial en León
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-8139-bdd4-d97d14d966ef | Budget: 2000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA FUND. RECUPERACION MATERIALES DIVERSOS (RMD) - EVENTOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946184) (AYUNTAMIENTO DE LEÓN)
+  - Description: Subvención nominativa del Ayuntamiento de León concedida de forma directa a la Fundación Recuperación Materiales Diversos (RMD) para la realización de eventos deportivos durante el año 2026.
+  - Requirements: Estar designado nominativamente como la Fundación Recuperación Materiales Diversos (RMD); Ser persona jurídica que no desarrolle actividad económica
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81a4-8979-e40a4138b3b2 | Budget: 16.000 € | Reception: 02/12/2026
+- [SUBV. SAN SILVESTRE 2026, PARA SUFRAGAR GASTOS A LA FEDERACION  DE ATLETISMO DE CYL PARA EL CITADO EVENTO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946185) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta ayuda financia los gastos de la Federación de Atletismo de Castilla y León para la organización de la San Silvestre 2026. Está dirigida a dicha entidad deportiva en el ámbito del Ayuntamiento de León.
+  - Requirements: Federación de Atletismo de Castilla y León; Ámbito territorial de León; Actividades deportivas
+  - notion_id: 43a83f94-7b2c-81bb-a2c2-fd19f8d129b1 | Budget: 55.000 € | Reception: 02/12/2026
+- [SUBV. NOMINATIVA A FAVOR DE C.D. TIRO OLIMPICO LEGIO VI VICTRIX  - TEMPORADA 2025/2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946186) (AYUNTAMIENTO DE LEÓN)
+  - Description: Esta ayuda financia una subvención nominativa concedida por el Ayuntamiento de León para el C.D. Tiro Olímpico Legio VI Victrix durante la temporada 2025/2026. Está dirigida a esta entidad deportiva sin ánimo de lucro dentro del ámbito territorial de León.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Pertenecer al sector de actividades deportivas; Estar ubicado en el ámbito territorial de León; Ser el C.D. Tiro Olímpico Legio VI Victrix como beneficiario directo
+  - Nominative Grant
+  - notion_id: 43a83f94-7b2c-81fb-a8fb-fa3a387d5bb4 | Budget: 2000 € | Reception: 02/12/2026
+- [CORROS LUCHA LEONESA 2026 LIGA VERANO SENIOR (ESPECIE)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948103) (DIPUTACIÓN PROVINCIAL DE LEÓN)
+  - Description: Esta convocatoria financia la organización de corros de lucha leonesa correspondientes a la Liga de Verano Senior 2026. Está dirigida a ayuntamientos, organismos públicos dependientes de estos y juntas vecinales de la provincia de León.
+  - Requirements: Ayuntamientos, organismos públicos dependientes y Juntas Vecinales; Ubicación en municipios de la provincia de León de menos de 20.000 habitantes; Estar al corriente de obligaciones tributarias y con la Seguridad Social
+  - notion_id: 43a83f94-7b2c-8169-97f6-c770cdb3c0d8 | Budget: 180.000 € | Reception: 11/12/2026 | Start: 14/12/2026 | End: 13/01/2027
+- [FEDERACIONES DEPORTES AUTÓCTONOS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948105) (DIPUTACIÓN PROVINCIAL DE LEÓN)
+  - Description: Esta convocatoria financia actividades y competiciones de la Federación de Lucha Leonesa y de la Federación de Deportes Autóctonos de Castilla y León. Su objetivo es apoyar el desarrollo y la difusión de los deportes autóctonos y tradicionales en el ámbito de la provincia de León.
+  - Requirements: Entidades deportivas legalmente constituidas con personalidad jurídica e inscritas en el Registro de entidades deportivas de la Junta de Castilla y León.; Federación de Lucha Leonesa de Castilla y León y Federación de Deportes Autóctonos de Castilla y León.; Estar al corriente de obligaciones tributarias y con la Seguridad Social.; No haber sido sancionadas por infracciones de la Ley General de Subvenciones.; No disponer de otro contrato de patrocinio o subvención para la misma finalidad con la Diputación de León.; Aportar un presupuesto global declarando ingresos.
+  - notion_id: 43a83f94-7b2c-814f-b193-d34c069aacf2 | Budget: 100.000 € | Reception: 11/12/2026 | Start: 14/12/2026 | End: 13/01/2027
