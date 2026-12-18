@@ -5,8 +5,8 @@ region: La palma
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
 count: 2
-publication_date: 2026-12-17
-last_update_date: 2026-12-17
+publication_date: 2026-12-18
+last_update_date: 2026-12-18
 slug: subvenciones-autonomos-la-palma-sector_primario
 ---
 
