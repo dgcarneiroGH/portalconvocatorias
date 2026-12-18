@@ -5,8 +5,8 @@ region: Soria
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 22
-publication_date: 2026-12-17T11:01:39.056Z
-last_update_date: 2026-12-17
+publication_date: 2026-12-17
+last_update_date: 2026-12-18
 slug: subvenciones-asociaciones-soria-deportes
 ---
 
