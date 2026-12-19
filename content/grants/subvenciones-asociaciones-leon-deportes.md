@@ -5,8 +5,8 @@ region: León
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 count: 53
-publication_date: 2026-12-18T11:01:43.107Z
-last_update_date: 2026-12-18
+publication_date: 2026-12-18
+last_update_date: 2026-12-19
 slug: subvenciones-asociaciones-leon-deportes
 ---
 
