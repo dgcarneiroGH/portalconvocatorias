@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: familias
 count: 12
 publication_date: 2026-10-27
-last_update_date: 2026-12-18
+last_update_date: 2026-12-19
 slug: subvenciones-asociaciones-badajoz-familias
 ---
 
