@@ -1,18 +1,18 @@
 ---
 title: Ayudas sociales en Región de murcia para Asociaciones y ong
-description: "Recopilatorio de las 27 ayudas activas en Región de murcia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 23 ayudas activas en Región de murcia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Región de murcia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 27
+count: 23
 publication_date: 2026-12-15
-last_update_date: 2026-12-18
+last_update_date: 2026-12-19
 slug: subvenciones-asociaciones-region-de-murcia-sociales
 ---
 
 # Ayudas sociales en Región de murcia para Asociaciones y ong
 
-Ayudas activas (27):
+Ayudas activas (23):
 
 - [SUBVENCIÓN PARA GASTOS DE FUNCIONAMIENTO Y ACTIVIDADES DE CRUZ ROJA ESPAÑOLA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931985) (AYUNTAMIENTO DE CALASPARRA)
   - notion_id: 43183f94-7b2c-8105-8e2a-deba44556793 | Budget: 3000 € | Reception: 28/09/2026 | Start: 01/01/2026 | End: 31/12/2026
@@ -72,17 +72,9 @@ CON DISCAPACIDAD 2026”.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convo
 - [ORDEN DE CONCESIÓN DIRECTA  Y PAGO DE UNA SUBVENCIÓN A FAVOR DE LA UNIVERSIDAD DE MURCIA (UMU) PARA LA FINANCIACIÓN DE LA “CÁTEDRA DE RELACIONES LABORALES, DIÁLOGO SOCIAL Y BIENESTAR LABORAL”.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945793) (CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL)
   - Nominative Grant
   - notion_id: 43183f94-7b2c-81f9-b4a3-cfb0466edcf6 | Budget: 5000 € | Reception: 01/12/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [ORDEN DE LA CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL, DE CONVOCATORIA DE SUBVENCIONES DIRIGIDAS A TRABAJADORES Y PEQUEÑAS EMPRESAS PARA LA PROMOCIÓN DE ACTIVIDADES EN EL ÁMBITO DE LA PRRLL. ACCIONES INTERSECTORIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946226) (CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL)
-  - notion_id: 43183f94-7b2c-8177-a6d8-d387f81ead11 | Budget: 414.368,17 € | Reception: 02/12/2026 | Start: 03/12/2026 | End: 17/12/2026
-- [ORDEN DE LA CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL, DE CONVOCATORIA DE SUBVENCIONES DIRIGIDAS A PERSONAS TRABAJADORAS Y PEQUEÑAS EMPRESAS PARA LA PROMOCIÓN DE ACTIVIDADES EN EL ÁMBITO DE LA PRRLL. ACCIONES INTERSECTORIALES AUTÓNOMOS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946238) (CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL)
-  - notion_id: 43183f94-7b2c-81e3-a82e-e759ee3bcd94 | Budget: 24.374,6 € | Reception: 02/12/2026 | Start: 03/12/2026 | End: 17/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MAZARRÓN Y EL COMITÉ LOCAL DE LA CRUZ ROJA ESPAÑOLA, PARA LA PRESTACIÓN DE SERVICIOS PREVENTIVOS, FORMACIÓN, VOLUNTARIADO Y REALIZACIÓN DE UN PROGRAMA DE SALUD Y SOCORRO BÁSICO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946244) (AYUNTAMIENTO DE MAZARRÓN)
   - Nominative Grant
   - notion_id: 43183f94-7b2c-819d-a0b6-d9be36fc6d46 | Budget: 185.000 € | Reception: 02/12/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [ORDEN DE LA CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL DE CONVOCATORIA DE SUBVENCIONES DIRIGIDAS A PERSONAS TRABAJADORAS Y PEQUEÑAS EMPRESAS PARA LA PROMOCIÓN DE ACTIVIDADES EN EL ÁMBITO DE LA PREVENCIÓN DE LOS RIESGOS LABORALES. ACCIONES SECTORIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946251) (CONSEJERÍA DE EMPRESA, EMPLEO Y ECONOMÍA SOCIAL)
-  - notion_id: 43183f94-7b2c-81c2-8719-c80ac4e546db | Budget: 48.749,19 € | Reception: 02/12/2026 | Start: 03/12/2026 | End: 17/12/2026
-- [APROBACIÓN BASES DE LA CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES A ASOCIACIONES E INSTITUCIONES SIN ÁNIMO DE LUCRO DE PUERTO LUMBRERAS. 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946808) (AYUNTAMIENTO DE PUERTO LUMBRERAS)
-  - notion_id: 43183f94-7b2c-81df-9b90-c9c164c0f76e | Budget: 31.900 € | Reception: 03/12/2026 | End: 17/12/2026
 - [ORDEN DE CONCESIÓN DE UNA SUBVENCIÓN DE CONCESIÓN DIRECTAA LA ASOCIACIÓN RED MADRE PARA LA ATENCIÓN A MUJERES EMBARAZADAS EN SITUACIÓN DE VULNERABILIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/916772)
   - Description: Se autoriza la concesión directa de subvenciones a entidades sin ánimo de lucro para realizar actividades y programas de interés social en el ámbito de los servicios sociales y de igualdad en la Región de Murcia.
   - Requirements: Entidades sin ánimo de lucro; Colaboración previa con la Administración Regional; Actividades en el ámbito de servicios sociales; Desarrollo de proyectos en la Región de Murcia
