@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Burgos para Asociaciones y ong
-description: "Recopilatorio de las 18 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 19 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Burgos
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 18
-publication_date: 2026-12-19T11:01:48.411Z
-last_update_date: 2026-12-19
+count: 19
+publication_date: 2026-12-19
+last_update_date: 2026-12-20
 slug: subvenciones-asociaciones-burgos-cultura
 ---
 
 # Ayudas para cultura en Burgos para Asociaciones y ong
 
-Ayudas activas (18):
+Ayudas activas (19):
 
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MIRANDA DE EBRO Y LA ASOCIACIÓN SCHERZI MUSICALI PARA LA ORGANIZACIÓN DE ACTIVIDADES DE LA "JOVEN ORQUESTA GREGORIO SOLABARRIETA' EN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921544) (AYUNTAMIENTO DE MIRANDA DE EBRO)
   - Description: Convenio de colaboración entre el Ayuntamiento de Miranda de Ebro y la Asociación Scherzi Musicali para financiar actividades de la Joven Orquesta Gregorio Solabarrieta en 2026. Está dirigido a entidades sin ánimo de lucro dedicadas a la creación artística y las artes escénicas.
@@ -29,6 +29,11 @@ Ayudas activas (18):
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Burgos; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
   - Nominative Grant
   - notion_id: 43b83f94-7b2c-81e5-a61e-cb9fd3f03470 | Budget: 12.000 € | Reception: 24/07/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MIRANDA DE EBRO Y EL CUADRO ARTÍSTICO MIRANDÉS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923436) (AYUNTAMIENTO DE MIRANDA DE EBRO)
+  - Description: Convenio de colaboración entre el ayuntamiento de miranda de ebro y el cuadro artístico mirandés 2026. Convocada por Ayuntamiento de Miranda de Ebro (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Otras actividades recreativas y de entretenimiento. Ámbito: Burgos.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Burgos; Sector de actividad: Otras actividades recreativas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43b83f94-7b2c-813c-bb1e-f1336c677aa3 | Budget: 11.500 € | Reception: 04/08/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MIRANDA DE EBRO Y LA FUNDACIÓN PROFESOR CANTERA BURGOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923497) (AYUNTAMIENTO DE MIRANDA DE EBRO)
   - Description: Convenio de colaboración entre el ayuntamiento de miranda de ebro y la fundación profesor cantera burgos 2026. Convocada por Ayuntamiento de Miranda de Ebro (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de bibliotecas, archivos, museos y otras actividades culturales. Ámbito: Burgos.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Burgos; Sector de actividad: Actividades de bibliotecas, archivos, museos y otras actividades culturales
