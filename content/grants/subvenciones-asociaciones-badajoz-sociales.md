@@ -1,18 +1,18 @@
 ---
 title: Ayudas sociales en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 39 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 38 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 39
+count: 38
 publication_date: 2026-10-22
-last_update_date: 2026-12-19
+last_update_date: 2026-12-20
 slug: subvenciones-asociaciones-badajoz-sociales
 ---
 
 # Ayudas sociales en Badajoz para Asociaciones y ong
 
-Ayudas activas (39):
+Ayudas activas (38):
 
 - [CONCESIÓN DIRECTA 2026 AL INSTITUTO MUNICIPAL DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DE BADAJOZ PARA LA FINANCIACIÓN DEL PROGRAMA DE DESARROLLO GITANO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940494) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
   - Nominative Grant
@@ -25,8 +25,6 @@ Ayudas activas (39):
   - notion_id: 43483f94-7b2c-8116-9a38-e26d7decb0d4 | Budget: 1500 € | Reception: 17/11/2026
 - [SUBV. DIRECTA 2026 CRUZ ROJA ESPAÑOLA, COFINAN. PROYECTOS INSERCIÓN LABORAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942569) (SERVICIO EXTREMEÑO PÚBLICO DE EMPLEO (SEXPE))
   - notion_id: 43483f94-7b2c-81a4-8e75-cf3e9be00916 | Budget: 85.000 € | Reception: 17/11/2026
-- [CONVOCATORIA SUBVENCIONES PARA ASOCIACIONES Y ENTIDADES SIN ÁNIMO DE LUCRO CON SEDE O DELEGACIÓN PERMANENTE EN LA PROVINCIA DE BADAJOZ QUE DESARROLLEN PROYECTOS DE ACCIÓN SOCIAL DURANTE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943079) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
-  - notion_id: 43483f94-7b2c-8114-8438-e5e971e477aa | Budget: 2.000.000 € | Reception: 18/11/2026 | Start: 19/11/2026 | End: 18/12/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 18 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA ASOCIACIÓN DE RUMANOS EN ALMENDRALEJO PARA EL AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943704) (AYUNTAMIENTO DE ALMENDRALEJO)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8109-8b43-e403e9a2557e | Budget: 1400 € | Reception: 20/11/2026
