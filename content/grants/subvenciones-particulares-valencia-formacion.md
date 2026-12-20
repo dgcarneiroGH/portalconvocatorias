@@ -6,7 +6,7 @@ beneficiario: Particulares
 tag_seo: formacion
 count: 5
 publication_date: 2026-09-02
-last_update_date: 2026-12-19
+last_update_date: 2026-12-20
 slug: subvenciones-particulares-valencia-formacion
 ---
 
