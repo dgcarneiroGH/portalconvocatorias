@@ -1,18 +1,18 @@
 ---
 title: Ayudas para industria en España para Pyme y autónomos
-description: "Recopilatorio de las 13 ayudas activas en España para Pyme y autónomos dentro del sector industria, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 12 ayudas activas en España para Pyme y autónomos dentro del sector industria, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: industria
-count: 13
+count: 12
 publication_date: 2026-12-04
-last_update_date: 2026-12-19
+last_update_date: 2026-12-20
 slug: subvenciones-autonomos-espana-industria
 ---
 
 # Ayudas para industria en España para Pyme y autónomos
 
-Ayudas activas (13):
+Ayudas activas (12):
 
 - [RESOLUCIÓN DE 27 DE OCTUBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN FABTECH CHICAGO DEL 13 DE SEPTIEMBRE DE 2027 AL 16 DE SEPTIEMBRE DE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938401) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: Esta convocatoria de ayuda ICEX está destinada a facilitar la participación de empresas españolas en la Feria FABTECH 2027, un evento líder en América del Norte en la industria de la fabricación de metales, soldadura y acabado, que se llevará a cabo en Chicago.
@@ -51,10 +51,6 @@ ATLANTA DEL 13 AL 15 DE FEBRERO 2027](https://www.pap.hacienda.gob.es/bdnstrans/
   - Description: La convocatoria tiene como objetivo proporcionar ayudas a empresas legalmente constituidas en España para su participación en ferias internacionales de moda en Nueva York, facilitando así oportunidades de negocio en el sector.
   - Requirements: Empresas legalmente constituidas en España; Participación en la Feria en Nueva York; No se admiten solicitudes recibidas después del 15 de enero de 2027
   - notion_id: 42c83f94-7b2c-8125-bda9-dcd0d988b257 | Budget: 42.700 € | Reception: 28/10/2026 | Start: 28/10/2026 | End: 15/01/2027
-- [RESOLUCIÓN DE 24 DE NOVIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS
-PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN EUROPORT ROTTERDAM DEL 2 DE NOVIEMBRE DE 2027 AL 5 DE NOVIEMBRE DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944571) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
-  - Description: Esta convocatoria tiene como objetivo facilitar la participación en la feria Europort 2027 en Rotterdam, Países Bajos, programada del 2 al 5 de noviembre de 2027.
-  - notion_id: 42c83f94-7b2c-813c-8240-dac0e3ce0bdf | Budget: 50.000 € | Reception: 25/11/2026 | Start: 25/11/2026 | End: 18/12/2026
 - [RESOLUCIÓN DE 24 DE NOVIEMBRE DE 2026 DE ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, E.P.E. POR LA QUE SE CONVOCA CONCESIÓN DE AYUDAS
 PARA LA PARTICIPACIÓN AGRUPADA EN LA FERIA_ASOCIACIÓN INDX KIDSWEAR BIRMINGHAM DEL 14 AL 15 DE FEBRERO DE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944611) (ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.)
   - Description: La convocatoria de ayuda ICEX tiene como objetivo financiar la participación de empresas legalmente constituidas en España en la Feria INDX KIDSWEAR en Birmingham, enfocándose en el sector de la moda infantil.
