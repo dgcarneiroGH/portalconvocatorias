@@ -6,7 +6,7 @@ beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 3
 publication_date: 2026-11-29
-last_update_date: 2026-12-20
+last_update_date: 2026-12-21
 slug: subvenciones-autonomos-comunidad-de-madrid-empleo
 ---
 
