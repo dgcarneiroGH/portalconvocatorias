@@ -6,7 +6,7 @@ beneficiario: Empresa
 tag_seo: sostenibilidad
 count: 4
 publication_date: 2026-10-10
-last_update_date: 2026-12-20
+last_update_date: 2026-12-21
 slug: subvenciones-andalucia-empresa-sostenibilidad
 ---
 
