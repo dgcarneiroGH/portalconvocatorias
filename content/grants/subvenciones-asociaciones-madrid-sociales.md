@@ -1,19 +1,60 @@
 ---
-title: Ayudas sociales en Madrid para Asociaciones y ong
-description: "Recopilatorio de las 22 ayudas activas en Madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
-region: Madrid
+title: Ayudas sociales en Comunidad de madrid para Asociaciones y ong
+description: "Recopilatorio de las 33 ayudas activas en Comunidad de madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+region: Comunidad de madrid
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 22
-publication_date: 2026-12-20T11:01:37.764Z
-last_update_date: 2026-12-20
+count: 33
+publication_date: 2026-12-20
+last_update_date: 2026-12-21
 slug: subvenciones-asociaciones-madrid-sociales
 ---
 
-# Ayudas sociales en Madrid para Asociaciones y ong
+# Ayudas sociales en Comunidad de madrid para Asociaciones y ong
 
-Ayudas activas (22):
+Ayudas activas (33):
 
+- [CONVENIO FUND.PEGASUS, PYTO. PILOTO “LO QUE NADIE TE CUENTA",PP.DD.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914681) (CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES)
+  - Description: Convenio fund.pegasus, pyto. piloto “lo que nadie te cuenta",pp.dd. Convocada por Consejería de Familia, Juventud y Asuntos Sociales (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8113-985d-ebc890cb3932 | Budget: 150.000 € | Reception: 22/06/2026
+- [SUBVENCIÓN NOMINATIVA CRUZ ROJA VIH TUBERCULOSIS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927969) (CONSEJERÍA DE SANIDAD)
+  - Description: Subvención nominativa cruz roja vih tuberculosis 2026. El objeto del presente convenio es establecer las condiciones particulares por las que se regirá la subvención nominativa a favor de Cruz Roja Española, para financiar el desarrollo de actuaciones específicas de prevención de tuberculosis y de la infección por VIH en grupos de población vulnerables,. Convocada por Consejería de Sanidad (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades sanitarias. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades sanitarias
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8131-b790-e0080ff5810c | Budget: 414.581 € | Reception: 04/09/2026
+- [SUBVENCIÓN NOMINATIVA 2026 HERMANDAD SAN SEBASTIAN DE BOADILLA DEL MONTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931897) (AYUNTAMIENTO DE BOADILLA DEL MONTE)
+  - Description: Subvención nominativa 2026 hermandad san sebastian de boadilla del monte. Convocada por Ayuntamiento de Boadilla del Monte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades asociativas. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades asociativas
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-818e-a133-eeaac48b93de | Budget: 2000 € | Reception: 28/09/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA 2026 HERMANDAD NTRA SRA VIRGEN DEL CARMEN BOADILLA DEL MONTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936152) (AYUNTAMIENTO DE BOADILLA DEL MONTE)
+  - Description: Subvención nominativa 2026 hermandad ntra sra virgen del carmen boadilla del monte. Convocada por Ayuntamiento de Boadilla del Monte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades asociativas. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades asociativas
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81df-8765-deeeba83e773 | Budget: 1000 € | Reception: 19/10/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN AMAR 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942049) (AYUNTAMIENTO DE ARROYOMOLINOS)
+  - Description: Subvención nominativa asociación amar 2026. Convocada por Ayuntamiento de Arroyomolinos (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81ce-90a8-cb33786d6c62 | Budget: 20.000 € | Reception: 13/11/2026 | Start: 01/01/2026 | End: 23/12/2026
+- [ACUERDO DE JUNTA GOBIERNO LOCAL DEL 06-11-2026,  SE APRUEBA CONVENIO  COLABORACIÓN ENTRE EL AYTO. ALCALÁ Y  ASOCIACIÓN PRO-VIDA  CON PROYECTO "ACTIVIDADES DE ATENCIÓN Y ACOMPAÑAMIENTO SOCIAL A FAMILIAS CON MUJERES EN DIFICULTADES POR MATERNIDAD" 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942905) (AYUNTAMIENTO DE ALCALÁ DE HENARES)
+  - Description: Acuerdo de Junta Gobierno Local del 06-11-2026, se aprueba convenio colaboración entre el Ayto. Alcalá y Asociación PRO-VIDA con proyecto "actividades de atención y acompañamiento social a familias con mujeres en dificultades por maternidad" 2026. Convocada por Ayuntamiento de Alcalá de Henares (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de servicios sociales sin alojamiento, Educación. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades de servicios sociales sin alojamiento, Educación
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81d3-841e-f74db866f58f | Budget: 7000 € | Reception: 18/11/2026
+- [SUBVENCIÓN NOMINATIVA FUNDACIÓN AMAS SOCIAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944698) (AYUNTAMIENTO DE ARROYOMOLINOS)
+  - Description: Subvención nominativa fundación amas social 2026. Convocada por Ayuntamiento de Arroyomolinos (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81e2-810b-d4b38e30ddcb | Budget: 3000 € | Reception: 25/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL EXCMO. AYUNTAMIENTO DE ARROYOMOLINOS Y LA ASOCIACIÓN HERMANDAD DE LA
+PENITENCIA DEL SANTISIMO CRISTO DE LA SALUD DE ARROYOMOLINOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949293) (AYUNTAMIENTO DE ARROYOMOLINOS)
+  - Description: Convenio de colaboración entre el excmo. ayuntamiento de arroyomolinos y la asociación hermandad de la penitencia del santisimo cristo de la salud de arroyomolinos 2026. Convocada por Ayuntamiento de Arroyomolinos (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento. Ámbito: Comunidad de madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-819c-81be-ffb4460c97aa | Budget: 6000 € | Reception: 17/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [PROGRAMA DE ATENCIÓN INTEGRAL A LA POBLACIÓN TRANSEXUAL DE MADRID](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919366) (ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD)
   - Description: Programa de atención integral a la población transexual de madrid. Convocada por Área de Gobierno de Políticas Sociales, Familia e Igualdad (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Madrid.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: actividades sanitarias y de servicios sociales
@@ -34,6 +75,16 @@ Ayudas activas (22):
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: actividades sanitarias y de servicios sociales
   - Nominative Grant
   - notion_id: 43c83f94-7b2c-812e-b3c5-d84ae7ef06b1 | Budget: 276.000 € | Reception: 27/07/2026
+- [SUBVENCION NOMINATIVA FVT 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/922769) (COORDINACIÓN GENERAL DE LA ALCALDÍA)
+  - Description: Subvencion nominativa fvt 2026. Convocada por Coordinación General de la Alcaldía (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Otras actividades asociativas. Ámbito: Madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: Otras actividades asociativas
+  - Nominative Grant
+  - notion_id: 43c83f94-7b2c-812f-9d70-d4b7a6b97be6 | Budget: 40.000 € | Reception: 30/07/2026
+- [SUBVENCION NOMINATIVA AVT](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/922932) (COORDINACIÓN GENERAL DE LA ALCALDÍA)
+  - Description: Subvencion nominativa avt. Convocada por Coordinación General de la Alcaldía (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Otras actividades asociativas. Ámbito: Madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: Otras actividades asociativas
+  - Nominative Grant
+  - notion_id: 43c83f94-7b2c-81b7-a28f-ed2834643e13 | Budget: 40.000 € | Reception: 31/07/2026
 - [SUB.DIRECTA SEG. ALIMENTARIA, HABIT.COHESIÓN CAMPOS POBLACIÓN-MALI](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923018) (ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD)
   - Description: Sub.directa seg. alimentaria, habit.cohesión campos población-mali. Convocada por Área de Gobierno de Políticas Sociales, Familia e Igualdad (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades asociativas. Ámbito: Madrid.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: Actividades asociativas
@@ -104,6 +155,10 @@ Ayudas activas (22):
   - Requirements: Entidad beneficiaria: Cruz Roja Española; Ejecutar el proyecto de mediación para la prevención del riesgo social y protección de menores; Acreditar la ausencia de antecedentes penales por delitos sexuales del personal y voluntarios; Suscribir una póliza de seguro de responsabilidad civil; Cumplir con las directrices de transversalidad de género del Ayuntamiento de Madrid
   - Nominative Grant
   - notion_id: 43c83f94-7b2c-814a-82e4-ec5a8b0992e1 | Budget: 350.000 € | Reception: 04/11/2026
+- [SUBVENCIONES FOMENTO DEL ASOCIACIONISMO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944570) (DISTRITO DE TETUÁN)
+  - Description: Subvenciones fomento del asociacionismo 2027. El objeto de esta modalidad es garantizar la continuidad y el correcto funcionamiento de las asociaciones del distrito. Convocada por Distrito de Tetuán (concurrencia competitiva - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Otras actividades asociativas. Ámbito: Madrid.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: Otras actividades asociativas
+  - notion_id: 43c83f94-7b2c-8179-844b-c00f762826e2 | Budget: 100.000 € | Reception: 25/11/2026 | Start: 26/11/2026
 - [SUBV. NOM. CRUZ ROJA CENTRO DIA INFANTIL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946008) (ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD)
   - Description: Subvención nominativa del Ayuntamiento de Madrid a Cruz Roja Española para financiar el proyecto 'Centro de Día Infantil' en 2026. Está dirigida a entidades sin ánimo de lucro que desarrollen actividades de servicios sociales y sanitarios en el ámbito territorial de Madrid.
   - Requirements: Ser persona jurídica que no desarrolle actividad económica; Desarrollar actividades sanitarias o de servicios sociales; Operar en el ámbito territorial de Madrid; No adscribir personal condenado por delitos sexuales o de trata
