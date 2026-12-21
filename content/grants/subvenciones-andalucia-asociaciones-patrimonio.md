@@ -6,7 +6,7 @@ beneficiario: Asociaciones y ong
 tag_seo: patrimonio
 count: 16
 publication_date: 2026-11-04
-last_update_date: 2026-12-20
+last_update_date: 2026-12-21
 slug: subvenciones-andalucia-asociaciones-patrimonio
 ---
 
