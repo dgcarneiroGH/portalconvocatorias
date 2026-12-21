@@ -1,25 +1,22 @@
 ---
 title: Ayudas sociales en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 38 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 37 ayudas activas en Badajoz para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 38
+count: 37
 publication_date: 2026-10-22
-last_update_date: 2026-12-20
+last_update_date: 2026-12-21
 slug: subvenciones-asociaciones-badajoz-sociales
 ---
 
 # Ayudas sociales en Badajoz para Asociaciones y ong
 
-Ayudas activas (38):
+Ayudas activas (37):
 
 - [CONCESIÓN DIRECTA 2026 AL INSTITUTO MUNICIPAL DE SERVICIOS SOCIALES DEL AYUNTAMIENTO DE BADAJOZ PARA LA FINANCIACIÓN DEL PROGRAMA DE DESARROLLO GITANO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940494) (DIRECCIÓN GENERAL DE SERVICIOS SOCIALES, INFANCIA Y FAMILIA)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8197-969f-da8194939924 | Budget: 38.114,44 € | Reception: 06/11/2026
-- [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 11 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA HERMANDAD DE NUESTRO PADRE JESÚS DEL GRAN PODER](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941635) (AYUNTAMIENTO DE ALMENDRALEJO)
-  - Nominative Grant
-  - notion_id: 43483f94-7b2c-81f2-9c8d-c69652f7321a | Budget: 2600 € | Reception: 12/11/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 9 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DE LA COORDINADORA DE VECINOS DE ALMENDRALEJO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942497) (AYUNTAMIENTO DE ALMENDRALEJO)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8116-9a38-e26d7decb0d4 | Budget: 1500 € | Reception: 17/11/2026
