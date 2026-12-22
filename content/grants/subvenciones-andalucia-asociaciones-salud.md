@@ -1,19 +1,24 @@
 ---
 title: Ayudas para salud en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 8 ayudas activas en Andalucia para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 9 ayudas activas en Andalucia para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: salud
-count: 8
+count: 9
 publication_date: 2026-11-09
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-salud
 ---
 
 # Ayudas para salud en Andalucia para Asociaciones y ong
 
-Ayudas activas (8):
+Ayudas activas (9):
 
+- [SUBV NOM 2026 CONFED AND DE ALZHEIMER Y OTRAS DEMENCIAS (CONFEAFA) PARA EL DESARROLLO DE LOS PROGRAMAS DEL PLAN ANDALUZ DE ALZHEIMER](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950106) (CONSEJERÍA DE SALUD Y CONSUMO)
+  - Description: Subvención nominativa para la Confederación Andaluza de Alzheimer y Otras Demencias (ConFEAFA) destinada al desarrollo de los programas del Plan Andaluz de Alzheimer.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Andalucía; Desarrollar actividades en el sector de otras actividades sanitarias
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8171-b937-daa1bc45a7b9 | Budget: 420.000 € | Reception: 18/12/2026
 - [SUBVENCIÓN NOMINATIVA 2026 FIBAO PARA GASTOS FUNCIONAMIENTO GENYO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924162) (CONSEJERÍA DE UNIVERSIDAD, INVESTIGACIÓN E INNOVACIÓN)
   - Description: La subvención se concede a la Fundación para la Investigación Biosanitaria de Andalucía Oriental para financiar los gastos de funcionamiento del Centro Pfizer - Universidad de Granada - Junta de Andalucía de Genómica e Investigación Oncológica (GENYO), cuyo objetivo es promover la investigación en genómica aplicada a la salud y el desarrollo de nuevos tratamientos y servicios para enfermedades relacionadas con la variabilidad genética humana.
   - Nominative Grant
