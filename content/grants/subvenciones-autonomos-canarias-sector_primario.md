@@ -1,18 +1,18 @@
 ---
 title: Ayudas para sector primario en Canarias para Pyme y autónomos
-description: "Recopilatorio de las 11 ayudas activas en Canarias para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 8 ayudas activas en Canarias para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
-count: 11
-publication_date: 2026-12-21
-last_update_date: 2026-12-21
+count: 8
+publication_date: 2026-12-22
+last_update_date: 2026-12-22
 slug: subvenciones-autonomos-canarias-sector_primario
 ---
 
 # Ayudas para sector_primario en Canarias para Pyme y autónomos
 
-Ayudas activas (11):
+Ayudas activas (8):
 
 - [SUBVENCIÓN A LA COMUNIDAD AUTÓNOMA DE CANARIAS PARA APOYAR LA FINANCIACIÓN DEL PLAN DE IMPULSO AL SECTOR PRIMARIO CANARIO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927825) (SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN)
   - Description: El objetivo de esta subvención es apoyar la financiación del Plan de impulso al sector primario en la Comunidad Autónoma de Canarias, garantizando la continuidad de las actividades agrícolas, ganaderas y pesqueras, así como la modernización de infraestructuras y equipamientos para mejorar la productividad y sostenibilidad del sector.
@@ -36,20 +36,11 @@ Ayudas activas (11):
   - Description: La ayuda tiene como objetivo principal paliar los efectos de la salida del Reino Unido de la Unión Europea y está dirigida a productores que hayan recibido anteriormente ayudas por haber exportado productos al Reino Unido en las campañas 2018, 2019 y 2020, y que continúen con actividad agraria en la campaña objeto de la ayuda.
   - Requirements: Productores agrícolas que hayan recibido ayudas anteriores; Actividades agrarias continuas en la campaña 2025; Haber exportado al Reino Unido en 2018, 2019 y 2020
   - notion_id: 3dd83f94-7b2c-81f3-b5de-f8b2c0e9736a | Budget: 2.967.787 € | Reception: 11/06/2026 | Start: 12/06/2026
-- [POSEI AYUDAS ESSTADO 2024](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/868060) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA)
-  - Description: Las ayudas tienen como objetivo apoyar las producciones agrarias de Canarias a través de un programa comunitario, proporcionando financiación adicional para diversas medidas que beneficien el sector agrícola local durante la campaña 2024.
-  - notion_id: 3b283f94-7b2c-81af-93ca-cb81416d3d5d | Budget: 20.745.845,78 € | Reception: 11/11/2025
 - [FELIX MELO, S. L.  REG (UE) 717/2014 DE MINIMIS, PESCA Y ACUICULTURA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/879850) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA)
   - Description: Se conceden subvenciones directas a los armadores de atuneros-cañeros en Canarias para mantener la actividad pesquera durante el ejercicio 2025, debido a una reducción significativa de ingresos por la disminución de capturas durante la campaña de túnidos.
   - Requirements: Embarcaciones en alta en el Registro General de la Flota Pesquera; Pertener a la modalidad atuneros-cañeros; Tener base en Canarias; Haber desarrollado actividad en la campaña de túnidos 2025; No superar el límite de 40.000 euros en ayudas de minimis durante los tres ejercicios fiscales anteriores
   - Nominative Grant
   - notion_id: 3b283f94-7b2c-8142-8897-f8dafc23af63 | Budget: 27.096,78 € | Reception: 05/01/2026
-- [AYUDA ESTADO POSEI ACC. I.9 CAMPAÑA 2024](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/846052) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA)
-  - Description: La ayuda de Estado adicional tiene como objetivo apoyar la producción vegetal y facilitar la readaptación de los mercados para las producciones agrarias de Canarias, a través de la asignación de fondos específicos para la campaña 2024.
-  - notion_id: 3b283f94-7b2c-81a8-a737-cb56dee66231 | Budget: 2.967.787 € | Reception: 14/07/2025 | Start: 15/07/2025
-- [AYUDAS COMPLEMENTARIAS AYUDAS ESTADO POSEI 2024](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/876539) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA)
-  - Description: Convocatoria de ayudas complementarias a las ayudas de Estado adicionales destinadas a las medidas que componen el Programa Comunitario de Apoyo a las Producciones Agrarias de Canarias para la campaña 2024.
-  - notion_id: 3b283f94-7b2c-81ca-be94-c7490a4b4e6a | Budget: 8.428.248,1 € | Reception: 18/12/2025
 - [POSEI AYUDAS ESSTADO 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/923025) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, PESCA Y SOBERANÍA ALIMENTARIA)
   - Description: Esta convocatoria tiene como objetivo otorgar ayudas estatales adicionales para apoyar las producciones agrarias en Canarias en la campaña 2025, específicamente dentro del Programa Comunitario de Apoyo a las Producciones Agrarias de Canarias.
   - notion_id: 3b283f94-7b2c-8101-a56a-e1893a97c56e | Budget: 19.514.182,54 € | Reception: 31/07/2026
