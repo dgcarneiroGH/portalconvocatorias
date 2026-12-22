@@ -1,18 +1,18 @@
 ---
 title: Ayudas para deportes en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 59 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 58 ayudas activas en Badajoz para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: deportes
-count: 59
+count: 58
 publication_date: 2026-10-24
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-badajoz-deportes
 ---
 
 # Ayudas para deportes en Badajoz para Asociaciones y ong
 
-Ayudas activas (59):
+Ayudas activas (58):
 
 - [SUBV. NOMINATIVA 2026 AYTO. BERLANGA PARA SUSTITUCIÓN DE CÉSPED EN CAMPO DE FÚTBOL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942194) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
@@ -59,8 +59,6 @@ Ayudas activas (59):
 - [SUBVENCIÓN NOMINATIVA 2026 A LA FEDERACIÓN EXTREMEÑA DE PIRAGÜISMO PARA EL DESARROLLO DE FUNCIONES PROPIAS Y DELEGADAS Y PARA LA ORGANIZACIÓN Y DESARROLLO DE LOS JUDEX/JEDES DURANTE EL EJERCICIO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943875) (DIRECCIÓN GENERAL DE DEPORTES)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-8123-a2fc-c6add83ef770 | Budget: 78.750 € | Reception: 23/11/2026
-- [BASES REGULADORAS Y CONVOCATORIAS PARA LA CONCESIÓN DE AYUDAS A DEPORTISTAS Y ENTIDADES DEPORTIVAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944032) (AYUNTAMIENTO DE MÉRIDA)
-  - notion_id: 43483f94-7b2c-81b5-b08d-ec7d92a46f3a | Budget: 70.000 € | Reception: 23/11/2026 | Start: 24/11/2026 | End: 21/12/2026
 - [RESOLUCIÓN DE ALCALDE-PRESIDENTE DEL AYUNTAMIENTO DE ALMENDRALEJO DE 17 DE NOVIEMBRE DE 2026 POR LA QUE SE APRUEBA LA CONCESIÓN DE SUBVENCIÓN DIRECTA CON CARÁCTER NOMINATIVO A FAVOR DEL CLUB DEPORTIVO EXTREMADURA FEMENINO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944396) (AYUNTAMIENTO DE ALMENDRALEJO)
   - Nominative Grant
   - notion_id: 43483f94-7b2c-81cb-a916-f991468fedb8 | Budget: 15.000 € | Reception: 24/11/2026
