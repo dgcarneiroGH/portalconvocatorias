@@ -1,28 +1,19 @@
 ---
 title: Ayudas para sector primario en Teruel para Pyme y autónomos
-description: "Recopilatorio de las 19 ayudas activas en Teruel para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 13 ayudas activas en Teruel para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
 region: Teruel
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
-count: 19
+count: 13
 publication_date: 2026-10-16
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-autonomos-teruel-sector_primario
 ---
 
 # Ayudas para sector_primario en Teruel para Pyme y autónomos
 
-Ayudas activas (19):
+Ayudas activas (13):
 
-- [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN DE GANADEROS DE VACUNO DEL MAESTRAZGO (GAVAMAES) PARA LA MEJORA DE LA RENTABILIDAD DEL VACUNO A TRAVÉS DE LA FERTILIDAD 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871785) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: Este convenio tiene como objetivo mejorar la rentabilidad del vacuno a través de la fertilidad, mediante la colaboración entre la Diputación Provincial de Teruel y la Asociación de Ganaderos de Vacuno del Maestrazgo (GAVAMAES).
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-815b-9f52-f7cd1cda05b1 | Budget: 15.000 € | Reception: 28/11/2025
-- [APROBACIÓN DEL CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN DE CONSEJOS REGULADORES DOP-IGP ARAGÓN, PARA EL APOYO A LAS
-FIGURAS DE CALIDAD DIFERENCIADA DE ARAGÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871793) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: Este convenio tiene como objetivo apoyar las figuras de calidad diferenciada de Aragón mediante la colaboración entre la Diputación Provincial de Teruel y la Asociación de Consejos Reguladores de las DOPs e IGPs Agroalimentarias de Aragón.
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-816a-952f-caa2ce6566eb | Budget: 15.000 € | Reception: 28/11/2025
 - [AYUDAS PARA EMPRESAS DE EXPLOTACIÓN FORESTAL Y DE PRIMERA TRASFORMACIÓN DE MADERA EN LOCALIDADES DE LA PROVINCIA DE TERUEL CON CARGO AL FONDO DE INVERSIONES DE TERUEL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/912217) (DIRECCIÓN GENERAL DE GESTIÓN FORESTAL)
   - Description: Se aprueban las bases reguladoras para la concesión de ayudas dirigidas a empresas de explotación forestal y de primera transformación de madera en localidades de la provincia de Teruel, con el objetivo de fomentar el desarrollo económico y corregir desequilibrios territoriales en la región.
   - Requirements: Empresas de explotación forestal; Empresas de primera transformación de madera; Localidades de la provincia de Teruel
@@ -35,22 +26,6 @@ FIGURAS DE CALIDAD DIFERENCIADA DE ARAGÓN](https://www.pap.hacienda.gob.es/bdns
   - Description: Este convenio busca mejorar la rentabilidad del ganado vacuno a través de la fertilidad, mediante la colaboración entre la Diputación Provincial de Teruel y la Asociación de Ganaderos de Vacuno del Maestrazgo (GAVAMAES).
   - Nominative Grant
   - notion_id: 3fb83f94-7b2c-81f8-b283-e6e68f67d90d | Budget: 15.000 € | Reception: 16/09/2026
-- [APROBACIÓN DEL CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y EL CONSEJO REGULADOR DE LA INDICACIÓN GEOGRÁFICA PROTEGIDA “TERNASCO DE ARAGÓN”, PARA LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN. 2025.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871774) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: Aprobación del convenio entre la Diputación Provincial de Teruel y el Consejo Regulador de la Indicación Geográfica Protegida Ternasco de Aragón para realizar actividades de promoción en 2025.
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-815d-9436-f7b6ae297447 | Budget: 10.000 € | Reception: 28/11/2025
-- [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN PROFESIONAL DE PRODUCTORES DE VINO “IGP BAJO ARAGÓN”, PARA LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN 2025.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871778) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: El convenio entre la Diputación Provincial de Teruel y la Asociación Profesional de Productores de Vino IGP Bajo Aragón tiene como objetivo realizar actividades de promoción del vino en el año 2025.
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-8126-a4f3-f17f40881477 | Budget: 10.000 € | Reception: 28/11/2025
-- [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN DE ESTUDIOS AGRONÓMICOS PARA EL DESARROLLO DE LAS PLANTAS AROMÁTICAS Y MEDICINALES DE LA PROVINCIA DE TERUEL (ROSA DE TERUEL)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/871789) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: El objetivo del convenio es colaborar en el desarrollo de las plantas aromáticas y medicinales en la provincia de Teruel, financiado por la Diputación Provincial con un monto de 5.000 euros.
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-8104-ac56-fe5902c60d2e | Budget: 5000 € | Reception: 28/11/2025
-- [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA.  DIPUTACIÓN PROVINCIAL DE TERUEL Y LA ASOCIACIÓN TUROLENSE DE PRODUCTORES DE LECHE Y QUESO, PARA LA REALIZACIÓN DE  ACTIVIDADES DE PROMOCIÓN 2025](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/872895) (DIPUTACIÓN PROVINCIAL DE TERUEL)
-  - Description: El objetivo de este convenio es realizar actividades de promoción entre la Diputación Provincial de Teruel y la Asociación Turolense de Productores de Leche y Queso durante el año 2025.
-  - Nominative Grant
-  - notion_id: 3fb83f94-7b2c-81c7-8e6c-e095776991c5 | Budget: 21.000 € | Reception: 04/12/2025
 - [APROBACIÓN CONVENIO DE COLABORACIÓN ENTRE LA EXCMA. DIPUTACIÓN PROVINCIAL DE TERUEL Y EL CONSEJO REGULADOR DE LA DENOMINACIÓN DE ORIGEN PROTEGIDA “JAMÓN/PALETA DE TERUEL”, E INDICACIÓN GEOGRÁFICA PROTEGIDA “CERDO DE TERUEL" 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929701) (DIPUTACIÓN PROVINCIAL DE TERUEL)
   - Description: Este convenio tiene como objetivo financiar actividades de promoción para la Denominación de Origen Protegida Jamón-Paleta de Teruel y la Indicación Geográfica Protegida Cerdo de Teruel en el año 2026.
   - Nominative Grant
