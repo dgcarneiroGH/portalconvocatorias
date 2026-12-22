@@ -1,19 +1,33 @@
 ---
 title: Ayudas para emprendimiento en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 7 ayudas activas en Andalucia para Asociaciones y ong dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: emprendimiento
-count: 4
+count: 7
 publication_date: 2026-11-17
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-emprendimiento
 ---
 
 # Ayudas para emprendimiento en Andalucia para Asociaciones y ong
 
-Ayudas activas (4):
+Ayudas activas (7):
 
+- [SUBVENCIÓN NOMINATIVA CAMPUS INTERNACINALIZACIÓN UNIV ALMERÍA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947096) (AGENCIA EMPRESARIAL PARA LA TRANSFORMACIÓN Y EL DESARROLLO ECONÓMICO)
+  - Description: Subvención nominativa campus internacinalización univ almería. Convocada por Agencia Empresarial Para la Transformación y el Desarrollo Económico (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d3-b7df-f23a60d0619b | Budget: 10.000 € | Reception: 05/12/2026
+- [RESOLUCIÓN DE 2 DE DICIEMBRE DE 2026, POR LA QUE SE CONV. POR EL INST. AND. DE LA MUJER PARA 2027 SUB. EN RÉG. CONC. NO COMP. A LAS UNIVERSIDADES PÚBLICAS. PARA PROMOVER LA EMPLEABILIDAD Y EL EMPRENDIMIENTO DE MUJERES UNIVERSITARIAS, UNIVERGEM, LÍNEA 2.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948053) (INSTITUTO ANDALUZ DE LA MUJER)
+  - Description: Resolución de 2 de diciembre de 2026, por la que se conv. por el Inst. And. de la Mujer para 2027 Sub. en rég. conc. no comp. a las Universidades Públicas. para promover la empleabilidad y el emprendimiento de mujeres universitarias, UNIVERGEM, Línea 2. Convocada por Instituto Andaluz de la Mujer (concesión directa - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento, otros servicios, transporte y almacenamiento. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: actividades artísticas, deportivas y de entretenimiento, otros servicios, transporte y almacenamiento
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8185-a76d-f34d931f5312 | Budget: 750.000 € | Reception: 11/12/2026 | Start: 14/12/2026 | End: 27/01/2027
+- [SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA NO COMPETITIVA,](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949127) (CONSEJERÍA DE UNIVERSIDAD, INDUSTRIA, ENERGÍA E INNOVACIÓN)
+  - Description: Subvenciones para apoyar la creación y consolidación de proyectos de emprendimiento empresarial innovador en el ámbito espacial en Andalucía. Dirigidas a startups que hayan superado el proceso de selección del programa ESA BIC Andalucía.
+  - Requirements: Sociedades mercantiles o personas físicas con constitución de empresa previa a la resolución; Haber superado el proceso de selección del ESA BIC Andalucía; Acreditación mediante certificado emitido y firmado por la Agencia Espacial Europea; Estar al corriente de las obligaciones tributarias; Estar al corriente de las obligaciones con la Seguridad Social; Cumplir los requisitos de la Ley 38/2003 y del TR de la LGHP de la Junta
+  - notion_id: 43e83f94-7b2c-81ef-8114-d7c8449e9a54 | Budget: 240.000 € | Reception: 16/12/2026
 - [PRÓRROGA CONVENIO TIXE 26](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914002) (AYUNTAMIENTO DE DOS HERMANAS)
   - Description: La subvención tiene como objetivo contribuir a la recuperación y mejora de la competitividad del tejido empresarial local a través de actividades programadas por la Asociación para el Desarrollo Empresarial y la Transferencia Tecnológica Tixe.
   - Nominative Grant
