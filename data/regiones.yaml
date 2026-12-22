@@ -1,0 +1,84 @@
+estatal:
+  slug: espana
+  label: "Ámbito estatal"
+  regiones: ["España"]
+
+comunidades:
+  - slug: andalucia
+    label: "Andalucía"
+    propias: ["Andalucia", "Andalucía"]
+    provincias: ["Almería", "Cádiz", "Córdoba", "Granada", "Huelva", "Jaén", "Málaga", "Sevilla"]
+  - slug: aragon
+    label: "Aragón"
+    propias: ["Aragón", "Aragon"]
+    provincias: ["Huesca", "Teruel", "Zaragoza"]
+  - slug: asturias
+    label: "Asturias"
+    propias: ["Principado de asturias", "Asturias"]
+    provincias: []
+  - slug: baleares
+    unidad: islas
+    label: "Illes Balears"
+    propias: ["Illes balears", "Islas baleares"]
+    provincias: ["Mallorca", "Menorca", "Eivissa y formentera", "Ibiza", "Formentera"]
+  - slug: canarias
+    unidad: islas
+    label: "Canarias"
+    propias: ["Canarias"]
+    provincias: ["Las palmas", "Santa cruz de tenerife", "Gran canaria", "Tenerife", "Lanzarote", "Fuerteventura", "La palma", "La gomera", "El hierro"]
+  - slug: cantabria
+    label: "Cantabria"
+    propias: ["Cantabria"]
+    provincias: []
+  - slug: castilla-la-mancha
+    label: "Castilla-La Mancha"
+    propias: ["Castilla la mancha", "Castilla-la mancha"]
+    provincias: ["Albacete", "Ciudad real", "Cuenca", "Guadalajara", "Toledo"]
+  - slug: castilla-y-leon
+    label: "Castilla y León"
+    propias: ["Castilla y león", "Castilla y leon"]
+    provincias: ["Ávila", "Burgos", "León", "Palencia", "Salamanca", "Segovia", "Soria", "Valladolid", "Zamora"]
+  - slug: cataluna
+    label: "Cataluña"
+    propias: ["Cataluña", "Catalunya"]
+    provincias: ["Barcelona", "Girona", "Lleida", "Tarragona"]
+  - slug: ceuta
+    label: "Ceuta"
+    propias: ["Ciudad autonoma de ceuta", "Ciudad autónoma de ceuta", "Ceuta"]
+    provincias: []
+  - slug: comunidad-valenciana
+    label: "Comunidad Valenciana"
+    propias: ["Comunidad valenciana"]
+    provincias: ["Alicante", "Castellón", "Valencia"]
+  - slug: extremadura
+    label: "Extremadura"
+    propias: ["Extremadura"]
+    provincias: ["Badajoz", "Cáceres"]
+  - slug: galicia
+    label: "Galicia"
+    propias: ["Galicia"]
+    provincias: ["A coruña", "Lugo", "Ourense", "Pontevedra"]
+  - slug: la-rioja
+    label: "La Rioja"
+    propias: ["La rioja"]
+    provincias: []
+  - slug: madrid
+    label: "Comunidad de Madrid"
+    propias: ["Comunidad de madrid", "Madrid"]
+    provincias: []
+  - slug: melilla
+    label: "Melilla"
+    propias: ["Melilla", "Ciudad autonoma de melilla", "Ciudad autónoma de melilla"]
+    provincias: []
+  - slug: murcia
+    label: "Región de Murcia"
+    propias: ["Región de murcia"]
+    provincias: ["Murcia"]
+  - slug: navarra
+    label: "Navarra"
+    propias: ["Navarra", "Comunidad foral de navarra"]
+    provincias: []
+  - slug: pais-vasco
+    label: "País Vasco"
+    propias: ["Pais vasco", "País vasco", "Euskadi"]
+    provincias: ["Álava", "Bizkaia", "Gipuzkoa"]

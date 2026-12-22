@@ -41,43 +41,171 @@
             </ul>
         </header>
 
-        <section class="filter-section" aria-labelledby="filter-heading">
-            <h2 id="filter-heading" class="filter-heading">Filtrar Ayudas</h2>
-
-            {{- $regionOptions := slice -}}
-            {{- $benefOptions := slice -}}
-            {{- range where .Site.RegularPages "Section" "grants" -}}
-                {{- with .Params.region -}}
-                    {{- $slug := urlize . -}}
-                    {{- if not (where $regionOptions "slug" $slug) -}}
-                        {{- $regionOptions = $regionOptions | append (dict "slug" $slug "label" .) -}}
-                    {{- end -}}
-                {{- end -}}
-                {{- with .Params.beneficiario -}}
-                    {{- $slug := urlize . -}}
-                    {{- if not (where $benefOptions "slug" $slug) -}}
-                        {{- $benefOptions = $benefOptions | append (dict "slug" $slug "label" .) -}}
-                    {{- end -}}
+        {{- $regCount := dict -}}
+        {{- $regLabel := dict -}}
+        {{- $benefOptions := slice -}}
+        {{- range $grants -}}
+            {{- with .Params.region -}}
+                {{- $s := urlize . -}}
+                {{- $regCount = merge $regCount (dict $s (add (index $regCount $s | default 0) 1)) -}}
+                {{- if not (index $regLabel $s) -}}{{- $regLabel = merge $regLabel (dict $s .) -}}{{- end -}}
+            {{- end -}}
+            {{- with .Params.beneficiario -}}
+                {{- $slug := urlize . -}}
+                {{- if not (where $benefOptions "slug" $slug) -}}
+                    {{- $benefOptions = $benefOptions | append (dict "slug" $slug "label" .) -}}
                 {{- end -}}
             {{- end -}}
+        {{- end -}}
 
-            <div class="filter-group">
-                <h3 class="filter-group-label">Región</h3>
-                <div class="filter-pills" role="radiogroup" aria-label="Filtrar por región">
-                    <button type="button" class="filter-pill is-active" data-action="reset" data-group="region" role="radio" aria-checked="true">Todas</button>
-                    {{ range sort $regionOptions "label" "asc" }}
-                    <button type="button" class="filter-pill" data-group="region" data-value="{{ .slug }}" role="radio" aria-checked="false">{{ .label }}</button>
-                    {{ end }}
+        {{- $estatal := hugo.Data.regiones.estatal -}}
+        {{- $groupDefs := slice (dict "slug" $estatal.slug "label" $estatal.label "propias" $estatal.regiones "provincias" slice) -}}
+        {{- range sort hugo.Data.regiones.comunidades "label" "asc" -}}{{- $groupDefs = $groupDefs | append . -}}{{- end -}}
+
+        {{- $regToCom := dict -}}
+        {{- $groups := slice -}}
+        {{- range $groupDefs -}}
+            {{- $com := .slug -}}
+            {{- $total := 0 -}}
+            {{- range .propias -}}
+                {{- $s := urlize . -}}
+                {{- $regToCom = merge $regToCom (dict $s $com) -}}
+                {{- $total = add $total (index $regCount $s | default 0) -}}
+            {{- end -}}
+            {{- $provs := slice -}}
+            {{- range .provincias -}}
+                {{- $s := urlize . -}}
+                {{- $regToCom = merge $regToCom (dict $s $com) -}}
+                {{- with index $regCount $s -}}
+                    {{- $total = add $total . -}}
+                    {{- $provs = $provs | append (dict "slug" $s "label" (index $regLabel $s) "count" .) -}}
+                {{- end -}}
+            {{- end -}}
+            {{- if gt $total 0 -}}
+                {{- $groups = $groups | append (dict "slug" $com "label" .label "unidad" (.unidad | default "provincias") "count" $total "provs" (sort $provs "label" "asc")) -}}
+            {{- end -}}
+        {{- end -}}
+
+        {{- $otras := slice -}}
+        {{- range $s, $n := $regCount -}}
+            {{- if not (index $regToCom $s) -}}
+                {{- warnf "regiones.yaml: region sin comunidad asignada: %q" (index $regLabel $s) -}}
+                {{- $otras = $otras | append (dict "slug" $s "label" (index $regLabel $s) "count" $n) -}}
+            {{- end -}}
+        {{- end -}}
+
+        <section class="filter-section" aria-labelledby="filter-heading">
+            <div class="filter-header">
+                <div>
+                    <h2 id="filter-heading" class="filter-heading">Filtrar Ayudas</h2>
+                    <p class="filter-subtitle">Encuentra convocatorias públicas activas segmentadas por territorio y tipo de solicitante</p>
                 </div>
+                <button type="button" class="filter-reset" id="filter-reset">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 5V2L8 6l4 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
+                    Restablecer filtros
+                </button>
             </div>
 
-            <div class="filter-group">
-                <h3 class="filter-group-label">Beneficiario</h3>
-                <div class="filter-pills" role="radiogroup" aria-label="Filtrar por beneficiario">
-                    <button type="button" class="filter-pill is-active" data-action="reset" data-group="beneficiario" role="radio" aria-checked="true">Todos</button>
-                    {{ range sort $benefOptions "label" "asc" }}
-                    <button type="button" class="filter-pill" data-group="beneficiario" data-value="{{ .slug }}" role="radio" aria-checked="false">{{ .label }}</button>
-                    {{ end }}
+            <div class="filter-grid">
+                <div class="filter-col filter-col-region">
+                    <span class="filter-label" id="region-label">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                        Región
+                    </span>
+                    <button type="button" class="region-trigger" id="region-trigger" aria-expanded="false" aria-controls="region-panel" aria-labelledby="region-label region-summary">
+                        <span class="region-trigger-main">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="m15 5.1-6-2.1-6 2.3v15.6l6-2.3 6 2.1 6-2.3V2.8l-6 2.3zM15 18.8l-6-2.1V5.2l6 2.1v11.5z"/></svg>
+                            <span id="region-summary" class="region-summary">Toda España</span>
+                        </span>
+                        <svg class="region-chevron" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg>
+                    </button>
+
+                    <div class="region-panel" id="region-panel" hidden>
+                        <div class="region-search">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            <input type="search" id="region-search" placeholder="Buscar provincia o comunidad... (ej. Álava, Teruel, Barcelona)" aria-label="Buscar provincia o comunidad" autocomplete="off">
+                        </div>
+
+                        <label class="region-all">
+                            <span class="region-check-label">
+                                <input type="checkbox" id="region-all" checked>
+                                <span>Toda España</span>
+                            </span>
+                            <span class="region-badge">{{ $totalAyudas }} ayudas</span>
+                        </label>
+
+                        <div class="region-list" id="region-list">
+                            {{- range $groups }}
+                            {{- $gslug := .slug }}
+                            <fieldset class="region-group{{ if not .provs }} region-group-single{{ end }}" data-com="{{ .slug }}">
+                                <legend class="region-group-head">
+                                    <label class="region-com">
+                                        <input type="checkbox" class="region-com-input" data-com="{{ .slug }}" data-label="{{ .label }}">
+                                        <span class="region-com-dot" aria-hidden="true"></span>
+                                        <span class="region-com-name">{{ .label }}</span>
+                                    </label>
+                                    <span class="region-group-meta">{{ if .provs }}{{ len .provs }} {{ if eq (len .provs) 1 }}{{ strings.TrimSuffix "s" .unidad }}{{ else }}{{ .unidad }}{{ end }} · {{ end }}{{ .count }} {{ if eq .count 1 }}página{{ else }}páginas{{ end }}</span>
+                                </legend>
+                                {{- with .provs }}
+                                <div class="region-options">
+                                    {{- range . }}
+                                    <label class="region-opt">
+                                        <input type="checkbox" class="region-opt-input" value="{{ .slug }}" data-com="{{ $gslug }}" data-label="{{ .label }}">
+                                        <span>{{ .label }}</span>
+                                    </label>
+                                    {{- end }}
+                                </div>
+                                {{- end }}
+                            </fieldset>
+                            {{- end }}
+                            {{- with $otras }}
+                            <fieldset class="region-group" data-com="">
+                                <legend class="region-group-head"><span class="region-com-name">Otras</span></legend>
+                                <div class="region-options">
+                                    {{- range . }}
+                                    <label class="region-opt">
+                                        <input type="checkbox" class="region-opt-input" value="{{ .slug }}" data-com="" data-label="{{ .label }}">
+                                        <span>{{ .label }}</span>
+                                    </label>
+                                    {{- end }}
+                                </div>
+                            </fieldset>
+                            {{- end }}
+                            <p class="region-noresults" id="region-noresults" hidden>No hay regiones que coincidan con la búsqueda.</p>
+                        </div>
+
+                        <div class="region-footer">
+                            <span id="region-selected-count">Ninguna región seleccionada</span>
+                            <button type="button" class="region-apply" id="region-apply">Aplicar filtro</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-col filter-col-benef">
+                    <span class="filter-label" id="benef-label">
+                        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg>
+                        Beneficiario
+                    </span>
+                    <div class="benef-card">
+                        <div class="benef-card-head">
+                            <span class="benef-active">Filtro activo: <strong id="benef-active">Todos los perfiles</strong></span>
+                            <button type="button" class="benef-clear" id="benef-clear">Limpiar</button>
+                        </div>
+                        <div class="benef-options" role="radiogroup" aria-labelledby="benef-label">
+                            <label class="benef-opt">
+                                <input type="radio" name="beneficiario" value="" data-label="Todos los perfiles" checked>
+                                <span>Todos los perfiles</span>
+                                <span class="benef-dot" aria-hidden="true"></span>
+                            </label>
+                            {{- range sort $benefOptions "label" "asc" }}
+                            <label class="benef-opt">
+                                <input type="radio" name="beneficiario" value="{{ .slug }}" data-label="{{ .label }}">
+                                <span>{{ .label }}</span>
+                                <span class="benef-dot" aria-hidden="true"></span>
+                            </label>
+                            {{- end }}
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -101,6 +229,7 @@
             {{ with .Params.beneficiario }}{{ $benefSlug = urlize . }}{{ end }}
             <article class="home-grant-card"
                      data-region="{{ $regionSlug }}"
+                     data-comunidad="{{ index $regToCom $regionSlug | default "" }}"
                      data-beneficiario="{{ $benefSlug }}">
                 <a class="home-grant-card-link" href="{{ .RelPermalink }}">
                     <div class="home-grant-card-content">
