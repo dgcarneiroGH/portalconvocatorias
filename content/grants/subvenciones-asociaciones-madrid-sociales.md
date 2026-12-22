@@ -1,18 +1,18 @@
 ---
 title: Ayudas sociales en Comunidad de madrid para Asociaciones y ong
-description: "Recopilatorio de las 33 ayudas activas en Comunidad de madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 32 ayudas activas en Comunidad de madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Comunidad de madrid
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 33
+count: 32
 publication_date: 2026-12-20
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-madrid-sociales
 ---
 
 # Ayudas sociales en Comunidad de madrid para Asociaciones y ong
 
-Ayudas activas (33):
+Ayudas activas (32):
 
 - [CONVENIO FUND.PEGASUS, PYTO. PILOTO “LO QUE NADIE TE CUENTA",PP.DD.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914681) (CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES)
   - Description: Convenio fund.pegasus, pyto. piloto “lo que nadie te cuenta",pp.dd. Convocada por Consejería de Familia, Juventud y Asuntos Sociales (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
@@ -49,12 +49,6 @@ Ayudas activas (33):
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades sanitarias y de servicios sociales
   - Nominative Grant
   - notion_id: 43d83f94-7b2c-81e2-810b-d4b38e30ddcb | Budget: 3000 € | Reception: 25/11/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [CONVENIO DE COLABORACIÓN ENTRE EL EXCMO. AYUNTAMIENTO DE ARROYOMOLINOS Y LA ASOCIACIÓN HERMANDAD DE LA
-PENITENCIA DEL SANTISIMO CRISTO DE LA SALUD DE ARROYOMOLINOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949293) (AYUNTAMIENTO DE ARROYOMOLINOS)
-  - Description: Convenio de colaboración entre el excmo. ayuntamiento de arroyomolinos y la asociación hermandad de la penitencia del santisimo cristo de la salud de arroyomolinos 2026. Convocada por Ayuntamiento de Arroyomolinos (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento. Ámbito: Comunidad de madrid.
-  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
-  - Nominative Grant
-  - notion_id: 43d83f94-7b2c-819c-81be-ffb4460c97aa | Budget: 6000 € | Reception: 17/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [PROGRAMA DE ATENCIÓN INTEGRAL A LA POBLACIÓN TRANSEXUAL DE MADRID](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919366) (ÁREA DE GOBIERNO DE POLÍTICAS SOCIALES, FAMILIA E IGUALDAD)
   - Description: Programa de atención integral a la población transexual de madrid. Convocada por Área de Gobierno de Políticas Sociales, Familia e Igualdad (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Madrid.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Madrid; Sector de actividad: actividades sanitarias y de servicios sociales
