@@ -1,19 +1,24 @@
 ---
 title: Ayudas para educacion y becas en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 20 ayudas activas en Andalucia para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 21 ayudas activas en Andalucia para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
-count: 20
+count: 21
 publication_date: 2026-11-02
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-educacion_y_becas
 ---
 
 # Ayudas para educacion_y_becas en Andalucia para Asociaciones y ong
 
-Ayudas activas (20):
+Ayudas activas (21):
 
+- [CONVENIO ASOC. EL BOMBOROMBILLO: CIRCUITO CENTROS EDUCATIVOS EDUC. VIAL A TRAVÉS DE UNA OBRA TITERES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947959) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Convenio Asoc. El Bomborombillo: Circuito Centros Educativos Educ. Vial a través de una obra Titeres. Convocada por Diputación Provincial de Córdoba (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81ca-abe9-ca88608247a4 | Budget: 5400 € | Reception: 11/12/2026 | Start: 21/09/2026
 - [SUBVENCIONES NOMINATIVAS RED-2026. UNIVERSIDAD DE SEVILLA PARA LA FINANCIACIÓN DEL CENTRO DE DOCUMENTACIÓN EUROPEA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914440) (CONSEJERÍA DE TURISMO Y ANDALUCÍA EXTERIOR)
   - Description: Se concede una subvención nominativa a la Universidad de Sevilla para apoyar el Centro de Documentación Europea, con el objetivo de proporcionar información y formación sobre la Unión Europea a la ciudadanía andaluza y fomentar su participación en la construcción europea.
   - Nominative Grant
