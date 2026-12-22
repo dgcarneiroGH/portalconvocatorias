@@ -1,19 +1,39 @@
 ---
 title: Ayudas sociales en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 5 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 9 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 5
+count: 9
 publication_date: 2026-11-11
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-sociales
 ---
 
 # Ayudas sociales en Andalucia para Asociaciones y ong
 
-Ayudas activas (5):
+Ayudas activas (9):
 
+- [CONVENIO COLABORACION A SUSCRIBIR CON LA ASOCIACIÓN DE VECINOS SAN JOSÉ DEL ARENAL (ALQUILER LOCAL SOCIAL) AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939665) (AYUNTAMIENTO DE CHICLANA DE LA FRONTERA)
+  - Description: Convenio colaboracion a suscribir con la asociación de vecinos san josé del arenal (alquiler local social) año 2026. Convocada por Ayuntamiento de Chiclana de la Frontera (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81f0-9e18-cd0b02b49316 | Budget: 5000 € | Reception: 04/11/2026
+- [CONVENIO COLABORACION A SUSCRIBIR CON LA ASOCIACIÓN DE VECINOS POETA RAFAEL ALBERTI (ALQUILER LOCAL SOCIAL) AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940032) (AYUNTAMIENTO DE CHICLANA DE LA FRONTERA)
+  - Description: Convenio colaboracion a suscribir con la asociación de vecinos poeta rafael alberti (alquiler local social) año 2026. Convocada por Ayuntamiento de Chiclana de la Frontera (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8181-8b84-d94ca6d59e5b | Budget: 5300 € | Reception: 05/11/2026
+- [RESOLUCIÓN DE 2 DE DICIEMBRE DE 2026, DEL IAM POR LA QUE SE CONV.SUBVEN. RÉG.DE CONC.COMP.A ENTIDADES SIN ÁNIMO DE LUCRO PARA LA ATENCIÓN A MUJERES EN SITUACIÓN DE RIESGO DE EXCLUSIÓN SOCIAL Y ESPECIALMENTE VULNERABLES ANTE LA VIOLENCIA DE GÉNERO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948066) (INSTITUTO ANDALUZ DE LA MUJER)
+  - Description: Resolución de 2 de diciembre de 2026, del IAM por la que se conv.subven. rég.de conc.comp.a entidades sin ánimo de lucro para la atención a mujeres en situación de riesgo de exclusión social y especialmente vulnerables ante la Violencia de Género 2027. Convocada por Instituto Andaluz de la Mujer (concesión directa - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales, educación. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: actividades sanitarias y de servicios sociales, educación
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81b3-b306-fe497421317f | Budget: 3.000.000 € | Reception: 11/12/2026 | Start: 01/02/2027 | End: 22/02/2027
+- [CONVENIO ASOCIACIÓN PRO-DERECHOS HUMANOS DE ANDALUCÍA - 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949042) (AYUNTAMIENTO DE CHICLANA DE LA FRONTERA)
+  - Description: Subvención para la Asociación Pro-Derechos Humanos de Andalucía que cubre el funcionamiento y mantenimiento del centro de atención a personas inmigrantes en Chiclana de la Frontera, dirigida a entidades sin ánimo de lucro que prestan servicios comunitarios.
+  - Requirements: Entidad jurídica sin actividad económica; Debe estar al corriente de obligaciones tributarias y de la Seguridad Social; Debe estar ubicada en Andalucía; Debe ser beneficiaria de la subvención municipal; Debe presentar documentación electrónica a través de la ventanilla virtual; Debe justificar la ejecución del proyecto dentro de los plazos establecidos
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d5-89de-eff7308c7e22 | Budget: 9000 € | Reception: 16/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [PRÓRROGA CONVENIO FEDERACIÓN DE ASOCIACIONES DE VECINOS "UNIDAD NAZARENA" 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914200) (AYUNTAMIENTO DE DOS HERMANAS)
   - Description: Subvención destinada a la Federación de Asociaciones Vecinales Unidad Nazarena para apoyar sus actividades de participación ciudadana y colaboración con el Ayuntamiento de Dos Hermanas.
   - Nominative Grant
