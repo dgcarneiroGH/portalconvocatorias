@@ -1,7 +1,7 @@
 ---
-title: Ayudas para urgencias en Comunidad de madrid para Asociaciones y ong
-description: "Recopilatorio de las 19 ayudas activas en Comunidad de madrid para Asociaciones y ong dentro del sector urgencias, con presupuesto y plazos de solicitud."
-region: Comunidad de madrid
+title: Ayudas para urgencias en Madrid para Asociaciones y ong
+description: "Recopilatorio de las 19 ayudas activas en Madrid para Asociaciones y ong dentro del sector urgencias, con presupuesto y plazos de solicitud."
+region: Madrid
 beneficiario: Asociaciones y ong
 tag_seo: urgencias
 count: 19
@@ -10,7 +10,7 @@ last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-madrid-urgencias
 ---
 
-# Ayudas para urgencias en Comunidad de madrid para Asociaciones y ong
+# Ayudas para urgencias en Madrid para Asociaciones y ong
 
 Ayudas activas (19):
 

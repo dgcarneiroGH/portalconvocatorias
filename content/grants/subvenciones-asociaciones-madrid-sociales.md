@@ -1,7 +1,7 @@
 ---
-title: Ayudas sociales en Comunidad de madrid para Asociaciones y ong
-description: "Recopilatorio de las 32 ayudas activas en Comunidad de madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
-region: Comunidad de madrid
+title: Ayudas sociales en Madrid para Asociaciones y ong
+description: "Recopilatorio de las 32 ayudas activas en Madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+region: Madrid
 beneficiario: Asociaciones y ong
 tag_seo: sociales
 count: 32
@@ -10,7 +10,7 @@ last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-madrid-sociales
 ---
 
-# Ayudas sociales en Comunidad de madrid para Asociaciones y ong
+# Ayudas sociales en Madrid para Asociaciones y ong
 
 Ayudas activas (32):
 
