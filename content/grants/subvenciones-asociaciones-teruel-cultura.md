@@ -1,0 +1,162 @@
+---
+title: Ayudas para cultura en Teruel para Asociaciones y ong
+description: "Recopilatorio de las 29 ayudas activas en Teruel para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+region: Teruel
+beneficiario: Asociaciones y ong
+tag_seo: cultura
+count: 29
+publication_date: 2026-12-21T11:01:37.069Z
+last_update_date: 2026-12-21
+slug: subvenciones-asociaciones-teruel-cultura
+---
+
+# Ayudas para cultura en Teruel para Asociaciones y ong
+
+Ayudas activas (29):
+
+- [CONVENIO CON ASOCIACIÓN CULTURAL SANTA OROSIA DE CALAMOCHA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911805) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Financia la realización de actividades artísticas, deportivas y de entretenimiento en Calamocha mediante una subvención dineraria sin contraprestación, dirigida a la Asociación Cultural Santa Orosia y, en general, a personas jurídicas que no desarrollen actividad económica.
+  - Requirements: Ser persona jurídica sin actividad económica; Desarrollar actividades artísticas, deportivas o de entretenimiento; Estar ubicada o actuar en el municipio de Calamocha, Teruel
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81e2-b80a-ea5b0d190ff8 | Budget: 2500 € | Reception: 10/06/2026
+- [CONVENIO ASOCIACIÓN BATALLA DE CUTANDA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911841) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Financia parcialmente los gastos de la recreación histórica que organiza la Asociación Batalla de Cutanda en junio, dentro del programa cultural del Ayuntamiento de Calamocha. Está dirigida a la entidad sin ánimo de lucro que desarrolla actividades artísticas y culturales en Cutanda (Teruel).
+  - Requirements: Ser persona jurídica sin actividad económica; Tener domicilio en Cutanda, municipio de Calamocha, Teruel; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Presentar memoria explicativa, presupuesto detallado y financiación de la actividad; Declarar no estar incursa en procedimientos de cobro por vía de apremio del Ayuntamiento; Destinar íntegramente la ayuda a la recreación histórica de junio; Justificar los gastos mediante cuenta justificativa antes del 31 de octubre de 2026; No superar el 100 % de cofinanciación con fondos propios u otras subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8101-8a90-f2736312754a | Budget: 600 € | Reception: 10/06/2026
+- [CONVENIO ASOCIACIÓN CULTURAL MÍO CID 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911940) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Financia parte de los gastos de las actuaciones de la Asociación Cultural Mío Cid durante 2026 para promover eventos culturales y turísticos en Calamocha.
+  - Requirements: Asociación Cultural Mío Cid (entidad sin ánimo de lucro); Ubicación en El Poyo del Cid, Calamocha; Estar al corriente de obligaciones tributarias con el Ayuntamiento de Calamocha; No estar incurso en procedimientos de cobro por vía de apremio con el Ayuntamiento de Calamocha; Desarrollar actividades lúdicas, culturales y deportivas
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8166-8486-f1d25e637007 | Budget: 3000 € | Reception: 10/06/2026
+- [CONVENIO ASOCIACIÓN CULTURAL SAN ANTONIO ABAD DE CALAMOCHA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/911990) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Esta convocatoria financia parcialmente los gastos derivados de las actuaciones para la recuperación de la festividad de San Antón en la localidad de Calamocha. Va dirigida específicamente a la Asociación Cultural San Antonio Abad de Calamocha.
+  - Requirements: Beneficiario específico: Asociación Cultural San Antonio Abad de Calamocha; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de obligaciones fiscales con el Ayuntamiento de Calamocha; No estar incurso en procedimientos de cobro por vía de apremio de deudas con el Ayuntamiento; Cumplir los requisitos generales del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-817a-b61f-ef25e34d5d35 | Budget: 500 € | Reception: 10/06/2026
+- [CONVENIO ASOCIACIÓN CULTURAL PEÑA LA UNIÓN DE CALAMOCHA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/912037) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Esta convocatoria financia parcialmente los gastos derivados de las actividades culturales, lúdicas y festivas desarrolladas por la Asociación Cultural Peña La Unión a lo largo del año 2026. Está dirigida específicamente a dicha entidad sin ánimo de lucro en el municipio turolense de Calamocha.
+  - Requirements: Entidad sin ánimo de lucro; Ubicación en Calamocha; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No tener deudas pendientes por vía de apremio con el Ayuntamiento de Calamocha; Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-818e-af8c-db5dfb83e7b4 | Budget: 11.700 € | Reception: 10/06/2026
+- [CONVENIO DE COLABORACIÓN ENTRE LA COMARCA COMUNIDAD DE TERUEL Y EL EXCMO. AYUNTAMIENTO DE TORRELACÁRCEL EN LA CELEBRACIÓN DE LA III EDICIÓN DEL FESTIVAL CÁRCEL ROCK](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927015) (COMARCA DE COMUNIDAD DE TERUEL)
+  - Description: Subvención directa instrumental mediante convenio con el Ayuntamiento de Torrelacárcel para financiar la organización y celebración de la III edición del Festival de música Cárcel Rock.
+  - Requirements: Ser el Ayuntamiento de Torrelacárcel; No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones; Hallarse al corriente de las obligaciones con la Comarca Comunidad de Teruel; Estar al corriente de las obligaciones tributarias y frente a la Seguridad Social; Haber cumplido y justificado adecuadamente las subvenciones recibidas de la comarca en el ejercicio anterior; Estar al corriente en la rendición de cuentas a la Cámara de Cuentas de Aragón; Presentar el acuerdo del órgano de gobierno que apruebe la firma del convenio
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8133-9d49-e869dc3ec290 | Budget: 1500 € | Reception: 31/08/2026
+- [CONVENIO DE COLABORACIÓN ENTRE LA COMARCA COMUNIDAD DE TERUEL Y EL EXCMO. AYUNTAMIENTO DE LIBROS EN LA CELEBRACIÓN DE LA VI EDICIÓN DEL FESTIVAL LITERARIO MI
+PUEBLOS LEE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927061) (COMARCA DE COMUNIDAD DE TERUEL)
+  - Description: Financia la organización de la VI edición del Festival Literario "Mi Pueblos Lee" en la comarca de Teruel, mediante una subvención dineraria sin contraprestación. Está dirigida a entidades sin ánimo de lucro del sector cultural que desarrollen actividades artísticas, deportivas o de entretenimiento en Teruel.
+  - Requirements: Ser persona jurídica sin actividad económica; No estar incurso en causas de exclusión del artículo 13 de la Ley 38/2003; Estar al corriente de obligaciones con la Comarca Comunidad de Teruel; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No haber incumplido la justificación de subvenciones anteriores de la misma finalidad; Tener la cuenta al día ante la Cámara de Cuentas de Aragón y haber adoptado medidas de racionalización; Contar con acuerdo del órgano de gobierno que autorice la firma del convenio; Tener domicilio o sede en la comarca de Teruel
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81cf-a1bf-ced8283ac8fe | Budget: 3000 € | Reception: 31/08/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CULTURAL AMIGOS DE LECHAGO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927496) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Convenio de colaboración entre el ayuntamiento de calamocha y la asociación cultural amigos de lechago 2026. Convocada por Ayuntamiento de Calamocha (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento. Ámbito: Teruel.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Teruel; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8171-a74a-da0bcbd103b2 | Budget: 500 € | Reception: 02/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CORAL CALAMOCHA JILOCA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927580) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Concesión directa dirigida a la Asociación Coral Calamocha-Jiloca para financiar los gastos de sus clases de formación y actuaciones realizadas durante el año 2026 en el municipio de Calamocha.
+  - Requirements: Ser la Asociación Coral Calamocha-Jiloca; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones fiscales con el Ayuntamiento de Calamocha; No tener deudas contraídas en vía de apremio con el Ayuntamiento de Calamocha; Cumplir los requisitos previstos en el artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81a5-bc79-ff7143a2d67e | Budget: 3000 € | Reception: 02/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CULTURAL SANTA SOFÍA DE CUENCABUENA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927587) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Esta subvención del Ayuntamiento de Calamocha financia los gastos derivados de las actuaciones culturales, lúdicas y deportivas realizadas en Cuencabuena durante 2026. Está dirigida a la Asociación Cultural Santa Sofía de Cuencabuena.
+  - Requirements: Ser la Asociación Cultural Santa Sofía de Cuencabuena; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones fiscales y deudas en apremio con el Ayuntamiento de Calamocha; Cumplir los requisitos fijados en el artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-819a-a1b9-e89e2e4409da | Budget: 300 € | Reception: 02/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CULTURAL ENLUQUECIDOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927596) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: El convenio financia la organización del V Festival Enluquecidos en Calamocha, apoyando a la Asociación Cultural Enluquecidos, entidad sin ánimo de lucro, para la promoción de actividades culturales en Teruel.
+  - Requirements: Entidad sin ánimo de lucro, no desarrolla actividad económica.; Domicilio en Luco de Jiloca, municipio de Calamocha, Teruel.; Al corriente de obligaciones tributarias y con la Seguridad Social.; No estar sujeto a prohibiciones para beneficiario (art.13 LGS).; Presentar solicitud de subvención mediante instancia del Presidente o representante.; Incluir memoria explicativa, presupuesto detallado y financiación.; Presentar cuenta justificativa antes del 31 de octubre de 2026.
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81ee-adbe-f346c4ba1022 | Budget: 3000 € | Reception: 02/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CULTURAL SANTO CRISTO DE CALAMOCHA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927683) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Subvención directa del Ayuntamiento de Calamocha destinada a la Asociación Cultural Santo Cristo de Calamocha para sufragar parte de los gastos de las actividades y festividades del barrio del Santo Cristo durante 2026.
+  - Requirements: Ser la Asociación Cultural Santo Cristo de Calamocha; Estar al corriente de las obligaciones tributarias, con la Seguridad Social y con el Ayuntamiento de Calamocha; Cumplir los requisitos para obtener la condición de beneficiario según el artículo 13 de la Ley General de Subvenciones; No estar incurso en procedimientos de cobro por vía de apremio de deudas con el Ayuntamiento de Calamocha
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8156-b3be-eb628464570e | Budget: 3500 € | Reception: 03/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA ASOCIACIÓN PEÑA EL CACHIRULO “JOSÉ LUIS IRANZO”, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931071) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Subvención directa destinada a la Asociación Peña El cachirulo José Luis Iranzo para financiar el desarrollo de sus actividades de promoción y enseñanza de la cultura musical aragonesa en el municipio de Andorra durante el año 2026.
+  - Requirements: Ser la Asociación Peña El cachirulo José Luis Iranzo; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Aportar al menos el 20 por ciento de la financiación de las actuaciones subvencionadas
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81b6-b515-cb811d9d1fe6 | Budget: 3000 € | Reception: 22/09/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ALCORISA Y LA ASOCIACIÓN PEÑA CLUB PARAÍSO CARACAS.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933813) (AYUNTAMIENTO DE ALCORISA)
+  - Description: Subvención nominativa para la Asociación Peña Club Paraíso Caracas destinada a fomentar actividades culturales en Alcorisa. Financia los gastos ordinarios derivados del funcionamiento y las actividades de interés general de la entidad en el ámbito local.
+  - Requirements: Asociación Peña Club Paraíso Caracas; Persona jurídica que no desarrolla actividad económica; Estar al corriente de las obligaciones tributarias con el Ayuntamiento y la Agencia Tributaria; Estar al corriente de las obligaciones con la Seguridad Social; No ser deudor por resolución de procedencia de reintegro; Realizar actividades culturales de interés general o utilidad pública en el ámbito local de Alcorisa
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8150-9437-d4d2f02233f1 | Budget: 8000 € | Reception: 06/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA JUNTA LOCAL DE LA SEMANA SANTA DE ANDORRA, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934167) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Concesión directa de una subvención a la Junta Local de la Semana Santa de Andorra para financiar sus actividades propias durante 2026. El objetivo es promocionar la Semana Santa local y el mantenimiento de su museo como recurso turístico y cultural.
+  - Requirements: Ser la Junta Local de la Semana Santa de Andorra; Ser una entidad sin ánimo de lucro; Estar al corriente de las obligaciones tributarias con Hacienda; Estar al corriente de las obligaciones con la Seguridad Social; Realizar actividades de promoción de la Semana Santa y mantenimiento del Museo en Andorra; Incluir el escudo del Ayuntamiento en la publicidad y documentación de las actividades financiadas; No incurrir en gastos excluidos como inversiones o pagos en efectivo
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81e2-9cec-dd26b8c00475 | Budget: 3300 € | Reception: 07/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y EL CENTRO DE ESTUDIOS LOCALES DE ANDORRA CELAN, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934281) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Financiación del programa de actividades del Centro de Estudios Locales de Andorra CELAN durante el ejercicio 2026, dirigidas a la promoción de los valores socio-culturales e históricos de Andorra.
+  - Requirements: Ser el Centro de Estudios Locales de Andorra CELAN; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Financiar al menos el veinte por ciento del coste total de las actuaciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81c5-802c-f080df045d0f | Budget: 7500 € | Reception: 08/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA ASOCIACIÓN CULTURAL POZO SAN JUAN, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934287) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Subvención directa del Ayuntamiento de Andorra a la Asociación Cultural Pozo San Juan para financiar el desarrollo de sus actividades de conservación y promoción del patrimonio minero-industrial durante el año 2026.
+  - Requirements: Ser la Asociación Cultural Pozo San Juan; Financiar al menos el 20 por ciento del coste total de las actuaciones; Estar al corriente de las obligaciones con Hacienda y la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81c8-bbed-d93548990b9e | Budget: 1000 € | Reception: 08/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA ASOCIACIÓN CULTURAL COFRADÍA DE SANTA BÁRBARA DE ANDORRA, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934291) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Esta subvención financia el desarrollo de actividades culturales de la Asociación Cultural Cofradía de Santa Bárbara de Andorra durante el año 2026, destinadas a promover la tradición y celebración de Santa Bárbara en el municipio.
+  - Requirements: Ser la Asociación Cultural Cofradía de Santa Bárbara de Andorra.; Estar al corriente de las obligaciones con la Seguridad Social y con Hacienda Pública.; Aportar al menos el 20% de la financiación de las actuaciones subvencionadas.
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81b1-a7b8-e711cf0cf6a7 | Budget: 1500 € | Reception: 08/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE COMARCA “COMUNIDAD DE TERUEL” Y LA ASOCIACIÓN CULTURAL GAIRE PARA LA CELEBRACIÓN DE LA XVIII EDICIÓN DEL FESTIVAL DE ARTES ESCÉNICAS GAIRE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934313) (COMARCA DE COMUNIDAD DE TERUEL)
+  - Description: Financiación de los gastos de organización y celebración de la XVIII edición del Festival de Artes Escénicas Gaire, dirigida específicamente a la Asociación Cultural Gaire.
+  - Requirements: Ser la Asociación Cultural Gaire como entidad beneficiaria firmante del convenio; No incurrir en las prohibiciones del artículo 13 de la Ley General de Subvenciones; Hallarse al corriente de las obligaciones tributarias y con la Seguridad Social; Estar al corriente de las obligaciones con la Comarca Comunidad de Teruel; Haber cumplido y justificado correctamente las subvenciones concedidas anteriormente por la comarca
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8103-b006-ce814e0f741f | Budget: 8000 € | Reception: 08/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA ASOCIACIÓN CULTURAL “SEDETANOS DEL CABO”, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934330) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Andorra y la Asociación Cultural Sedetanos del Cabo para financiar actividades de promoción cultural y turística del poblado íbero en 2026.
+  - Requirements: Ser la Asociación Cultural Sedetanos del Cabo; Entidad sin ánimo de lucro; Desarrollar actividades de promoción cultural y turística; Estar al corriente de pagos con la Seguridad Social; Estar al corriente de obligaciones tributarias; No superar el 80% del coste total con la subvención
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-816f-bcf9-d7c84c8594e1 | Budget: 1000 € | Reception: 08/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN CULTURAL ZARRAGONES DE LUCO DE JILOCA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934568) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Calamocha y la Asociación Cultural Zarragones de Luco de Jiloca para sufragar los gastos de la recuperación de la fiesta de carnaval en 2026.
+  - Requirements: Ser la Asociación Cultural Zarragones de Luco de Jiloca; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; No estar incurso en procedimientos de cobro por vía de apremio con el Ayuntamiento
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-810d-b2a6-d9a2804bdcd6 | Budget: 1000 € | Reception: 09/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN DE MUJERES SANTA MARÍA LA MAYOR DE CALAMOCHA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934613) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Subvención para sufragar los gastos de las actividades culturales y de edición de la revista de la Asociación de Mujeres Santa María La Mayor de Calamocha en 2026.
+  - Requirements: Ser la Asociación de Mujeres Santa María La Mayor de Calamocha; Estar al corriente de las obligaciones tributarias y de la Seguridad Social; No tener deudas en vía de apremio con el Ayuntamiento de Calamocha; Cumplir con los requisitos del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-810c-aa46-e04ad04d7406 | Budget: 1430 € | Reception: 09/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE ANDORRA (TERUEL) Y LA COFRADÍA CRISTO DE LOS TAMBORES Y BOMBOS DE ANDORRA, PARA EL DESARROLLO DE ACTIVIDADES PROPIAS DE LA ASOCIACIÓN, EN EL EJERCICIO DE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/936680) (AYUNTAMIENTO DE ANDORRA)
+  - Description: Subvención directa del Ayuntamiento de Andorra para financiar la confección de un nuevo estandarte de la Cofradía Cristo de los Tambores y Bombos, entidad sin ánimo de lucro dedicada a actividades culturales y religiosas.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar al corriente de pagos con la Seguridad Social y Hacienda; Destinar la subvención exclusivamente a la confección del estandarte
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8171-93cb-d6df4a9d9439 | Budget: 3100 € | Reception: 21/10/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN SAN BARTOLOMÉ DE VALVERDE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940503) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Esta convocatoria financia parcialmente los gastos derivados de las actuaciones culturales realizadas en Valverde por la Asociación Cultural San Bartolomé a lo largo del año 2026. Va dirigida a esta entidad sin ánimo de lucro del municipio turolense de Calamocha.
+  - Requirements: Entidades sin ánimo de lucro; Ubicación en Valverde o municipio de Calamocha; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Estar al corriente de obligaciones fiscales con el Ayuntamiento de Calamocha; No estar incurso en procedimientos de cobro por vía de apremio de deudas con el Ayuntamiento; Cumplir los requisitos del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8121-a6fb-d2c6471b1e8f | Budget: 200 € | Reception: 06/11/2026
+- [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAMOCHA Y LA ASOCIACIÓN SANTA BÁRBARA Y NATIVIDAD DE COLLADOS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940513) (AYUNTAMIENTO DE CALAMOCHA)
+  - Description: Esta convocatoria financia parcialmente los gastos derivados de las actuaciones culturales y turísticas realizadas en Collados por la Asociación Cultural Santa Bárbara y Natividad. Va dirigida a esta entidad sin ánimo de lucro para colaborar en la difusión y promoción de su programa de actos.
+  - Requirements: Entidad sin ánimo de lucro; Asociación Cultural Santa Bárbara y Natividad de Collados; Actividad desarrollada en Collados y Calamocha; Estar al corriente de las obligaciones fiscales con el Ayuntamiento de Calamocha; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No estar incurso en procedimientos de cobro por vía de apremio de deudas con el Ayuntamiento de Calamocha
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81a2-8a56-ee1335f4809c | Budget: 500 € | Reception: 06/11/2026
+- [CONVENIO NOMINATIVO GUMMA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944258) (AYUNTAMIENTO DE ALCAÑIZ)
+  - Description: Esta convocatoria financia los gastos corrientes para la realización del festival de música "Gumma" 2026 en Alcañiz. Va dirigida a la entidad mercantil JSA Futura Producciones S.L. como subvención nominativa.
+  - Requirements: Ser la entidad beneficiaria nominativa JSA Futura Producciones S.L.; No estar incurso en las prohibiciones del artículo 13 de la Ley General de Subvenciones; Estar al corriente de obligaciones tributarias con el Ayuntamiento, Hacienda estatal y autonómica; Estar al corriente de obligaciones con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81c5-ab33-ddf62779f46a | Budget: 8470 € | Reception: 24/11/2026
+- [CONVENIO NOMINATIVO CORO CIUDAD DE ALCAÑIZ 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944260) (AYUNTAMIENTO DE ALCAÑIZ)
+  - Description: Esta convocatoria financia actividades destinadas al fomento de la música coral y la promoción del patrimonio cultural en Alcañiz. Va dirigida específicamente a la Asociación Coro Ciudad de Alcañiz en régimen de concesión directa.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Estar al corriente de pago con la Agencia Estatal de Administración Tributaria; Estar al corriente de pago con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8166-bc42-ca2c2ea5b60e | Budget: 2000 € | Reception: 24/11/2026
+- [CONVENIO DE COLABORACIÓN CACHIRULO. AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944262) (AYUNTAMIENTO DE ALCAÑIZ)
+  - Description: Esta ayuda financia los gastos corrientes destinados a la promoción de la cultura aragonesa. Está dirigida específicamente a la Asociación Aragonesa El Cachirulo Teresa Salvo mediante concesión directa.
+  - Requirements: Ser la Asociación Aragonesa El Cachirulo Teresa Salvo; Persona jurídica que no desarrolla actividad económica
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-8136-a676-d663c844d443 | Budget: 8000 € | Reception: 24/11/2026
+- [CONVENIO DE COLABORACIÓN ASOCIACIÓN MUSICAL LIRA ALCAÑIZANA. AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944264) (AYUNTAMIENTO DE ALCAÑIZ)
+  - Description: Financia los gastos corrientes de la Asociación Unión Musical Lira Alcañizana para el año 2026 en el ámbito de la promoción cultural. Está dirigida específicamente a dicha asociación mediante concesión directa.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Asociación Unión Musical Lira Alcañizana
+  - Nominative Grant
+  - notion_id: 43d83f94-7b2c-81a1-91e0-c0b7d7e674d7 | Budget: 15.000 € | Reception: 24/11/2026

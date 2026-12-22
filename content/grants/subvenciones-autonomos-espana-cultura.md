@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en España para Pyme y autónomos
-description: "Recopilatorio de las 9 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 7 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: cultura
-count: 9
+count: 7
 publication_date: 2026-12-06
-last_update_date: 2026-12-09
+last_update_date: 2026-12-21
 slug: subvenciones-autonomos-espana-cultura
 ---
 
 # Ayudas para cultura en España para Pyme y autónomos
 
-Ayudas activas (9):
+Ayudas activas (7):
 
 - [CONVENIO REGULADOR DE LA SUBVENCIÓN DIRECTA A LA ASOCIACIÓN CASINO MENESTRAL FIGUERENC EN MOTIVO DE LA ORGANIZACIÓN DEL EVENTO “FIRA 1 DE MAIG” DE FIGUERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931045) (AYUNTAMIENTO DE FIGUERES)
   - Description: Esta subvención tiene como objetivo principal apoyar la organización de la Fira 1 de maig en Figueres, promoviendo la dinamización del comercio y la economía local a través de eventos culturales y tradicionales.
@@ -29,9 +29,6 @@ Ayudas activas (9):
   - Description: Esta ayuda tiene como objetivo fomentar la participación de galerías de arte en ferias de arte contemporáneo internacionales, promoviendo la exhibición de artistas de nacionalidad española y proyectos que integren la igualdad de género.
   - Requirements: Galerías de arte con proyectos que incluyan artistas españoles; Proyectos expositivos realizados en sedes en España; Cumplir criterios de proyección nacional e internacional
   - notion_id: 42c83f94-7b2c-8149-80ec-fbc7074d891b | Budget: 300.000 € | Reception: 25/11/2026 | Start: 30/11/2026 | End: 22/12/2026
-- [RESOLUCIÓN DE 25 DE NOVIEMBRE DE 2026, DEL INSTITUTO DE LA CINEMATOGRAFÍA Y DE LAS ARTES AUDIOVISUALES, POR LA QUE SE CONVOCAN AYUDAS PARA LA PARTICIPACIÓN DE PELÍCULAS ESPAÑOLAS EN FESTIVALES CELEBRADOS ENTRE OCTUBRE DE 2026 Y SEPTIEMBRE DE 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944809) (INSTITUTO DE LA CINEMATOGRAFÍA Y DE LAS ARTES AUDIOVISUALES)
-  - Description: Convocatoria de ayudas para la participación de películas españolas en festivales internacionales de prestigio, con el objetivo de difundir los valores culturales y artísticos del cine español y subvencionar gastos de participación y promoción.
-  - notion_id: 42c83f94-7b2c-8133-982b-fbea39f9be02 | Budget: 800.000 € | Reception: 25/11/2026 | Start: 01/02/2027 | End: 10/12/2026
 - [RESOLUCIÓN DE 26 DE NOVIEMBRE DE 2026 DEL INSTITUTO DE LA CINEMATOGRAFÍA Y DE LAS ARTES AUDIOVISUALES POR LA QUE SE CONVOCAN AYUDAS A LA DISTRIBUCIÓN DE PELÍCULAS DE LARGOMETRAJE Y CONJUNTOS DE CORTOMETRAJES COMUNITARIOS E IBEROAMERICANOS PARA EL AÑO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945164) (INSTITUTO DE LA CINEMATOGRAFÍA Y DE LAS ARTES AUDIOVISUALES)
   - Description: Convocatoria de ayudas para la distribución de películas de largometraje y cortometrajes comunitarios e iberoamericanos en salas de cine en España, con el objetivo de subvencionar hasta el 50% de ciertos costes asociados a la distribución, incluyendo accesibilidad para personas con discapacidad.
   - Requirements: Las películas solicitantes deben cumplir con medidas de accesibilidad universal.
@@ -43,7 +40,3 @@ Ayudas activas (9):
   - Description: Esta subvención tiene como objetivo aumentar la dotación del fondo de provisiones técnicas de CREA SGR para reforzar la solvencia de la sociedad y permitir un mejor acceso a la financiación por parte de las pymes del sector audiovisual.
   - Nominative Grant
   - notion_id: 42c83f94-7b2c-81be-9fd7-de1ce4413bc2 | Budget: 1.000.000 € | Reception: 23/11/2026
-- [ACUERDO DE LA JUNTA DE GOBIERNO LOCAL DE 23-10-2026, POR EL QUE SE APRUEBAN LAS BASES REGULADORAS QUE HAN DE REGIR EL IV CONCURSO DEL CARTEL DE LA SEMANA SANTA DEL ALCALÁ DE HENARES DE 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939550) (AYUNTAMIENTO DE ALCALÁ DE HENARES)
-  - Description: El IV concurso del Cartel de la Semana Santa de Alcalá de Henares tiene como objetivo seleccionar el cartel anunciador para el año 2027, invitando a participantes a presentar obras originales e inéditas relacionadas con la temática de la Semana Santa.
-  - Requirements: Cualquier persona física mayor de edad puede participar.; Personas mayores de 16 años pueden participar con autorización de un padre, madre o tutor legal.; Se puede presentar un máximo de tres obras.; Las obras deben ser originales e inéditas.
-  - notion_id: 42783f94-7b2c-81de-b78f-fde78ae6c884 | Budget: 1500 € | Reception: 03/11/2026 | Start: 04/11/2026 | End: 15/12/2026
