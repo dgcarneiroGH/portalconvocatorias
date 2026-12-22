@@ -5,7 +5,7 @@ region: Aragon
 beneficiario: Asociaciones y ong
 tag_seo: pueblo
 count: 64
-publication_date: 2026-12-22T10:59:42.720Z
+publication_date: 2026-12-22
 last_update_date: 2026-12-22
 slug: subvenciones-aragon-asociaciones-pueblo
 ---
