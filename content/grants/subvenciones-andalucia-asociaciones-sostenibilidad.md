@@ -1,19 +1,24 @@
 ---
 title: Ayudas para sostenibilidad en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 3 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sostenibilidad, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sostenibilidad, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: sostenibilidad
-count: 3
+count: 4
 publication_date: 2026-11-22
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-sostenibilidad
 ---
 
 # Ayudas para sostenibilidad en Andalucia para Asociaciones y ong
 
-Ayudas activas (3):
+Ayudas activas (4):
 
+- [SUBV.NOMINATIVA 2026 ASOCI.EDUC.AMBIENTAL Y CONSUMIDOR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947091) (CONSEJERÍA DE TURISMO, JUSTICIA, DESREGULACIÓN Y ADMINISTRACIÓN LOCAL)
+  - Description: Subv.Nominativa 2026 Asoci.Educ.Ambiental y Consumidor. Convocada por Consejería de Turismo, Justicia, Desregulación y Administración Local (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento, otros servicios, transporte y almacenamiento. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: actividades artísticas, deportivas y de entretenimiento, otros servicios, transporte y almacenamiento
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8135-8cb6-c18dba69fdce | Budget: 80.000 € | Reception: 04/12/2026
 - [CONVENIO ASOCIACIÓN ANDALUZA DE MUJERES DE LOS MEDIOS AUDIOVISUALES (AAMMA) 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928459) (AYUNTAMIENTO DE CHICLANA DE LA FRONTERA)
   - Description: Esta subvención tiene como objetivo apoyar proyectos que promuevan la innovación y el desarrollo sostenible en distintas áreas de actividad económica en España.
   - Nominative Grant
