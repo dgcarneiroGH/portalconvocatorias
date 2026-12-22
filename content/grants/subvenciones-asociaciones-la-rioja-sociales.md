@@ -1,0 +1,245 @@
+---
+title: Ayudas sociales en La rioja para Asociaciones y ong
+description: "Recopilatorio de las 46 ayudas activas en La rioja para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+region: La rioja
+beneficiario: Asociaciones y ong
+tag_seo: sociales
+count: 46
+publication_date: 2026-12-22
+last_update_date: 2026-12-22
+slug: subvenciones-asociaciones-la-rioja-sociales
+---
+
+# Ayudas sociales en La rioja para Asociaciones y ong
+
+Ayudas activas (46):
+
+- [CONVENIO FUNDACIÓN FRANCISCA BRETÓN. ADECUACIÓN SEDE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949785) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación de la adecuación de la sede de la Fundación Francisca Bretón Ibáñez para potenciar sus proyectos sociales y de estimulación dirigidos a personas desfavorecidas en La Rioja.
+  - Requirements: Ser la Fundación Francisca Bretón Ibáñez; Tener la sede a adecuar ubicada en la Comunidad Autónoma de La Rioja; Integrar la perspectiva de género en la ejecución del proyecto; No incurrir en prácticas discriminatorias por razón de género sancionadas en firme
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8101-972f-c775d2b0931b | Budget: 120.000 € | Reception: 18/12/2026
+- [CONVENIO MDAD VIRGEN ALLENDE. PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918172) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convocatoria para financiar programas e inversiones de la red básica de servicios sociales de primer nivel en La Rioja, dirigida a entidades jurídicas sin actividad económica.
+  - Requirements: Entidades jurídicas sin actividad económica en La Rioja; Deben cumplir obligaciones tributarias y de Seguridad Social; Deben presentar declaración responsable de cumplimiento de normativa de protección infantil; El personal con contacto con menores debe tener certificación negativa del Registro Central de Delincuentes Sexuales; Se excluyen entidades con antecedentes de delitos sexuales
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-813d-9451-fbb80e16a0cd | Budget: 1.264.568 € | Reception: 09/07/2026
+- [CONVENIO MDAD. ALHAMA LINARES PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918173) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio Mdad. Alhama Linares Programas Servicios Sociales. El objeto del mismo, es el establecimiento de un marco estable de colaboración para la prestación de los servicios sociales de primer nivel, garantizando la prestación de los mismos, a través de la participación en la financiación conjunta de programas en el ámbito de la convivencia personal y de la integración social. Convocada por Consejería de Salud y Políticas Sociales (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de servicios sociales sin alojamiento. Ámbito: La Rioja.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: La Rioja; Sector de actividad: Actividades de servicios sociales sin alojamiento
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81bd-8904-ec6fce130e74 | Budget: 1.988.890,72 € | Reception: 09/07/2026
+- [CONVENIO MDAD INTERMUNICIPAL VALVANERA.FINANCIACIÓN PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918174) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio de financiación de programas de Servicios Sociales dirigido a la Mancomunidad Intermunicipal de Valvanera en La Rioja.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar ubicada en La Rioja; Ser la Mancomunidad Intermunicipal de Valvanera
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81eb-9b19-cddd7e35fe18 | Budget: 479.527,43 € | Reception: 09/07/2026
+- [CONVENIO MDAD VALLE DE OCÓN. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918874) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financia los gastos de personal de entidades sin ánimo de lucro del sector educativo que desarrollen servicios sociales y de promoción social en La Rioja.
+  - Requirements: Ser persona jurídica que no ejerza actividad económica; Desarrollar actividad en el sector educación; Estar ubicada o tener sede en La Rioja; Destinar la subvención exclusivamente a gastos de personal
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-812e-8919-c158a983044c | Budget: 118.340,05 € | Reception: 13/07/2026
+- [CONVENIO MDAD VALLE DE OCÓN.FINANCIACIÓN PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/918876) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y la Mancomunidad Valle de Ocón para financiar programas e inversiones de la red básica de primer nivel del sistema de servicios sociales en la comunidad autónoma.
+  - Requirements: Ser la Mancomunidad Valle de Ocón o entidad local competente en servicios sociales de La Rioja; Desarrollar actividades de servicios sociales de primer nivel en el ámbito territorial de La Rioja; Presentar declaración responsable de cumplimiento de normativa de protección de menores si aplica
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-810b-852a-f0f0802d1725 | Budget: 621.417 € | Reception: 13/07/2026
+- [CONVENIO AYTO. NÁJERA.FINANCIACIÓN PROGRAMAS SERVICIOS SOCIALES.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/919624) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia programas e inversiones de la red básica de servicios sociales del Ayuntamiento de Nájera. El objetivo es garantizar la atención a la ciudadanía y la prevención de situaciones de riesgo social en el ámbito territorial de La Rioja.
+  - Requirements: Ser el Ayuntamiento de Nájera; Presentar declaración responsable sobre la acreditación negativa del Registro Central de delincuentes sexuales para personal que trabaje con menores; Cumplir con la normativa de voluntariado y protección integral a la infancia y adolescencia; Justificar los gastos realizados en los plazos establecidos
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-816f-abda-f9ec3831fbb7 | Budget: 215.049,52 € | Reception: 16/07/2026
+- [CONVENIO AYTO NESTARES. CONSTRUCCIÓN DE ESPACIO SOCIAL Y CULTURAL PARA LA CONVIV](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920529) (CONSEJERÍA DE POLÍTICA LOCAL, INFRAESTRUCTURAS Y LUCHA CONTRA LA DESPOBLACIÓN)
+  - Description: La convocatoria financia la construcción de un espacio social y cultural para la convivencia, ocio y sociabilidad del municipio de Nestares. Se destina a la entidad municipal, sin contraprestación, con importe total de 290.111,66 euros distribuidos en 2026 y 2027.
+  - Requirements: Ayuntamiento de Nestares, entidad jurídica sin actividad económica; Ubicación: La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81ed-a83d-f143ad07b3c5 | Budget: 290.111,66 € | Reception: 21/07/2026
+- [CONVENIO AYTO MURILLO DE RÍO LEZA.FINANCIACIÓN PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920531) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia programas e inversiones de la red básica de servicios sociales en el municipio de Murillo de Río Leza. Está dirigida exclusivamente al Ayuntamiento de Murillo de Río Leza para el desarrollo de prestaciones sociales en su ámbito territorial.
+  - Requirements: Ser el Ayuntamiento de Murillo de Río Leza; Presentar declaración responsable sobre la acreditación negativa de delincuencia sexual del personal que trabaje con menores; Cumplir con la normativa de voluntariado y protección integral a la infancia y adolescencia; Justificar correctamente los gastos en los plazos establecidos
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81a9-a8cd-d01cfa99c6ab | Budget: 487.316 € | Reception: 21/07/2026
+- [CONVENIO AYTO ALDEANUEVA DE EBRO. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920532) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Subvención de concesión directa mediante convenio dirigida al Ayuntamiento de Aldeanueva de Ebro (La Rioja). Financia conjuntamente los gastos de personal de la Red Básica del Primer Nivel del Sistema de Servicios Sociales.
+  - Requirements: Beneficiario directo: Ayuntamiento de Aldeanueva de Ebro; Personas jurídicas que no desarrollan actividad económica; Ámbito territorial de La Rioja; Declaración responsable sobre ausencia de delitos sexuales para el personal en servicios con menores
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81ed-a008-e2320dd22fce | Budget: 42.674,64 € | Reception: 21/07/2026
+- [CONVENIO MDAD ALTO IREGUA.FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/920533) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia los gastos de personal de la red básica de servicios sociales de primer nivel en la Mancomunidad de Alto Iregua. Está dirigida a esta entidad local para garantizar la prestación de servicios sociales y la atención a situaciones de necesidad social en su ámbito territorial.
+  - Requirements: Ser la Mancomunidad de Alto Iregua; Ubicación en La Rioja; Presentar declaración responsable sobre la acreditación negativa de delitos sexuales del personal que trabaje con menores; Cumplir con la normativa de protección integral a la infancia y adolescencia frente a la violencia; Cumplir con la normativa de voluntariado si procede
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81cb-b642-f63f6bfa30fb | Budget: 87.596,23 € | Reception: 21/07/2026
+- [CONVENIO AYTO DE NÁJERA. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/922134) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación conjunta de los gastos de personal de la red básica del primer nivel del sistema de servicios sociales. Está dirigida específicamente al Ayuntamiento de Nájera para garantizar la prestación de servicios sociales de atención primaria.
+  - Requirements: Ser el Ayuntamiento de Nájera; Disponer de personal destinado a la red básica de primer nivel del sistema de servicios sociales; Presentar declaración responsable sobre la ausencia de antecedentes por delitos sexuales del personal en contacto con menores; Cumplir con la normativa de protección integral a la infancia y la adolescencia frente a la violencia; Acreditar el cumplimiento de los requisitos de la Ley del Voluntariado para el personal correspondiente; Cumplir con las obligaciones de divulgación e incorporación de logotipos oficiales en instalaciones y materiales; Justificar debidamente los gastos de personal objeto de la subvención
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-811e-97e0-c435fd288e22 | Budget: 109.316,82 € | Reception: 28/07/2026
+- [CONVENIO CRUZ ROJA ESPAÑOLA EN LA RIOJA. PROGRAMA DE ATENCIÓN SOCIAL URGENTE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924688) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y Cruz Roja Española para financiar el Programa de Atención Social Urgente (PASU) en 2026. Está dirigido a personas y familias en situaciones de crisis imprevistas y urgentes que requieren intervención social especializada.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de La Rioja; Ser entidad sin ánimo de lucro; Estar al corriente de las obligaciones tributarias y con la Seguridad Social; No estar incursa en causas de prohibición para obtener subvenciones
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8132-9059-c4b4ae15ee10 | Budget: 200.000 € | Reception: 12/08/2026
+- [CONVENIO AYTO.DE AGONCILLO Y OTROS FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925025) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financia los gastos de personal de la Red Básica de Servicios Sociales de Primer Nivel en los ayuntamientos de Agoncillo, Lagunilla del Jubera, Murillo de Río Leza, Robres del Castillo y Santa Engracia del Jubera, en La Rioja.
+  - Requirements: Ayuntamientos firmantes del convenio; Situados en La Rioja; Personas jurídicas sin actividad económica; Estar al corriente de obligaciones tributarias y con la Seguridad Social; Presentar declaración responsable de cumplimiento del registro de delincuentes sexuales; Cumplir requisitos de la Ley Orgánica de protección de menores; Gestionar gastos de personal de la Red Básica de Servicios Sociales
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-817e-9f74-feb118966f9e | Budget: 64.298,69 € | Reception: 14/08/2026
+- [CONVENIO AYTO ZARRATÓN. REFORMA ESPACIO SOCIAL Y CULTURAL PARA LA CONVIVENCIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925967) (CONSEJERÍA DE POLÍTICA LOCAL, INFRAESTRUCTURAS Y LUCHA CONTRA LA DESPOBLACIÓN)
+  - Description: Esta convocatoria financia las obras de reforma de un espacio social y cultural para la convivencia en el municipio de Zarratón. Está dirigida al Ayuntamiento de Zarratón mediante una concesión directa de carácter instrumental.
+  - Requirements: Dirigido al Ayuntamiento de Zarratón; Ubicación en La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-813d-ba7c-fb6e10f7328f | Budget: 280.771,18 € | Reception: 21/08/2026
+- [CONVENIO UNIVERSIDAD DE LA RIOJA. CÁTEDRA DE SERVICIOS SOCIALES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/926967) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio de colaboración entre el Gobierno de La Rioja y la Universidad de La Rioja para financiar el desarrollo de la Cátedra de Servicios Sociales 2026. Está dirigido a la Universidad de La Rioja como entidad beneficiaria para la realización de actividades formativas y de investigación en el ámbito de los servicios sociales.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar al corriente en el pago de obligaciones por reintegro de subvenciones; No estar incursa en las prohibiciones del artículo 13 de la Ley 38/2003
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-819f-b886-fdac729adfba | Budget: 25.000 € | Reception: 28/08/2026
+- [CONVENIO FEDERACIÓN RIOJANA VOLUNTARIADO SOCIAL. PROGRAMAS SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927469) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia un programa de promoción y reconocimiento del voluntariado social en La Rioja para el año 2026. Va dirigida específicamente a la Federación Riojana de Voluntariado Social.
+  - Requirements: Estar legalmente constituida como Federación Riojana de Voluntariado Social.; Estar al corriente de obligaciones tributarias y con la Seguridad Social.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81a1-9f98-e3d962c18be1 | Budget: 70.420 € | Reception: 02/09/2026
+- [CONVENIO AYTO DE HARO FINANCIACIÓN PROGRAMAS DE SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927899) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia programas e inversiones de la red básica del primer nivel del sistema de servicios sociales en La Rioja. Va dirigida específicamente al Ayuntamiento de Haro mediante una concesión directa instrumental.
+  - Requirements: El único beneficiario autorizado es el Ayuntamiento de Haro; Presentar declaración responsable de que todo el personal y voluntariado cumple la normativa sobre delincuentes sexuales y protección a la infancia
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-811b-a625-eeca0c0175e7 | Budget: 1.348.090,94 € | Reception: 04/09/2026
+- [CONVENIO AYTO DE HARO. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927900) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financia la cobertura conjunta de los gastos de personal de la Red Básica de Servicios Sociales de Primer Nivel en el municipio de Haro (La Rioja), dirigida a entidades jurídicas sin actividad económica que gestionen dichos servicios.
+  - Requirements: Entidad local beneficiaria del convenio; Situada en La Rioja; Persona jurídica sin actividad económica; Personal financiado con certificación negativa del Registro Central de Delincuentes Sexuales; Personal cumple requisitos de la Ley Orgánica 8/2021 sobre protección infantil; Voluntarios cumplen artículo 8.4 de la Ley 45/2015; Presentar declaración responsable del cumplimiento de requisitos; Justificar los gastos dentro de los plazos establecidos
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81da-9369-d8aa7d741022 | Budget: 130.537,29 € | Reception: 04/09/2026
+- [CONVENIO AYTO DE HARO. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927903) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria financia de forma conjunta los gastos de personal de la red básica del primer nivel del sistema de servicios sociales. Va dirigida al Ayuntamiento de Haro mediante un convenio de concesión directa.
+  - Requirements: Entidad beneficiaria: Ayuntamiento de Haro.; Presentar declaración responsable sobre el Registro Central de delincuentes sexuales para personal con contacto con menores.; Cumplir lo dispuesto en la normativa de voluntariado cuando proceda.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8129-9f04-e17d7613b10d | Budget: 130.537,29 € | Reception: 04/09/2026
+- [CONVENIO COLEGIO ABOGACÍA DE LA RIOJA. MEDIACIÓN INTRAJUDICIAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928407) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y el Ilustre Colegio de la Abogacía de La Rioja para financiar el funcionamiento del Servicio de Orientación Jurídica Penitenciaria. Está dirigido a personas jurídicas sin actividad económica del sector jurídico.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Pertenecer al sector de actividades jurídicas y de contabilidad; Estar ubicado en el ámbito territorial de La Rioja; Ser el Ilustre Colegio de la Abogacía de La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-819b-a1e7-d7da3ad6544f | Budget: 15.600 € | Reception: 09/09/2026
+- [CONVENIO MDAD CUENCA DEL CIDACOS. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/928559) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y la Mancomunidad de Cidacos para financiar los gastos de personal de la Red Básica de Servicios Sociales de Primer Nivel. Está dirigido a la entidad local para garantizar la atención social en su territorio.
+  - Requirements: Ser la Mancomunidad de Cidacos o entidad local beneficiaria del convenio.; Desarrollar actividades de servicios sociales de primer nivel en La Rioja.; Personal con certificación negativa del Registro Central de Delincuentes Sexuales.; Cumplir requisitos de protección de menores según Ley Orgánica 8/2021.; Presentar declaración responsable sobre el cumplimiento de requisitos de personal.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-810f-adce-f15605cb29bc | Budget: 160.137,51 € | Reception: 09/09/2026
+- [CONVENIO AYTO NÁJERA TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929170) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y el Ayuntamiento de Nájera para financiar la atención de las necesidades sociales de la población temporera en el municipio.
+  - Requirements: Ser el Ayuntamiento de Nájera; Persona jurídica que no desarrolla actividad económica; Ubicación en La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8178-b580-c43943862969 | Budget: 25.150 € | Reception: 14/09/2026
+- [CONVENIO AYTO SOTO EN CAMEROS. REFORMA ESPACIOS SOCIALES Y CULTURALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/929946) (CONSEJERÍA DE POLÍTICA LOCAL, INFRAESTRUCTURAS Y LUCHA CONTRA LA DESPOBLACIÓN)
+  - Description: Convocatoria para la reforma de espacios sociales y culturales en el Ayuntamiento de Soto en Cameros, financiada mediante subvención y entrega dineraria sin contraprestación, destinada a personas jurídicas sin actividad económica y en el sector construcción.
+  - Requirements: Puede solicitar personas jurídicas sin actividad económica; El proyecto debe ser de sector construcción; La acción debe desarrollarse en la Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81db-86e6-cb0bb25eddcb | Budget: 168.183,02 € | Reception: 16/09/2026
+- [CONVENIO MDAD LEZA IREGUA. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930373) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financia los gastos de personal de la red básica de servicios sociales de primer nivel en La Rioja. Está dirigida a entidades jurídicas sin actividad económica que gestionan servicios sociales.
+  - Requirements: Entidades jurídicas sin actividad económica que gestionen servicios sociales de primer nivel.; Deben estar situadas en La Rioja.; Deben cumplir obligaciones tributarias y de Seguridad Social.; Deben presentar declaración responsable de cumplimiento de requisitos de registro de delincuentes sexuales.; Deben cumplir normativa de voluntariado (artículo 8.4 Ley 45/2015).
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81cf-9c66-f54fb769af47 | Budget: 288.066,85 € | Reception: 18/09/2026
+- [CONVENIO AYTO ALFARO.TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930493) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Subvención directa concedida al Ayuntamiento de Alfaro para financiar la atención de las necesidades sociales de la población temporera.
+  - Requirements: Ser el Ayuntamiento de Alfaro; Personas jurídicas que no desarrollen actividad económica
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-815f-a87e-d18118f162ae | Budget: 18.143,95 € | Reception: 18/09/2026
+- [CONVENIO AYTO ALFARO.TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930494) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y el Ayuntamiento de Alfaro para atender las necesidades sociales de la población temporera en la localidad.
+  - Requirements: personas jurídicas sin actividad económica; ubicación: La Rioja; financiación: subvención sin contraprestación
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8109-8ec7-f23cfdf898b7 | Budget: 18.143,95 € | Reception: 18/09/2026
+- [CONVENIO AYTO ALFARO.TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930498) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Colaboración entre el Gobierno de La Rioja y el Ayuntamiento de Alfaro para financiar la atención de las necesidades sociales de la población temporera en dicho municipio.
+  - Requirements: Ser el Ayuntamiento de Alfaro; Destinar los fondos a la atención de las necesidades sociales de la población temporera
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81fd-9e1c-d7c58c90dca1 | Budget: 18.143,95 € | Reception: 18/09/2026
+- [CONVENIO AYTO ALFARO.TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930511) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio de colaboración destinado a financiar la atención de las necesidades sociales de la población temporera. Va dirigido al Ayuntamiento de Alfaro en la Comunidad Autónoma de La Rioja.
+  - Requirements: Ser el Ayuntamiento de Alfaro.; Hacer constar el logotipo del Gobierno de La Rioja en las instalaciones y materiales del programa.; Justificar los gastos corrientes dentro del plazo establecido en el convenio.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8167-9647-da0cdaeef472 | Budget: 18.143,95 € | Reception: 18/09/2026
+- [CONVENIO CÁRITAS CHAVICAR. PROGRAMA INCLUSIÓN SOCIAL ACTIVA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/930860) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio de colaboración entre la Consejería de Salud y Políticas Sociales de La Rioja y Cáritas Chavicar para financiar el programa de inclusión social activa, dirigido a personas jurídicas sin ánimo de lucro del sector educativo.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar vinculada al sector educativo; Operar en el ámbito territorial de La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8167-87f2-fbeb96bc4605 | Budget: 200.512 € | Reception: 22/09/2026
+- [CONVENIO FUND. BANCO DE ALIMENTOS. REPARTO DE ALIMENTOS A POBLACIÓN VULNERABLE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932814) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación para la adquisición y distribución de alimentos básicos destinados a la población socialmente vulnerable en La Rioja. La convocatoria se instrumenta mediante un convenio de concesión directa con la Fundación Banco de Alimentos de La Rioja.
+  - Requirements: Ser la Fundación Banco de Alimentos de La Rioja; Ser una persona jurídica que no desarrolle actividad económica; Desarrollar la actividad en el ámbito territorial de La Rioja; Certificación negativa del Registro Central de Delincuentes Sexuales para personal en contacto con menores; Cumplir con los requisitos de la Ley 45/2015 del Voluntariado
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8148-a165-ca97761939c8 | Budget: 200.000 € | Reception: 01/10/2026
+- [SUBVENCIÓN A LA ASOCIACIÓN VENCELA RIOJA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933104) (AYUNTAMIENTO DE PRADEJÓN)
+  - Description: Concesión directa de una subvención a la Asociación de Esclerosis Lateral Amiotrófica de La Rioja (Vencela Rioja) por razones de interés público y social. La ayuda financia actividades de servicios sociales y promoción social en el ámbito sanitario.
+  - Requirements: Ser la Asociación de Esclerosis Lateral Amiotrófica de La Rioja (Vencela Rioja); Ser una persona jurídica que no desarrolle actividad económica; Desarrollar actividades en el sector de servicios sociales y sanitarios; Actuar en el ámbito territorial de La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8157-912c-c86d5ef636b3 | Budget: 1000 € | Reception: 02/10/2026
+- [CONVENIO FUND. BANCO DE ALIMENTOS. REPARTO DE ALIMENTOS Y SENSIBILIZACIÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933129) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio de colaboración entre la Consejería de Salud y Políticas Sociales de La Rioja y la Fundación Banco de Alimentos para el reparto de alimentos y actividades de sensibilización.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d3-8a6f-c5f2527fbce9 | Budget: 33.000 € | Reception: 02/10/2026
+- [CONVENIO AYTO CORDOVÍN. CONSTRUCCIÓN ESPACIO SOCIAL Y CULTURAL PARA CONVIVENCIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/933561) (CONSEJERÍA DE POLÍTICA LOCAL, INFRAESTRUCTURAS Y LUCHA CONTRA LA DESPOBLACIÓN)
+  - Description: Convenio de colaboración entre el Gobierno de La Rioja y el Ayuntamiento de Cordovín para financiar la construcción de un espacio social y cultural destinado a la convivencia, ocio y sociabilidad municipal.
+  - Requirements: Ser Ayuntamiento de La Rioja; No desarrollar actividad económica
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8190-856a-f1684849aae2 | Budget: 624.749,99 € | Reception: 05/10/2026
+- [CONVENIO CON EL AYTO DE LOGROÑO.TEMPOREROS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/934007) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación para la atención de las necesidades sociales de la población temporera en el municipio de Logroño. El convenio apoya la gestión de servicios sociales de primer nivel para prevenir situaciones de riesgo o exclusión social en este colectivo.
+  - Requirements: Ser el Ayuntamiento de Logroño; Actuaciones desarrolladas en el ámbito territorial del municipio; Atención específica a la población temporera; Gestión de servicios sociales de primer nivel; Incluir el logotipo del Gobierno de La Rioja en instalaciones y material divulgativo; Cumplir con la normativa vigente en materia de protección de datos; Justificar correctamente los gastos corrientes realizados
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81f2-9d77-eb5646605553 | Budget: 105.000 € | Reception: 07/10/2026
+- [CONVENIO MDAD VIRGEN DE ALLENDE. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935400) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación de los gastos de personal de la Red Básica del Primer Nivel del Sistema de Servicios Sociales de la Mancomunidad Virgen de Allende en La Rioja.
+  - Requirements: Ser la Mancomunidad Virgen de Allende; Presentar declaración responsable sobre la ausencia de antecedentes de delitos sexuales del personal que trabaje con menores
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8162-8134-e5bb08c73868 | Budget: 165.868,49 € | Reception: 15/10/2026
+- [CONVENIO AYTO AGUILAR RÍO ALHAMA. CONSTRUCCIÓN CENTRO SOCIAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/935426) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación de las obras de construcción de un centro social en el municipio de Aguilar del Río Alhama. La ayuda busca potenciar los servicios sociales y la atención a personas en situación de dependencia en el ámbito rural.
+  - Requirements: Ser el Ayuntamiento de Aguilar del Río Alhama; Ubicación de las obras en el municipio de Aguilar del Río Alhama; Destinar los fondos exclusivamente a la construcción de un centro social; Cumplir con las obligaciones de la Ley General de Subvenciones y normativa autonómica; Comunicar la obtención de otras ayudas que financien el mismo objeto; Ser una persona jurídica que no desarrolle actividad económica
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81bf-8bb6-e7c6b2684449 | Budget: 350.000 € | Reception: 15/10/2026
+- [CONVENIO MDAD INTERMUNICIPAL VALVANERA. MANTENIMIENTO CENTRO BÁSICO SS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937118) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación conjunta del mantenimiento del Centro Básico de Servicios Sociales de primer nivel, dirigida a la Mancomunidad Intermunicipal de Valvanera para garantizar la atención social de primer nivel.
+  - Requirements: Ser la Mancomunidad Intermunicipal de Valvanera; Acreditar certificado negativo de delitos sexuales de todo el personal que trabaje habitualmente con menores; Hacer constar la imagen institucional del Gobierno de La Rioja en las instalaciones y material divulgativo
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8101-b6d5-cf2f93c57e0e | Budget: 6758,8 € | Reception: 22/10/2026
+- [CONVENIO PARA MANTENIMIENTO VENTA PIQUERAS LUGAR EMBLEMÁTICO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938035) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, MUNDO RURAL Y MEDIO AMBIENTE)
+  - Description: Convenio de colaboración entre el Gobierno de La Rioja y la Hermandad de las Trece Villas para el mantenimiento de la Venta de Piqueras como lugar emblemático de la región.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Pertenecer al sector de actividades asociativas; Estar ubicada en La Rioja
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d2-a329-ebebb9f7f906 | Budget: 10.000 € | Reception: 26/10/2026 | End: 31/12/2026
+- [CONVENIO USO- ACCIONES INTERÉS SOCIOLABORAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938037) (CONSEJERÍA DE ECONOMÍA, INNOVACIÓN, EMPRESA Y TRABAJO AUTÓNOMO)
+  - Description: Financia acciones de interés sociolaboral dirigidas a personas jurídicas sin actividad económica que desarrollen actividades de los hogares como empleadores o productores de bienes y servicios para uso propio, en La Rioja.
+  - Requirements: Personas jurídicas que no desarrollen actividad económica; Con sede o residencia en La Rioja; Realicen actividades de los hogares como empleadores o productores de bienes y servicios para uso propio
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81ba-9d66-c83d12ad05aa | Budget: 150.000 € | Reception: 26/10/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CONVENIO AYTO LOGROÑO FINANCIACIÓN PROGRAMAS DE SERVICIOS SOCIALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/938135) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Convenio entre el Gobierno de La Rioja y el Ayuntamiento de Logroño para financiar conjuntamente programas e inversiones de la red básica de primer nivel del sistema de servicios sociales.
+  - Requirements: Ser el Ayuntamiento de Logroño; Ser persona jurídica que no desarrolla actividad económica; Presentar declaración responsable sobre personal que trabaja con menores
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d9-ad2f-dd5f12873846 | Budget: 10.747.792,5 € | Reception: 27/10/2026
+- [CONVENIO AYTO DE AGONCILLO. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940044) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación de los gastos de personal de la Red Básica del Primer Nivel del Sistema de Servicios Sociales en el municipio de Agoncillo. Está dirigida específicamente al Ayuntamiento de Agoncillo para garantizar la prestación de servicios sociales básicos a la ciudadanía.
+  - Requirements: Ser el Ayuntamiento de Agoncillo; Ubicación en la Comunidad Autónoma de La Rioja; Contar con personal destinado a la Red Básica de Servicios Sociales de Primer Nivel; Acreditación negativa del Registro Central de Delincuentes Sexuales para personal en contacto con menores; Cumplimiento de la normativa sobre protección integral a la infancia y la adolescencia frente a la violencia; Cumplimiento de los requisitos de la Ley de Voluntariado para el personal correspondiente; Inclusión de logotipos oficiales en instalaciones y documentación para dar publicidad a la financiación; Justificar debidamente los gastos de personal según los términos del convenio
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81b6-8a78-c8880abdeaff | Budget: 8035,29 € | Reception: 05/11/2026
+- [CONVENIO AYTO DE MURILLO Y OTROS. FINANCIACIÓN GASTOS PERSONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942910) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financiación de los gastos de personal de la Red Básica del Primer Nivel de Servicios Sociales de La Rioja. Está destinada a los Ayuntamientos de Murillo de Río Leza, Lagunilla del Jubera, Robres del Castillo y Santa Engracia del Jubera.
+  - Requirements: Ser uno de los ayuntamientos firmantes: Murillo de Río Leza, Lagunilla del Jubera, Robres del Castillo o Santa Engracia del Jubera.; Presentar declaración responsable de ausencia de antecedentes por delitos sexuales de todo el personal con contacto con menores.; Justificar los gastos de personal dentro de los plazos anuales establecidos.; Cumplir con las obligaciones de publicidad y difusión del origen de la financiación.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8108-90c5-ce4fa8903f8c | Budget: 27.622,11 € | Reception: 18/11/2026
+- [CONVENIO ACCIÓN SINDICAL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945761) (CONSEJERÍA DE HACIENDA, GOBERNANZA PÚBLICA, SOCIEDAD DIGITAL Y PORTAVOCÍA DEL GOBIERNO)
+  - Description: Financiación de los gastos derivados de la acción sindical durante el año 2026, dirigida a las organizaciones sindicales firmantes de la Comunidad Autónoma de La Rioja.
+  - Requirements: Ser una de las organizaciones sindicales firmantes del convenio (CSIF, STAR, CCOO, UGT-FeSP, FSES, CESM, STE-Rioja o USAE); Realizar gastos de acción sindical durante el año 2026 relacionados con el Acuerdo y Convenio Colectivo; Presentar por medios electrónicos la cuenta justificativa y memoria económica en el plazo establecido; No superar con esta subvención y otras ayudas recibidas el coste total de la actividad financiada
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8185-bb8d-d002de3af7c8 | Budget: 232.408,4 € | Reception: 01/12/2026
+- [CONVENIO AYTO LOGROÑO SER.CONTRA INCEND Y SALVAMENTOS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947368) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Esta convocatoria de concesión directa financia actuaciones de carácter económico dirigidas a personas jurídicas que no desarrollan actividad económica en el sector de la educación. Está impulsada por la Consejería de Salud y Políticas Sociales en el ámbito territorial de La Rioja.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica.; Pertenecer al sector de la educación.; Ámbito territorial en La Rioja.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81bb-ae25-cae5d86dbc23 | Budget: 650.000 € | Reception: 09/12/2026
+- [COLEGIO OFICIAL DE LA ABOGACÍA. ASIST. JURÍDICA GRATUITA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950240) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
+  - Description: Financia la compensación económica al Ilustre Colegio de la Abogacía de La Rioja por la implantación y prestación de los servicios de asistencia jurídica gratuita.
+  - Requirements: Ser persona jurídica sin actividad económica; Estar constituida en La Rioja; Ser el Colegio Oficial de la Abogacía de La Rioja
+  - notion_id: 43e83f94-7b2c-81f4-a15d-e6a85fec7273 | Budget: 76.962,7 € | Reception: 21/12/2026
