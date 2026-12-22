@@ -254,5 +254,6 @@
     </main>
 </div>
 
-<script src="/js/filter.js" defer></script>
+{{- $js := resources.Get "js/filter.js" | js.Build (dict "minify" true "target" "es2018") | fingerprint -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{ end }}

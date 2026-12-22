@@ -2,11 +2,11 @@
   "ci": {
     "collect": {
       "url": [
-        "http://localhost:1313/",
-        "http://localhost:1313/grants/",
-        "http://localhost:1313/aviso-legal/"
+        "http://localhost/",
+        "http://localhost/grants/",
+        "http://localhost/aviso-legal/"
       ],
-      "startServerCommand": "hugo server -D --port 1313",
+      "staticDistDir": "./public",
       "numberOfRuns": 1,
       "settings": {
         "preset": "desktop"

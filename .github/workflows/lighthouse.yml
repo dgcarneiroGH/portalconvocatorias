@@ -25,7 +25,7 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify --baseURL "https://portalconvocatorias.es/"
+        run: HUGO_ENV=ci hugo --minify --baseURL "https://portalconvocatorias.es/"
 
       - name: Run Lighthouse CI
         uses: treosh/lighthouse-ci-action@v11

@@ -217,7 +217,8 @@
         </div>
     </div>
 </div>
-<script src="/js/report-modal.js" defer></script>
+{{- $js := resources.Get "js/report-modal.js" | js.Build (dict "minify" true "target" "es2018") | fingerprint -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{- end }}
 
 {{- /*
@@ -325,5 +326,6 @@
 -}}
 <script type="application/ld+json">{{ $faqSchema | jsonify | safeJS }}</script>
 
-<script src="/js/nominative-toggle.js" defer></script>
+{{- $js := resources.Get "js/nominative-toggle.js" | js.Build (dict "minify" true "target" "es2018") | fingerprint -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{ end }}
