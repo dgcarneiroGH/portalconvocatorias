@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en Burgos para Asociaciones y ong
-description: "Recopilatorio de las 19 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 20 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Burgos
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 19
+count: 20
 publication_date: 2026-12-19
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-burgos-cultura
 ---
 
 # Ayudas para cultura en Burgos para Asociaciones y ong
 
-Ayudas activas (19):
+Ayudas activas (20):
 
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MIRANDA DE EBRO Y LA ASOCIACIÓN SCHERZI MUSICALI PARA LA ORGANIZACIÓN DE ACTIVIDADES DE LA "JOVEN ORQUESTA GREGORIO SOLABARRIETA' EN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921544) (AYUNTAMIENTO DE MIRANDA DE EBRO)
   - Description: Convenio de colaboración entre el Ayuntamiento de Miranda de Ebro y la Asociación Scherzi Musicali para financiar actividades de la Joven Orquesta Gregorio Solabarrieta en 2026. Está dirigido a entidades sin ánimo de lucro dedicadas a la creación artística y las artes escénicas.
@@ -103,6 +103,11 @@ Ayudas activas (19):
   - Requirements: Personas jurídicas que no desarrollan actividad económica; Ámbito territorial en Burgos
   - Nominative Grant
   - notion_id: 43b83f94-7b2c-8142-ba16-c9ac01c30b25 | Budget: 8000 € | Reception: 17/12/2026
+- [SUBVENCION NOMINATIVA ASOC. COMISION DE PEÑAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949461) (AYUNTAMIENTO DE MEDINA DE POMAR)
+  - Description: Subvención nominativa destinada a la Asociación Comisión de Peñas 2026, con el fin de financiar actividades culturales deportivas y recreativas en la provincia de Burgos. La financiación se dirige a entidades jurídicas que no desarrollan actividad económica.
+  - Requirements: Entidades jurídicas que no desarrollan actividad económica; Ubicación en la provincia de Burgos
+  - Nominative Grant
+  - notion_id: 43b83f94-7b2c-8149-bf62-d92c8f5d0ab6 | Budget: 46.000 € | Reception: 17/12/2026
 - [CONVENIO DE COLABORACIÓN ENTRE EL EXCMO. AYUNTAMIENTO DE MIRANDA DE EBRO Y LA ASOCIACIÓN FOLKLÓRICO CULTURAL“JACINTO SARMIENTO” PARA LA REALIZACIÓN DEL FESTIVAL FOLKLORICO INTERNACIONAL “JACINTO SARMIENTO” EN EL AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950003) (AYUNTAMIENTO DE MIRANDA DE EBRO)
   - Description: Subvención directa del Ayuntamiento de Miranda de Ebro a la Asociación Folklórico Cultural "Jacinto Sarmiento" para la realización del Festival Folklórico Internacional 2026, con el fin de potenciar la actividad cultural en la ciudad.
   - Requirements: Asociación Folklórico Cultural “Jacinto Sarmiento”, persona jurídica sin actividad económica.; Domiciliada en Burgos, territorio del Ayuntamiento de Miranda de Ebro.; Al corriente de obligaciones tributarias y de Seguridad Social.; Presentar justificantes de gasto y declaración de IVA.; Justificar el 100% de la actividad antes del 31 de diciembre de 2026.; Aceptar la entrega del 70% del importe en 15 días tras firma del convenio.; Cumplir con la Ordenanza General de Subvenciones del Ayuntamiento.
