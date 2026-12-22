@@ -1,19 +1,23 @@
 ---
 title: Ayudas para patrimonio en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 16 ayudas activas en Andalucia para Asociaciones y ong dentro del sector patrimonio, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 17 ayudas activas en Andalucia para Asociaciones y ong dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: patrimonio
-count: 16
+count: 17
 publication_date: 2026-11-04
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-patrimonio
 ---
 
 # Ayudas para patrimonio en Andalucia para Asociaciones y ong
 
-Ayudas activas (16):
+Ayudas activas (17):
 
+- [BASES DEL XXIX CONCURSO DE AGRUPACIONES DE CARNAVAL DE LOJA 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939772) (AYUNTAMIENTO DE LOJA)
+  - Description: Bases del xxix concurso de agrupaciones de carnaval de loja 2027. Convocada por Ayuntamiento de Loja (concurrencia competitiva - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
+  - notion_id: 43e83f94-7b2c-81cf-9936-d9e8f0344419 | Budget: 11.640 € | Reception: 04/11/2026 | Start: 05/11/2026 | End: 15/01/2027
 - [SUBV. NOMINATIVA-GTOS. FUNC. Y ACTIVIDADES - ASOC. BIBLIOTECARIOS - 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/924169) (CONSEJERÍA DE CULTURA Y DEPORTE)
   - Description: Esta subvención nominativa tiene como objetivo financiar los gastos de funcionamiento y actividades de la Asociación Andaluza de Bibliotecarios para el año 2026, contribuyendo al desarrollo y promoción del patrimonio documental y bibliográfico en Andalucía.
   - Nominative Grant
