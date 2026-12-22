@@ -1,19 +1,67 @@
 ---
 title: Ayudas para cultura en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 20 ayudas activas en Andalucia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 30 ayudas activas en Andalucia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
-count: 20
+count: 30
 publication_date: 2026-10-30
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-cultura
 ---
 
 # Ayudas para cultura en Andalucia para Asociaciones y ong
 
-Ayudas activas (20):
+Ayudas activas (30):
 
+- [SUBV. NOMINATIVA-GTOS. FUNC. Y ACTIVIDADES - FOCUS - 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/939180) (CONSEJERÍA DE CULTURA, PATRIMONIO HISTÓRICO Y DEPORTE)
+  - Description: Subv. nominativa-gtos. func. y actividades - focus - 2026. Tiene por objeto financiar, en la cuantía antes referida dentro del ejercicio 2026 los gastos destinados a los siguientes conceptos y subconceptos: BLOQUE A: GASTOS GENERALES CONCEPTOS PRESUPUESTOS APORTACIÓN DE LA ENTIDAD CON CARGO A SUS RECURSOS AYUDA SOLICITADA 1 Sistem […] CACIÓN FIRMADO POR MIGUEL ANGEL OLIVER MARTINEZ 29/07/2026 VERIFICACIÓN Pk2jmKCYAZHRE3U4GENMDVYDPEBRK7 PÁG. Convocada por Consejería de Cultura, Patrimonio Histórico y Deporte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de bibliotecas, archivos, museos y otras actividades culturales. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: Actividades de bibliotecas, archivos, museos y otras actividades culturales
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d1-8d29-ee157933f8bb | Budget: 30.000 € | Reception: 30/10/2026
+- [SUVB NOM FUNDACION PACO DE LUCIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940589) (CONSEJERÍA DE CULTURA, PATRIMONIO HISTÓRICO Y DEPORTE)
+  - Description: Suvb nom fundacion paco de lucia. Tiene por objeto subvencionar en la cuantía antes referida dentro del ejercicio 2026, la actividad “GASTOS DE FUNCIONAMIENTO Y ACTIVIDADES DE LA FUNDACIÓN PACO DE LUCÍA 2026”, de acuerdo con la siguiente tabla: Consejería de Cultura, Patrimonio Histórico y Deporte Dirección General de Promoción y Ac. Convocada por Consejería de Cultura, Patrimonio Histórico y Deporte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de bibliotecas, archivos, museos y otras actividades culturales. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: Actividades de bibliotecas, archivos, museos y otras actividades culturales
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-818c-9305-f9157f701391 | Budget: 100.000 € | Reception: 06/11/2026
+- [SUBV NOM ACADEMIA DE ARTES ESCENICAS DE ANDALUCIA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940590) (CONSEJERÍA DE CULTURA, PATRIMONIO HISTÓRICO Y DEPORTE)
+  - Description: Subv nom academia de artes escenicas de andalucia. Tiene por objeto subvencionar en la cuantía antes referida dentro del ejercicio 2026, la actividad “GASTOS DE FUNCIONAMIENTO DE LA ACADEMIA DE ARTES ESCÉNICAS DE ANDALUCÍA 2026”, de acuerdo con la siguiente tabla: CONCEPTOS GAST […] 5,93 € TOTAL PRESUPUESTO ACEPTADO: 15.555,93 € La entidad podrá modificar los presupuestos entre conceptos con un límite del 15% de la subvención concedida. Convocada por Consejería de Cultura, Patrimonio Histórico y Deporte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de bibliotecas, archivos, museos y otras actividades culturales. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: Actividades de bibliotecas, archivos, museos y otras actividades culturales
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-8163-8bc0-e2753a48f5fb | Budget: 15.000 € | Reception: 06/11/2026
+- [AYTO MONTALBÁN: CONVENIO NOMINATIVO PARTICIPACIÓN. CIUDADANA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943916) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Subvención directa de la Diputación Provincial de Córdoba para el Ayuntamiento de Montalbán destinada a la participación ciudadana en el ámbito cultural.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Ubicación en Andalucía; Sector de otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81e3-8bc6-d91ddf1c8777 | Budget: 5000 € | Reception: 23/11/2026 | Start: 03/06/2026
+- [FSU: CONVENIO NOMINATIVO PARTICIPACIÓN. CIUDADANA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944900) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Convocatoria que concede subvenciones e entrega dineraria sin contraprestación mediante convenio nominativo para proyectos culturales en Andalucía. Está dirigida a personas jurídicas que no desarrollan actividad económica dentro del sector de otros servicios.
+  - Requirements: Ser persona jurídica sin actividad económica; Estar registrada o con domicilio en Andalucía; Proyecto en el ámbito de cultura
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-816f-905b-e596fb1768ba | Budget: 2999 € | Reception: 26/11/2026 | Start: 10/09/2026
+- [AFIBEN: CONVENIO NOMINATIVO PARTICIPACIÓN. CIUDADANA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944920) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Concesión directa de una subvención y entrega dineraria sin contraprestación a personas jurídicas sin actividad económica en Andalucía, destinada a fines culturales.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Andalucía
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-812b-84ee-f3e76a9b0083 | Budget: 2000 € | Reception: 26/11/2026 | Start: 05/11/2026
+- [SUBVENCIÓN NOMINATIVA AL AYUNTAMIENTO DE EL EJIDO PARA LA ORGANIZACIÓN, DESARROLLO Y FINANCIACIÓN DE LA XXXI MUESTRA DE TEATRO AFICIONADO DE LA ALPUJARRA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946542) (DIPUTACIÓN PROVINCIAL DE GRANADA)
+  - Description: Financia la organización, desarrollo y financiación de la XXXI Muestra de Teatro Aficionado de la Alpujarra 2026, dirigida al Ayuntamiento de El Ejido y a la Asociación Cultural Abuxarra de la Alpujarra.
+  - Requirements: Ser Ayuntamiento de El Ejido, entidad pública municipal en Andalucía.; Ser persona jurídica sin actividad económica.; Justificar actividad y gastos antes del 31/03/2027.; Cumplir con obligaciones de publicidad previstas en el convenio.; Comunicar obtención de otras ayudas antes de la finalización.; Estar en la provincia de Granada.; Ser beneficiario de la subvención nominativa.; Cumplir con la normativa de subvenciones.
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-818b-a57a-dc670ed72c7a | Budget: 5000 € | Reception: 03/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [CÍRCULO TAURINO: CONVENIO NOMINATIVO PARTICIPACIÓN. CIUDADANA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949073) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
+  - Description: Convenio nominativo de la Diputación Provincial de Córdoba para financiar el proyecto 'Encierro infantil Fuente Palmera 2026'. Está dirigido a la Asociación Cultural Círculo Taurino de Fuente Palmera, entidad sin ánimo de lucro, para la realización de actividades culturales y de entretenimiento.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar al corriente de las obligaciones con la Corporación; Comunicar otras ayudas obtenidas o solicitadas para la misma actividad
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81d1-aa85-d3f97ef4ad1e | Budget: 1500 € | Reception: 16/12/2026 | Start: 01/01/2026
+- [BASES REGULADORAS DEL I CONCURSO DE CARROZAS, COREOGRAFÍAS Y DISFRACES DEL CARNAVAL DE DOS HERMANAS 2027.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949366) (AYUNTAMIENTO DE DOS HERMANAS)
+  - Description: Bases reguladoras del i concurso de carrozas, coreografías y disfraces del carnaval de dos hermanas 2027. Convocada por Ayuntamiento de Dos Hermanas (concurrencia competitiva - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - notion_id: 43e83f94-7b2c-81fa-9736-edebcd89b785 | Budget: 1600 € | Reception: 17/12/2026 | Start: 22/12/2026 | End: 15/01/2027
+- [BASES REGULADORAS DEL III CONCURSO DE AGRUPACIONES CARNAVALESCAS DE DOS HERMANAS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949373) (AYUNTAMIENTO DE DOS HERMANAS)
+  - Description: Bases reguladoras del iii concurso de agrupaciones carnavalescas de dos hermanas 2027. Convocada por Ayuntamiento de Dos Hermanas (concurrencia competitiva - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - notion_id: 43e83f94-7b2c-81f1-a889-c9a9beb1fc04 | Budget: 17.900 € | Reception: 17/12/2026 | Start: 22/12/2026 | End: 15/01/2027
 - [SUBVENCIÓN NOMINATIVA AL TEATRO CERVANTES_29 EDICIÓN CINE DE MÁLAGA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914442) (CONSEJERÍA DE CULTURA Y DEPORTE)
   - Description: La subvención nominativa al Teatro Cervantes de Málaga e Iniciativas Audiovisuales, S.A. se otorga para financiar los gastos de funcionamiento y organización de la 29 edición del Festival de Cine de Málaga.
   - Nominative Grant
