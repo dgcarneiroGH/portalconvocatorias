@@ -1,7 +1,7 @@
 ---
-title: Ayudas para empleo en Comunidad de madrid para Pyme y autónomos
-description: "Recopilatorio de las 12 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
-region: Comunidad de madrid
+title: Ayudas para empleo en España para Pyme y autónomos
+description: "Recopilatorio de las 12 ayudas activas en España para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
+region: España
 beneficiario: Pyme y autónomos
 tag_seo: empleo
 count: 12
@@ -10,7 +10,7 @@ last_update_date: 2026-12-22
 slug: subvenciones-autonomos-espana-empleo
 ---
 
-# Ayudas para empleo en Comunidad de madrid para Pyme y autónomos
+# Ayudas para empleo en España para Pyme y autónomos
 
 Ayudas activas (12):
 

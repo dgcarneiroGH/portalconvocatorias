@@ -1,7 +1,7 @@
 ---
-title: Ayudas para formacion en Canarias para Asociaciones y ong
-description: "Recopilatorio de las 7 ayudas activas en Canarias para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
-region: Canarias
+title: Ayudas para formacion en España para Asociaciones y ong
+description: "Recopilatorio de las 7 ayudas activas en España para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
+region: España
 beneficiario: Asociaciones y ong
 tag_seo: formacion
 count: 7
@@ -10,7 +10,7 @@ last_update_date: 2026-12-22
 slug: subvenciones-asociaciones-espana-formacion
 ---
 
-# Ayudas para formacion en Canarias para Asociaciones y ong
+# Ayudas para formacion en España para Asociaciones y ong
 
 Ayudas activas (7):
 
