@@ -1,19 +1,29 @@
 ---
 title: Ayudas para internacional en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector internacional, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 6 ayudas activas en Andalucia para Asociaciones y ong dentro del sector internacional, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: internacional
-count: 4
+count: 6
 publication_date: 2026-11-18
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-andalucia-asociaciones-internacional
 ---
 
 # Ayudas para internacional en Andalucia para Asociaciones y ong
 
-Ayudas activas (4):
+Ayudas activas (6):
 
+- [SUBVENCIÓN NOMINATIVA 2026 CAMPUES INTERNACIONALIZACIÓN UNIV CÁDIZ](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940592) (AGENCIA EMPRESARIAL PARA LA TRANSFORMACIÓN Y EL DESARROLLO ECONÓMICO)
+  - Description: Subvención nominativa 2026 destinada a la Universidad de Cádiz para el desarrollo de sus campus de internacionalización. Está dirigida a personas jurídicas que no desarrollan actividad económica en el ámbito de Andalucía.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Ubicación o ámbito territorial en Andalucía; Ser la Universidad de Cádiz como beneficiaria nominativa
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-81bd-a948-f2995bbef81f | Budget: 20.000 € | Reception: 06/11/2026
+- [SUBVENCIÓN NOMINATIVA CAMPUS INTERNACIONALIZACIÓN UNIVIERSIDAD DE MÁLAGA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947097) (AGENCIA EMPRESARIAL PARA LA TRANSFORMACIÓN Y EL DESARROLLO ECONÓMICO)
+  - Description: Subvención nominativa campus internacionalización univiersidad de málaga. Convocada por Agencia Empresarial Para la Transformación y el Desarrollo Económico (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: Andalucia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Andalucia; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43e83f94-7b2c-812f-89a9-d018ac80fc0f | Budget: 20.000 € | Reception: 05/12/2026
 - [SUBVENCIÓN OMINATIVA A LA FEAMP](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914445) (AGENCIA ANDALUZA DE COOPERACIÓN INTERNACIONAL PARA EL DESARROLLO)
   - Description: Este proyecto busca financiar la capacitación de entidades locales en cooperación internacional para el desarrollo, celebrando una jornada que reconoce la labor de los cooperantes.
   - Requirements: Las entidades locales de Andalucía pueden aplicar.; No hay edad límite especificada.; No hay exclusiones específicas mencionadas.
