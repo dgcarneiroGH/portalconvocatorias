@@ -1,23 +1,19 @@
 ---
 title: Ayudas para urgencias en Zamora para Pyme y autónomos
-description: "Recopilatorio de las 6 ayudas activas en Zamora para Pyme y autónomos dentro del sector urgencias, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 3 ayudas activas en Zamora para Pyme y autónomos dentro del sector urgencias, con presupuesto y plazos de solicitud."
 region: Zamora
 beneficiario: Pyme y autónomos
 tag_seo: urgencias
-count: 6
+count: 3
 publication_date: 2026-09-28
-last_update_date: 2026-12-21
+last_update_date: 2026-12-22
 slug: subvenciones-autonomos-zamora-urgencias
 ---
 
 # Ayudas para urgencias en Zamora para Pyme y autónomos
 
-Ayudas activas (6):
+Ayudas activas (3):
 
-- [ACUERDO DE LA JUNTA DE CASTILLA Y LEÓN POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE UNA SUBVENCIÓN A AUTÓNOMOS Y PYMES EN LAS LOCALIDADES EVACUADAS POR LOS INCENDIOS FORESTALES EN EL VERANO DE 2025 - VI REMESA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/860475)
-  - Description: Concesión directa de ayudas a autónomos y PYMES en localidades evacuadas por incendios forestales en verano de 2025 en Castilla y León, destinadas a reforzar la liquidez y solvencia para mantener su actividad y proteger el tejido productivo.
-  - Requirements: Dirigido a autónomos y PYMES; Ubicados en localidades evacuadas por incendios; Que hayan sufrido daños en su actividad; Localidades afectadas listadas en la Orden MAV/945/2025
-  - notion_id: 3bf83f94-7b2c-8150-970c-da59ad136904 | Budget: 368.500 € | Reception: 03/10/2025
 - [ACUERDO DE LA JUNTA DE CASTILLA Y LEÓN POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE UNA SUBVENCIÓN A AUTÓNOMOS Y PYMES EN LAS LOCALIDADES AFECTADAS Y/O EVACUADAS POR LOS INCENDIOS FORESTALES EN EL VERANO DE 2025. REMESA XVI](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/876975)
   - Description: El objetivo de estas ayudas es apoyar a autónomos y PYMES en las localidades afectadas o evacuadas por los incendios forestales en el verano de 2025, ayudando a mantener su actividad económica y la empleabilidad en la región.
   - Requirements: Dirigido a autónomos y PYMES; Ubicación en localidades afectadas o evacuadas por incendios; No se permite solicitud por personas o entidades no contempladas en la lista de beneficiarios
@@ -28,16 +24,6 @@ Ayudas activas (6):
   - Requirements: Ser autónomo o PYME; Ubicación en localidades afectadas o evacuadas por incendios forestales; Sufrir daños en la actividad económica, infraestructuras, o cualquier otro tipo
   - Nominative Grant
   - notion_id: 3bf83f94-7b2c-81c6-83d5-f7864542e849 | Budget: 38.500 € | Reception: 26/01/2026
-- [ACUERDO DE LA JUNTA DE CASTILLA Y LEÓN POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE AYUDAS A AUTÓNOMOS Y PYMES EN LAS LOCALIDADES EVACUADAS POR LOS INCENDIOS FORESTALES EN EL VERANO DE 2025 - 4 REMESA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/857667) (INSTITUTO PARA LA COMPETITIVIDAD EMPRESARIAL DE CASTILLA Y LEÓN)
-  - Description: Estas ayudas están destinadas a apoyar a autónomos y PYMES en las localidades evacuadas por los incendios forestales ocurridos en el verano de 2025, con el objetivo de mejorar su liquidez y mantener sus actividades económicas y empleo en la zona afectada.
-  - Requirements: Autónomos y PYMES ubicados en localidades evacuadas; Localidades afectadas listadas en las Órdenes MAV/945/2025, MAV/958/2025 y MAV/967/2025
-  - Nominative Grant
-  - notion_id: 3ba83f94-7b2c-811c-84b1-d07818f131ab | Budget: 308.000 € | Reception: 19/09/2025
-- [ACUERDO DE LA JUNTA DE CASTILLA Y LEÓN POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE UNA SUBVENCIÓN A AYUDAS A AUTÓNOMOS Y PYMES EN LAS LOCALIDADES EVACUADAS POR LOS INCENDIOS FORESTALES EN EL VERANO DE 2025 - VII REMESA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/862461) (INSTITUTO PARA LA COMPETITIVIDAD EMPRESARIAL DE CASTILLA Y LEÓN)
-  - Description: Estas ayudas tienen como objetivo proporcionar apoyo económico a autónomos y PYMES ubicados en localidades evacuadas debido a incendios forestales en Castilla y León durante el verano de 2025, con el fin de mantener su actividad y facilitar la recuperación económica de la zona afectada.
-  - Requirements: Ser autónomo o PYME; Ubicarse en las localidades evacuadas por los incendios; Sufrir daños en la actividad económica o infraestructura
-  - Nominative Grant
-  - notion_id: 3ba83f94-7b2c-8191-8df8-e5580e70c55d | Budget: 225.500 € | Reception: 15/10/2025
 - [ACUERDO DE LA JUNTA DE CASTILLA Y LEÓN DE 12/03/2026, POR EL QUE SE AUTORIZA LA CONCESIÓN DIRECTA DE SUBVENCIONES PARA REPONER CONSTRUCCIONES AGRÍCOLAS AFECTADAS POR LOS GRANDES INCENDIOS FORESTALES ACAECIDOS EN CASTILLA Y LEÓN, DURANTE EL VERANO DE 2025.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/893204) (CONSEJERÍA DE AGRICULTURA, GANADERÍA, MEDIO RURAL Y POLÍTICA AMBIENTAL)
   - Description: La subvención tiene como objetivo la reconstrucción, restauración o rehabilitación de las construcciones o instalaciones agrícolas, ganaderas o apícolas dañadas a causa de los grandes incendios forestales ocurridos en Castilla y León durante el verano de 2025.
   - Requirements: Titulares de explotaciones agrarias con construcciones o instalaciones dañadas; Las estructuras deben estar en los municipios afectados por los incendios; Deben haber presentado en tiempo y forma la declaración responsable; Las construcciones o instalaciones deben haber sufrido daños por los incendios; Las propiedades deben estar registradas en el catastro; Las obras deben llevarse a cabo en el municipio donde estaban ubicadas antes del incendio
