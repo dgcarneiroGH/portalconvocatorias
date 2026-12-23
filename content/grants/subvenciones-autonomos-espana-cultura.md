@@ -1,18 +1,18 @@
 ---
 title: Ayudas para cultura en España para Pyme y autónomos
-description: "Recopilatorio de las 6 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 5 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: cultura
-count: 6
+count: 5
 publication_date: 2026-12-06
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-espana-cultura
 ---
 
 # Ayudas para cultura en España para Pyme y autónomos
 
-Ayudas activas (6):
+Ayudas activas (5):
 
 - [CONVENIO REGULADOR DE LA SUBVENCIÓN DIRECTA A LA ASOCIACIÓN CASINO MENESTRAL FIGUERENC EN MOTIVO DE LA ORGANIZACIÓN DEL EVENTO “FIRA 1 DE MAIG” DE FIGUERES 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/931045) (AYUNTAMIENTO DE FIGUERES)
   - Description: Esta subvención tiene como objetivo principal apoyar la organización de la Fira 1 de maig en Figueres, promoviendo la dinamización del comercio y la economía local a través de eventos culturales y tradicionales.
@@ -25,10 +25,6 @@ Ayudas activas (6):
   - Description: Esta convocatoria ofrece ayudas selectivas para la producción de largometrajes sobre proyectos que destacan por su valor cinematográfico, cultural o social, especialmente aquellos de carácter documental o experimental, o que incluyan nuevos realizadores.
   - Requirements: Empresas productoras independientes; Proyectos con valor cinematográfico, cultural o social; Incorporar nuevos realizadores
   - notion_id: 42c83f94-7b2c-81bf-ac50-ea383b641a32 | Budget: 30.000.000 € | Reception: 25/11/2026 | Start: 01/02/2027 | End: 18/03/2027
-- [RESOLUCIÓN DE LA SECRETARÍA DE ESTADO DE CULTURA POR LA QUE SE CONVOCAN LAS AYUDAS, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, PARA LA PROMOCIÓN DEL ARTE CONTEMPORÁNEO ESPAÑOL, CORRESPONDIENTES AL AÑO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944743) (DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES)
-  - Description: Esta ayuda tiene como objetivo fomentar la participación de galerías de arte en ferias de arte contemporáneo internacionales, promoviendo la exhibición de artistas de nacionalidad española y proyectos que integren la igualdad de género.
-  - Requirements: Galerías de arte con proyectos que incluyan artistas españoles; Proyectos expositivos realizados en sedes en España; Cumplir criterios de proyección nacional e internacional
-  - notion_id: 42c83f94-7b2c-8149-80ec-fbc7074d891b | Budget: 300.000 € | Reception: 25/11/2026 | Start: 30/11/2026 | End: 22/12/2026
 - [RESOLUCIÓN DE 27 DE NOVIEMBRE DE 2026 DE LA SECRETARÍA DE ESTADO DE CULTURA POR LA QUE SE CONVOCAN SUBVENCIONES, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, PARA LA PROMOCIÓN DE LA LECTURA Y LAS LETRAS ESPAÑOLAS, CORRESPONDIENTES AL AÑO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945340) (DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA)
   - Description: La convocatoria tiene como objetivo promover la lectura y las letras españolas mediante la concesión de subvenciones a proyectos que fomenten estas actividades, considerando la lectura como un elemento esencial para el desarrollo personal y la convivencia democrática.
   - notion_id: 42c83f94-7b2c-8112-8785-f13981fb752d | Budget: 2.194.800 € | Reception: 27/11/2026

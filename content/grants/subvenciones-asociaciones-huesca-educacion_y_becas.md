@@ -1,18 +1,18 @@
 ---
 title: Ayudas para educacion y becas en Huesca para Asociaciones y ong
-description: "Recopilatorio de las 11 ayudas activas en Huesca para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 10 ayudas activas en Huesca para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
 region: Huesca
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
-count: 11
+count: 10
 publication_date: 2026-12-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-huesca-educacion_y_becas
 ---
 
 # Ayudas para educacion_y_becas en Huesca para Asociaciones y ong
 
-Ayudas activas (11):
+Ayudas activas (10):
 
 - [SUBVENCIÓN NOMINATIVA A LA UNIVERSIDAD DE ZARAGOZA PARA CURSOS EXTRAORDINARIOS DE VERANO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932866) (AYUNTAMIENTO DE JACA)
   - Description: Subvención directa nominativa del Ayuntamiento de Jaca destinada a financiar los cursos extraordinarios de verano organizados por la Universidad de Zaragoza.
@@ -49,10 +49,6 @@ Ayudas activas (11):
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Huesca; Sector de actividad: Administración pública y de la política económica, social y medioambiental
   - Nominative Grant
   - notion_id: 43e83f94-7b2c-8167-ac15-ff29d9dcee3e | Budget: 41.211,72 € | Reception: 24/11/2026
-- [PLAN DE CONCERTACIÓN PARA LA REALIZACIÓN DE LA CAMPAÑA DE ESQUÍ ESCOLAR 2027 POR LAS COMARCAS DE LA PROVINCIA DE HUESCA.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946625) (DIPUTACIÓN PROVINCIAL DE HUESCA)
-  - Description: Plan de Concertación para la realización de la Campaña de Esquí Escolar 2027 por las Comarcas de la provincia de Huesca. Convocada por Diputación Provincial de Huesca (concurrencia competitiva - canónica). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades deportivas. Ámbito: Huesca.
-  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Huesca; Sector de actividad: Actividades deportivas
-  - notion_id: 43e83f94-7b2c-81cb-af2d-f0abe0637afe | Budget: 340.000 € | Reception: 03/12/2026 | Start: 09/12/2026 | End: 22/12/2026
 - [CONVENIO ENTRE LA UNIVERSIDAD DE ZARAGOZA Y LA DIPUTACIÓN PROVINCIAL DE HUESCA PARA EL DESARROLLO DEL DIPLOMA DE ESPECIALIZACIÓN EN FILOLOGÍA ARAGONESA 2026-2029.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950194) (DIPUTACIÓN PROVINCIAL DE HUESCA)
   - Description: Convenio entre la Universidad de Zaragoza y la Diputación Provincial de Huesca para el desarrollo del Diploma de Especialización en Filología Aragonesa 2026-2029. Convocada por Diputación Provincial de Huesca (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Otra educación. Ámbito: Huesca.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Huesca; Sector de actividad: Otra educación

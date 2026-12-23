@@ -1,19 +1,29 @@
 ---
 title: Ayudas sociales en La rioja para Asociaciones y ong
-description: "Recopilatorio de las 46 ayudas activas en La rioja para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 48 ayudas activas en La rioja para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: La rioja
 beneficiario: Asociaciones y ong
 tag_seo: sociales
-count: 46
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+count: 48
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-la-rioja-sociales
 ---
 
 # Ayudas sociales en La rioja para Asociaciones y ong
 
-Ayudas activas (46):
+Ayudas activas (48):
 
+- [CONVENIO DE SUBVENCIÓN NOMINATIVA CON LA ASOCIACIÓN X-FRÁGIL PARA LA REALIZACIÓN DE LOS CURSOS DE HABILIDADES SOCIALES Y DE COCINA , CURSO ESCOLAR 2025-2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/909970) (AYUNTAMIENTO DE CALAHORRA)
+  - Description: Convenio de subvención nominativa con la Asociación X-Frágil para la realización de los cursos de habilidades sociales y de cocina , curso escolar 2025-2026. Convocada por Ayuntamiento de Calahorra (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades artísticas, deportivas y de entretenimiento. Ámbito: La rioja.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: La rioja; Sector de actividad: actividades artísticas, deportivas y de entretenimiento
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8171-8d44-c24518362b04 | Budget: 2000 € | Reception: 02/06/2026
+- [SUBVENCIÓN ASOCIACIÓN 'VIVE EL VILLAR' 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948358) (AYUNTAMIENTO DE VILLAR DE ARNEDO, EL)
+  - Description: Subvención asociación 'vive el villar' 2026. Convocada por Ayuntamiento de Villar de Arnedo, el (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: otros servicios. Ámbito: La rioja.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: La rioja; Sector de actividad: otros servicios
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-816c-92c0-ca1699bb47c2 | Budget: 1500 € | Reception: 14/12/2026 | Start: 10/12/2026 | End: 28/12/2026
 - [CONVENIO FUNDACIÓN FRANCISCA BRETÓN. ADECUACIÓN SEDE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949785) (CONSEJERÍA DE SALUD Y POLÍTICAS SOCIALES)
   - Description: Financiación de la adecuación de la sede de la Fundación Francisca Bretón Ibáñez para potenciar sus proyectos sociales y de estimulación dirigidos a personas desfavorecidas en La Rioja.
   - Requirements: Ser la Fundación Francisca Bretón Ibáñez; Tener la sede a adecuar ubicada en la Comunidad Autónoma de La Rioja; Integrar la perspectiva de género en la ejecución del proyecto; No incurrir en prácticas discriminatorias por razón de género sancionadas en firme

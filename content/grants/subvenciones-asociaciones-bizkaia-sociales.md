@@ -1,0 +1,245 @@
+---
+title: Ayudas sociales en Bizkaia para Asociaciones y ong
+description: "Recopilatorio de las 49 ayudas activas en Bizkaia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+region: Bizkaia
+beneficiario: Asociaciones y ong
+tag_seo: sociales
+count: 49
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
+slug: subvenciones-asociaciones-bizkaia-sociales
+---
+
+# Ayudas sociales en Bizkaia para Asociaciones y ong
+
+Ayudas activas (49):
+
+- [CONVOCATORIA 2026 DE SUBVENCIONES A ENTIDADES COLABORADORAS DE LOS SERVICIOS SOCIALES MUNICIPALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942099) (AYUNTAMIENTO DE PORTUGALETE)
+  - Description: Subvenciones del Ayuntamiento de Portugalete para entidades sin ánimo de lucro colaboradoras de los servicios sociales municipales. Financia actividades de prevención, atención e integración social dirigidas a personas en riesgo o vulnerabilidad residentes en el municipio.
+  - Requirements: Entidades sin ánimo de lucro colaboradoras con los Servicios Sociales municipales; Sede social o delegación en Portugalete o presencia activa previa en el municipio; Inscrita en el Registro General de Asociaciones o Fundaciones del País Vasco; Al menos un año de antigüedad en el registro a la fecha de la convocatoria; Desarrollo de la actividad o destinatarios residentes en Portugalete por un año mínimo; Estructura suficiente para garantizar el cumplimiento de sus objetivos; Al corriente de las obligaciones tributarias y de la Seguridad Social; Al corriente de la justificación de subvenciones municipales anteriores; Trayectoria en igualdad de género o fines estatutarios de promoción de la igualdad; No incurrir en las causas de exclusión del artículo 13 de la Ley 38/2003; No estar sancionada por discriminación por razón de sexo o incumplimiento de igualdad
+  - notion_id: 43f83f94-7b2c-8104-9b8a-c6b99e44fae8 | Budget: 50.000 € | Reception: 13/11/2026 | Start: 16/11/2026
+- [OBSERVATORIO DE LA INMIGRACIÓN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943442) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta subvención nominativa del Ayuntamiento de Bilbao financia el desarrollo del programa 'Observatorio Local de la Inmigración' durante el año 2026. La ayuda está dirigida exclusivamente a la Universidad del País Vasco (EHU/UPV) para la ejecución de actividades relacionadas con la promoción social y la integración.
+  - Requirements: Ser la Universidad del País Vasco (EHU/UPV); Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No tener pendiente de justificar subvenciones anteriores; Haber reintegrado subvenciones previas cuando haya sido requerido
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81db-becd-eb54b6a42af9 | Budget: 7650 € | Reception: 19/11/2026
+- [SUBVENCION CARITAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943627) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención destinada a entidades sin ánimo de lucro del sector asociativo en Bizkaia, destinada a financiar servicios sociales y promoción social. Se entrega dineraria sin contraprestación bajo el crédito adicional 2026CA24.
+  - Requirements: Entidades jurídicas que no realicen actividad económica; Estar situadas en Bizkaia; Desarrollar actividades asociativas orientadas a servicios sociales y promoción social
+  - notion_id: 43f83f94-7b2c-8165-a79d-ef730706159a | Budget: 150.000 € | Reception: 20/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ACUERDO POR EL QUE SE CONCEDE UNA SUBVENCIÓN NOMINATIVA A LA ASOCIACIÓN ZAS! ZURRUMURRUEN AURKAKO SAREA/ RED VASCA ANTIRUMORES Y SE APRUEBA EL CONVENIO REGULADOR A FIRMAR CON LA ENTIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944091) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Financia el proyecto 'Proceso comunitario en la Margen Izquierda' de la Asociación ZAS! ZURRUMURRUEN AURKAKO SAREA/RED VASCA ANTIRUMORES, con actividades de memoria y reflexión sobre migraciones en Bizkaia.
+  - Requirements: Entidad sin ánimo de lucro con NIF G95942926, domiciliada en Bilbao.; Proyecto 'Proceso comunitario en la Margen Izquierda' en sector educación.; Proyecto debe ser de memoria y reflexión sobre migraciones en Bizkaia.; Fondos solo para actividades previstas, no para gastos distintos.; Debe firmar el convenio regulador de la subvención.; Beneficiario debe estar dentro del territorio de Bizkaia.; Proyecto orientado a servicios sociales y promoción social.; Entidad no desarrolla actividad económica.
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-818b-89f0-cc884d2816d2 | Budget: 30.000 € | Reception: 23/11/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DEL DEPARTAMENTO DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE A LA ASOCIACIÓN COOPERA - COOPERACIÓN AL DESARROLLO UNA SUBVENCIÓN DIRECTA EXCEPCIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944191) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Concesión directa excepcional de una subvención a la Asociación Cooperar - Cooperación al Desarrollo para financiar un proyecto de respuesta de emergencia a la crisis de salud mental y conducta suicida derivada del trauma de guerra en la República Democrática del Congo.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Reunir los requisitos del artículo 12 de la Norma Foral 5/2005; No estar afectada por las prohibiciones del artículo 42 de la Norma Foral 4/2018; Estar al corriente de las obligaciones tributarias y con la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8137-833f-d1fd2660b7ef | Budget: 80.000 € | Reception: 24/11/2026
+- [DECRETO FORAL DE LA DIPUTACIÓN FORAL DE BIZKAIA, POR EL QUE SE APRUEBAN LAS BASES REGULADORAS Y LA CONVOCATORIA DE SUBVENCIONES FORALES DESTINADAS A PROYECTOS DE PARTICIPACIÓN CIUDADANA Y SOCIAL PROMOVIDOS POR ENTIDADES LOCALES DE BIZKAIA PARA EL AÑO 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944222) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Subvenciones en régimen de concurrencia competitiva de la Diputación Foral de Bizkaia para financiar proyectos de participación ciudadana y social durante 2027, incluidos procesos de relación digital y la creación o mejora de espacios y órganos formales de participación. Están dirigidas a entidades locales de Bizkaia.
+  - Requirements: Ser entidad local ubicada en el ámbito territorial de Bizkaia.; Ser persona jurídica que no desarrolla actividad económica.; Desarrollar políticas municipales de interés común en su ámbito competencial, individualmente o mediante entidades de participación municipal.
+  - notion_id: 43f83f94-7b2c-8168-a4e8-c1abb8e09b2c | Budget: 400.000 € | Reception: 24/11/2026 | Start: 25/01/2027 | End: 12/02/2027
+- [CONVENIO ENTRE EL AYUNTAMIENTO DE ETXEBARRI Y LA ENTIDAD MARATONES SOLIDARIOS JAVI CONDE](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945462) (AYUNTAMIENTO DE ETXEBARRI)
+  - Description: Convenio de colaboración entre el Ayuntamiento de Etxebarri y la entidad Maratones Solidarios Javi Conde para la promoción de actividades deportivas y sociales en Bizkaia.
+  - Requirements: Personas jurídicas que no desarrollan actividad económica; Actividades artísticas, deportivas y de entretenimiento; Ámbito territorial de Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8181-a1cf-ce8b290b3f6e | Budget: 1500 € | Reception: 30/11/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE Y ABONA UNA SUBVENCIÓN DIRECTA EXCEPCIONAL A LA ASOCIACIÓN PARA LA DIFUSIÓN DE LA CULTURA DEL INMIGRANTE "CAMINO AL BARRIO"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945721) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: ORDEN FORAL de la diputada foral de Empleo, Cohesión Social e Igualdad, por la que se concede y abona una subvención directa excepcional a la Asociación para la Difusión de la Cultura del Inmigrante "Camino al Barrio". Convocada por Diputación Foral de Bizkaia (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: agricultura, ganadería, silvicultura y pesca, otros servicios. Ámbito: Bizkaia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Bizkaia; Sector de actividad: agricultura, ganadería, silvicultura y pesca, otros servicios
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-816a-86a1-d1029e3bb9dd | Budget: 50.000 € | Reception: 01/12/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE Y ABONA UNA SUBVENCIÓN DIRECTA NOMINATIVA A LA FUNDACIÓN ATHLETIC CLUB/ ATHLETIC CLUB FUNDAZIOA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945739) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Subvención directa nominativa de la Diputación Foral de Bizkaia a la Fundación Athletic Club para financiar el proyecto 'Villagol 2026/2027' en Lima, Perú, enfocado en la prevención de la violencia juvenil y la promoción del deporte femenino.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar vinculada al sector de actividades artísticas, deportivas y de entretenimiento; Ejecutar el proyecto en Villa El Salvador, Lima, Perú; Realizar las acciones antes del 30 de junio de 2027; Justificar los gastos mediante cuenta justificativa antes del 30 de septiembre de 2027; Cumplir con la normativa de igualdad entre mujeres y hombres; Incluir el logotipo de la Diputación Foral de Bizkaia en la difusión
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8131-bb91-e98fd1802fb0 | Budget: 25.000 € | Reception: 01/12/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE Y ABONA UNA SUBVENCIÓN DIRECTA CON CARÁCTER EXCEPCIONAL A LA ASOCIACIÓN DE AYUDA Y COLABORACIÓN CON EL PUEBLO SAHARAUI "JAIMA"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946076) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Subvención directa excepcional de la Diputación Foral de Bizkaia a la asociación 'Jaima' para financiar el proyecto 'Vacaciones en paz 2026', que cubre los billetes de avión de menores saharauis acogidos temporalmente por familias vascas.
+  - Requirements: Ser la asociación De ayuda y colaboración con el pueblo saharaui 'Jaima' (NIF G01462787).; Estar al corriente de las obligaciones tributarias y con la Seguridad Social.
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81d4-9531-eaf59dcdd313 | Budget: 2208,25 € | Reception: 02/12/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD DE CONCESIÓN Y ABONO DE SUBVENCIÓN DIRECTA EXCEPCIONAL A LA ASOCIACIÓN CENTRO DE DOCUMENTACION DE MUJERES "MAITE ALBIZ" EMAKUMEEN DOKUMENTAZIO ZENTROA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946323) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Esta convocatoria financia a la Asociación Centro de Documentación de Mujeres "Maite Albiz" para la realización de trabajos de conservación, gestión y difusión de fondos documentales especializados en mujer, género y feminismo durante los años 2027 y 2028 en Bizkaia.
+  - Requirements: Entidad beneficiaria específica: Asociación Centro de Documentación de Mujeres "Maite Albiz" Emakumeen Dokumentazio Zentroa.; Estar al corriente de obligaciones tributarias y con la Seguridad Social.; No ser deudora por resolución de procedencia de reintegro.; Cumplir los requisitos establecidos en la Norma Foral 5/2005 de subvenciones de Bizkaia y en la Norma Foral 4/2018 para la Igualdad de Mujeres y Hombres.
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8101-8680-ddba572d7cc3 | Budget: 41.000 € | Reception: 02/12/2026
+- [ORDEN FORAL DE DIPUTADA FORAL DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE UNA SUBVENCIÓN DIRECTA A"GOIZTIRI ELKARTEA" DE ACCIÓN SOCIAL PARA LA NORMALIZACIÓN E INCORPORACIÓN SOCIALY LABORAL DE COLECTIVOS EN SITUACIÓN Y/O RIESGO EXCLUSION](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946336) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Esta subvención directa financia la puesta en marcha de una solución alojativa en Barakaldo vinculada al programa Ostatuz Bizkaia, dirigida a ofrecer una alternativa habitacional temporal a personas en situación de exclusión social atendidas en el marco del programa Bideberri.
+  - Requirements: Entidad beneficiaria específica Goiztiri Elkartea; Cumplir los requisitos del artículo 12 de la Norma Foral 5/2005; Cumplir los requisitos de los artículos 13 y siguientes del Decreto Foral 34/2010; No estar afectada por las prohibiciones del artículo 42 de la Norma Foral 4/2018 para la Igualdad de Mujeres y Hombres; Estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8178-bda3-fba68d60faeb | Budget: 32.673 € | Reception: 02/12/2026
+- [PROGRAMA ETORKIZUNA MUSIKATAN. NORAI ELKARTEA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946564) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria financia el proyecto Etorkizuna Musikatan para promover el desarrollo comunitario, la cohesión social y la transformación mediante la cultura en los barrios de San Francisco y Bilbao La Vieja. Está dirigida a la Asociación Norai.
+  - Requirements: Persona juridica sin animo de lucro; No desarrollar actividad economica; Ubicacion en Bizkaia
+  - notion_id: 43f83f94-7b2c-8171-bedd-e4b26cef3f2e | Budget: 40.000 € | Reception: 03/12/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN "AIZAHARBE" 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946676) (AYUNTAMIENTO DE ORTUELLA)
+  - Description: Esta convocatoria financia mediante una subvención nominativa a la Asociación de Vecinos del Barrio de Aiega "Aizaharbe" para colaborar en la organización de actividades deportivas, culturales y festivas durante el ejercicio 2026 en el municipio de Ortuella.
+  - Requirements: Asociación sin ánimo de lucro; Estar al corriente de las obligaciones tributarias y de la Seguridad Social; No estar incurso en prohibiciones para ser beneficiario de subvenciones
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8144-93a4-dff0de5e2fd4 | Budget: 1000 € | Reception: 03/12/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN GITANA DE MUJERES SIM ROMI](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947808) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención nominativa del Ayuntamiento de Barakaldo dirigida a la Asociación Gitana de Mujeres Sim Romi para la promoción social y servicios sociales en Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar vinculada a la promoción social y servicios sociales; Operar en el ámbito territorial de Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-817e-bc9e-de37ea73329a | Budget: 1000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN GOIZTIRI ELKARTEA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947812) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención nominativa del Ayuntamiento de Barakaldo dirigida a la Asociación Goiztiri Elkarte para la prestación de servicios sociales y promoción social en Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Estar ubicada en el ámbito territorial de Bizkaia; Dedicarse a actividades administrativas y servicios auxiliares
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81af-8d85-e2015431e761 | Budget: 1000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA FUNDACIÓN TRABAJADORES DE LA SIDERURGIA INTEGRAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947819) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención nominativa del Ayuntamiento de Barakaldo dirigida a la Fundación Trabajadores de la Siderurgia Integral para la prestación de servicios sociales y promoción social.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Bizkaia; Dedicarse a actividades administrativas y servicios auxiliares
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81bd-be2c-e721900dc7a7 | Budget: 1000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN CLARA CAMPOAMOR](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947830) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención nominativa del Ayuntamiento de Barakaldo dirigida a la Asociación Clara Campoamor para la financiación de servicios sociales y promoción social en el ámbito de Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Bizkaia; Dedicarse a actividades administrativas y servicios auxiliares
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-818f-8528-ced5d369a616 | Budget: 1000 € | Reception: 10/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ORDEN FORAL DE LA DIPUTADA FORAL DEL DEPARTAMENTO DE EMPLEO, COHESIÓN SOCIAL E IGUALDAD, POR LA QUE SE CONCEDE A LA EUSKAL HERRIKO UNIBERTSITATEA UNA SUBVENCIÓN DIRECTA PARA EL DESARROLLO DEL PROYECTO “MÁSTER EN INTERVENCIÓN CON ADOLESCENTES Y JÓVENES EN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947881) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: Esta convocatoria concede una subvención directa a la Euskal Herriko Unibertsitatea para financiar el desarrollo del proyecto "Máster en intervención con adolescentes y jóvenes en riesgo y conflicto social". Está dirigida a dicha entidad beneficiaria con la finalidad de impulsar la formación especializada en el ámbito de los servicios sociales y la promoción social.
+  - Requirements: Estar al corriente de las obligaciones tributarias y con la Seguridad Social; Cumplir los requisitos establecidos en el artículo 12 de la Norma Foral 5/2005 y los artículos 13 y siguientes del Decreto Foral 34/2010; No estar afectada por las prohibiciones para la igualdad de mujeres y hombres recogidas en el artículo 42 de la Norma Foral 4/2018
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81ef-a20c-d64a5c804351 | Budget: 8000 € | Reception: 10/12/2026
+- [SUBVENCION GOIZTIRI 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948060) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvencion goiztiri 2026. Convocada por Ayuntamiento de Barakaldo (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades asociativas. Ámbito: Bizkaia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Bizkaia; Sector de actividad: Actividades asociativas
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8196-8912-ed4082ca158e | Budget: 70.000 € | Reception: 11/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [ZURRUMURRUEN AURKAKO SAREA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948118) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta subvención financia las actividades básicas de funcionamiento, sensibilización e incidencia social de la Asociación Zas! Zurrumurruen Aurkako Sarea en Euskadi durante el año 2026. Está dirigida específicamente a dicha entidad sin ánimo de lucro por parte del Ayuntamiento de Bilbao.
+  - Requirements: Entidad beneficiaria especifica: Asociación Zas! Zurrumurruen Aurkako Sarea; Estar al corriente en el pago de las obligaciones fiscales; Estar al corriente de las obligaciones con la Seguridad Social o no tener trabajadores a su cargo; No tener pendientes de justificar subvenciones anteriores; No tener deudas por requerimientos de reintegro de subvenciones
+  - notion_id: 43f83f94-7b2c-8174-99f4-d5c420cf0535 | Budget: 5000 € | Reception: 11/12/2026
+- [INSERCION SOCIOLABORAL MUJERES VÍCTIMAS DE VIOLENCIA DE GÉNERO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948132) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria financia el programa de acompañamiento a la inclusión social y laboral para mujeres supervivientes de violencia machista desarrollado por la asociación Margotu. Está dirigida específicamente a esta entidad sin ánimo de lucro mediante una subvención nominativa del Ayuntamiento de Bilbao.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Asociación Margotu; Ubicación en Bilbao o Bizkaia; Al corriente de obligaciones tributarias y con la Seguridad Social; No incurrir en prohibiciones del artículo 13 de la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-817b-8cb1-ecf3b9e03c75 | Budget: 17.500 € | Reception: 11/12/2026
+- [COLEGIO DE PSICOLOGÍA: PSIKOLOGIA KALEAN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948183) (AYUNTAMIENTO DE BILBAO)
+  - Description: Subvención directa del Ayuntamiento de Bilbao para financiar servicios sociales y promoción social en Bizkaia, dirigida a personas jurídicas sin actividad económica.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Operar en el sector de servicios sociales sin alojamiento; Estar ubicada en Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8143-9b68-c164ddf638eb | Budget: 3000 € | Reception: 11/12/2026
+- [CONGRESO BANCO DE ALIMENTOS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948186) (AYUNTAMIENTO DE BILBAO)
+  - Description: Subvención directa del Ayuntamiento de Bilbao para financiar el Congreso del Banco de Alimentos. Está dirigida a personas jurídicas sin actividad económica dedicadas a servicios sociales en Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolla actividad económica; Dedicarse a otras actividades de servicios sociales sin alojamiento; Operar en el ámbito territorial de Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8164-a743-e3108e52d4b4 | Budget: 3000 € | Reception: 11/12/2026
+- [EGUNON ETXEA. CÁRITAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948189) (AYUNTAMIENTO DE BILBAO)
+  - Description: Financia el desarrollo del programa de atención diurna "Egunon Etxea" de Cáritas Diocesana de Bilbao durante el año 2026. Está dirigida a entidades sin ánimo de lucro para la prestación de servicios sociales en Bizkaia.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Cáritas Diocesana de Bilbao
+  - notion_id: 43f83f94-7b2c-8149-ab2c-cfed56781a87 | Budget: 50.000 € | Reception: 11/12/2026
+- [ASOCIACIÓN MUJERES UNIDAS `NISSA MUTAHIDAT`](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948999) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Concesión directa de una subvención a la asociación Mujeres Unidas Nissa Mutahidat para el desarrollo de actividades asociativas en el ámbito de los servicios sociales y la promoción social en Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Dedicarse a actividades asociativas; Operar en el ámbito territorial de Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-819a-817a-c74da602c683 | Budget: 1500 € | Reception: 16/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCION ASOC. HAY UNA ESPERANZA PARA TI AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949048) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Subvención de concesión directa del Ayuntamiento de Barakaldo destinada a la Asociación Hay una Esperanza para Ti. La ayuda financia actividades asociativas en el ámbito de los servicios sociales y la promoción social durante el año 2026.
+  - Requirements: Ser la Asociación Hay una Esperanza para Ti; Personas jurídicas que no desarrollan actividad económica; Pertenecer al sector de actividades asociativas; Ámbito territorial de Bizkaia
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81ed-b38b-c78e63260ed6 | Budget: 7500 € | Reception: 16/12/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [PROMOCION DEL ASOCIACIONISMO VECINAL Y LA PARTICIPACION CIUDADANA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949385) (AYUNTAMIENTO DE BILBAO)
+  - Description: Convocatoria del Ayuntamiento de Bilbao destinada a financiar proyectos para la promoción del asociacionismo vecinal y la participación ciudadana. Está dirigida a entidades sin ánimo de lucro en Bizkaia.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica.; Pertenecer al ámbito territorial de Bizkaia.; Desarrollar actividades en los sectores de edición u otras actividades asociativas.
+  - notion_id: 43f83f94-7b2c-81fa-af39-ebc7be0d5681 | Budget: 26.800 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [INICIATIVAS PARA PROMOVER LA CORRESPONSABILIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949392) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria del Ayuntamiento de Bilbao financia iniciativas destinadas a promover la corresponsabilidad en el ámbito de los servicios sociales y la promoción social. Está dirigida a personas jurídicas que no desarrollan actividad económica.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica.; Desarrollar la actividad en el ámbito territorial de Bizkaia.
+  - notion_id: 43f83f94-7b2c-81cf-bdfd-d3fa1d6812ce | Budget: 25.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [EMPODERAMIENTO DEL MOVIMIENTO ASOCIATIVO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949414) (AYUNTAMIENTO DE BILBAO)
+  - Description: Subvención del Ayuntamiento de Bilbao destinada al empoderamiento del movimiento asociativo en Bizkaia. Está dirigida a personas jurídicas que no desarrollan actividad económica.
+  - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar ubicada en el ámbito territorial de Bizkaia
+  - notion_id: 43f83f94-7b2c-8181-b067-d2f5344d7f91 | Budget: 20.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [FUNCIONAMIENTO DE ASOCIACIONES DE PERSONAS INMIGRANTES.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949417) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria financia los gastos generales de gestión de asociaciones de personas inmigrantes en Bilbao. Está dirigida a entidades sin ánimo de lucro integradas principalmente por personas extranjeras que promuevan la inclusión, la participación social y la convivencia intercultural en el municipio.
+  - Requirements: Asociaciones de personas inmigrantes con base social y junta directiva compuestas principalmente por personas extranjeras; Estar inscritas en el Registro de Entidades para la Participación Ciudadana de Bilbao al menos un año; Contar con un mínimo de 20 personas asociadas; Acreditar al menos un año de experiencia en el desarrollo de programas interculturales en Bilbao; Haber justificado correctamente las subvenciones municipales recibidas en convocatorias de 2026 o anteriores; No estar incurso en las prohibiciones legales para obtener la condición de entidad beneficiaria
+  - notion_id: 43f83f94-7b2c-8174-9b1a-cf70469ac8cc | Budget: 15.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [PROGRAMAS PARA LA PROMOCION DE LA INTERCULTURALIDAD Y LA COHESION SOCIAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949418) (AYUNTAMIENTO DE BILBAO)
+  - Description: Subvenciones del Ayuntamiento de Bilbao para financiar proyectos y programas que promuevan la interculturalidad y la cohesión social en el municipio. Están dirigidas a entidades sin ánimo de lucro y consorcios que trabajen en el ámbito de la inmigración y la convivencia intercultural.
+  - Requirements: Ser entidades sin ánimo de lucro o consorcios de entidades; Tener sede central o delegación permanente en Bilbao con al menos un año de antigüedad; Tener entre sus fines la promoción de la convivencia, la cohesión social y la interculturalidad; Acreditar presencia activa en Bilbao con actividades públicas y abiertas desarrolladas durante el último año; Estar inscritas y con datos actualizados en el Registro de Entidades de Participación Ciudadana del Ayuntamiento; Estar al corriente de obligaciones fiscales, con la Seguridad Social y tributarias municipales; Tener totalmente justificadas las subvenciones municipales correspondientes al año 2026 o anteriores; No estar incursa en prohibiciones legales para obtener la condición de beneficiaria ni en sanciones de igualdad
+  - notion_id: 43f83f94-7b2c-8132-b4b5-fb392ade87fe | Budget: 30.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [SENSIBILIZACION, EDUCACION PARA LA TRANSFORMACION SOCIAL - PROGRAMAS ANUALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949429) (AYUNTAMIENTO DE BILBAO)
+  - Description: El Ayuntamiento de Bilbao financia proyectos y programas de educación para la transformación social, ciudadanía global y sensibilización en materia de cooperación al desarrollo y derechos humanos. Está dirigida a asociaciones y entidades sin ánimo de lucro, o sus consorcios, vinculadas al municipio de Bilbao.
+  - Requirements: Asociaciones y entidades sin ánimo de lucro o consorcios de las mismas; Tener sede central o delegación permanente en Bilbao con al menos dos años de antigüedad; Contar con fines estatutarios de sensibilización, ciudadanía global, transformación social o derechos humanos; Demostrar presencia activa en Bilbao mediante actividades afines en los últimos dos años; Estar inscritas en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao; Tener justificadas las subvenciones del Ayuntamiento de Bilbao del año 2025 o anteriores; No disponer de convenio por subvención nominal municipal en 2027 para el mismo programa; No incurrir en prohibiciones legales para obtener la condición de beneficiaria
+  - notion_id: 43f83f94-7b2c-81c9-868c-de795c5be5cd | Budget: 190.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [SENSIBILIZACION, EDUCACION PARA LA TRANSFORMACION SOCIAL  - PROGRAMAS BIENALES](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949431) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria del Ayuntamiento de Bilbao financia programas bienales de educación para la transformación social, ciudadanía global y sensibilización en materia de cooperación al desarrollo y derechos humanos. Está dirigida a asociaciones y entidades sin ánimo de lucro.
+  - Requirements: Asociaciones y entidades sin ánimo de lucro o agrupaciones de las mismas; Tener sede central o delegación permanente en Bilbao con al menos dos años de antigüedad; Fines estatutarios vinculados a la educación para la ciudadanía global, transformación social o derechos humanos; Acreditar presencia activa en Bilbao mediante actividades realizadas en los dos últimos años; Estar inscritas y actualizadas en el Registro de Entidades de Participación Ciudadana del Ayuntamiento de Bilbao; Haber gestionado al menos un proyecto subvencionado por el Ayuntamiento en esta materia en los últimos cuatro años; Tener totalmente justificadas las subvenciones municipales concedidas en el año 2025 o anteriores; No estar incursas en prohibiciones legales para ser beneficiarias ni en infracciones en materia de igualdad
+  - notion_id: 43f83f94-7b2c-8126-92f2-ef3bc6d5edca | Budget: 80.000 € | Reception: 17/12/2026 | Start: 18/12/2026 | End: 19/02/2027
+- [PROYECTO ZUBIRIK PLAY](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949963) (AYUNTAMIENTO DE BILBAO)
+  - Description: Concesión directa de una subvención nominativa a la Asociación Bilbao Historiko Elkarte para financiar el programa Zubirik Play en 2026. El proyecto busca fortalecer la cohesión social, la participación comunitaria y la inclusión en los barrios históricos de Bilbao.
+  - Requirements: Ser persona jurídica sin ánimo de lucro; No desarrollar actividad económica; Estar inscrita en el Registro de Asociaciones; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No estar incursa en causas de prohibición para obtener subvenciones; Ejecutar el programa en los barrios históricos de Bilbao
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8170-b20e-eee985896a3f | Budget: 13.197 € | Reception: 18/12/2026
+- [ALOJAMIENTO PERSONAS SIN HOGAR-OLA FRÍO. CRUZ ROJA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949967) (AYUNTAMIENTO DE BILBAO)
+  - Description: Financia el programa de alojamiento temporal y apoyo para personas sin hogar durante la ola de frío en Bilbao. Está dirigida a Cruz Roja para desarrollar servicios de acogida, aseo, soporte alimentario y entrega de kits invernales.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Estar al corriente de las obligaciones de la Ley General de Subvenciones
+  - notion_id: 43f83f94-7b2c-814b-a4fc-edf013256302 | Budget: 175.000 € | Reception: 18/12/2026
+- [JORNADA INTERGENERACIONAL. EDE FUNDAZIOA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949972) (AYUNTAMIENTO DE BILBAO)
+  - Description: Esta convocatoria financia la realización de cuatro jornadas intergeneracionales orientadas a hacer frente a la soledad no deseada y al aislamiento social en el entorno. Está dirigida a Fundación EDE como entidad beneficiaria especializada en servicios sociales y promoción social.
+  - Requirements: Persona jurídica sin ánimo de lucro que no desarrolla actividad económica; Ámbito territorial en Bizkaia
+  - notion_id: 43f83f94-7b2c-817c-b0ac-d264052d6b76 | Budget: 27.472 € | Reception: 18/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA APNABI 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950357) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa para financiar los gastos de actividades de apoyo familiar, ocio y tiempo libre de la Asociación APNABI durante 2026. El objetivo es fomentar proyectos de intervención social y diversidad funcional en el municipio de Getxo.
+  - Requirements: Ser la Asociación APNABI con CIF G48094932; Entidad social sin ánimo de lucro que no desarrolla actividad económica; Realizar actividades y proyectos dentro del municipio de Getxo; Desarrollar actuaciones en materia de servicios sociales y diversidad funcional
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8148-8a32-ebdd368a885b | Budget: 154.175 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA CARITAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950367) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa concedida por el Ayuntamiento de Getxo a Cáritas Diocesana de Bilbao para financiar las actividades de acompañamiento social dirigidas a familias en situación de vulnerabilidad en el municipio durante el año 2026.
+  - Requirements: Ser la Asociación Cáritas Diocesana de Bilbao; Realizar actividades de acompañamiento social a familias en situación de vulnerabilidad; Llevar a cabo las actividades subvencionadas en el municipio de Getxo
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-818e-94df-fdcc2121ea28 | Budget: 15.750 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA CRUZ ROJA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950372) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa destinada a financiar el Programa de Cruz Roja en Getxo, el cual se orienta a la atención de personas mayores, sin hogar y familias en extrema vulnerabilidad en el municipio.
+  - Requirements: Ser la Asociación Cruz Roja Española; Desarrollar las actividades y programas de atención social en el municipio de Getxo
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-818d-9b4e-e089e13ce7f6 | Budget: 130.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA ASOCIACIÓN GAUDE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950383) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa del Ayuntamiento de Getxo a la Asociación GAUDE para financiar actividades de ocio y participación social. El proyecto busca mejorar la calidad de vida, autonomía personal e integración comunitaria de personas con discapacidad intelectual y sus familias en el municipio durante el año 2026.
+  - Requirements: Ser la Asociación GAUDE con CIF G48130793; Ser una entidad social sin ánimo de lucro que no desarrolla actividad económica; Realizar actividades y proyectos dentro del municipio de Getxo; Actuar en el ámbito de los servicios sociales municipales y la diversidad funcional; Orientar las actuaciones a la mejora de la autonomía e integración de personas con discapacidad intelectual
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81ac-9c3c-d050138e6cb3 | Budget: 59.063 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA ASOCIACIÓN GIZATIAR 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950396) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa destinada a financiar el funcionamiento y las actividades de participación social, fomento de la autoestima y autonomía de las mujeres de la Asociación GIZATIAR en Getxo.
+  - Requirements: Ser la entidad designada nominativamente Asociación GIZATIAR; Estar al corriente de las obligaciones tributarias con Hacienda y el Ayuntamiento de Getxo; Estar al corriente de las obligaciones con la Seguridad Social; No incurrir en las prohibiciones para obtener la condición de beneficiario según la Ley General de Subvenciones
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-81c7-be1b-cb9192059640 | Budget: 30.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA PERTSONALDE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950413) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa concedida a la Asociación PERTSONALDE para financiar programas de apoyo, acompañamiento y atención a personas en situación de riesgo de exclusión social sin red familiar en Getxo durante 2026.
+  - Requirements: Ser la Asociación PERTSONALDE con NIF G48905871; Desarrollar las actividades del programa subvencionado en el municipio de Getxo durante el año 2026
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8168-93da-fd3b00032c38 | Budget: 189.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA FEDERACIÓN PLATAFORMA INMIGRANTES DE GETXO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950467) (AYUNTAMIENTO DE GETXO)
+  - Description: Financia los gastos de funcionamiento, asesoramiento asociativo y desarrollo de espacios de encuentro para la convivencia e inclusión social, dirigidos a la Federación Plataforma Inmigrantes de Getxo.
+  - Requirements: Estar constituido como la entidad Federación Plataforma Inmigrantes de Getxo; Ser una entidad social sin ánimo de lucro; Realizar actividades y proyectos en el municipio de Getxo
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8175-9c18-ca623ad739d5 | Budget: 42.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA SAN NIKOLAS ZABALIK 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950470) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa a la Asociación SAN NIKOLAS ZABALIK para financiar actividades de apoyo y acompañamiento a personas en riesgo de exclusión social sin red familiar. El programa fomenta la cohesión social, el voluntariado y la creación de comunidades acogedoras en el municipio de Getxo.
+  - Requirements: Ser la Asociación SAN NIKOLAS ZABALIK; Ser una entidad social sin ánimo de lucro; Realizar actividades y proyectos en el municipio de Getxo; Desarrollar intervenciones en materia de servicios sociales y exclusión social
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-814d-8b55-f2780d64f62a | Budget: 136.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA SAREKIDE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950476) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa destinada a la Asociación SAREKIDE para financiar gastos de actividades de participación social y promoción del voluntariado transformador en Getxo durante 2026. Busca apoyar y difundir la actividad de entidades sociales, facilitando espacios de encuentro y canales de participación ciudadana.
+  - Requirements: Ser la Asociación SAREKIDE; Ser una persona jurídica que no desarrolla actividad económica; Ser una entidad social sin ánimo de lucro; Realizar actividades en el municipio de Getxo; Desarrollar proyectos de servicios sociales o intervención comunitaria
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-818d-80bf-e8d1ceb4094b | Budget: 50.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA SORTARAZI 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950478) (AYUNTAMIENTO DE GETXO)
+  - Description: Subvención nominativa del Ayuntamiento de Getxo a la asociación SORTARAZI para financiar los programas Hazia y Gazteekin. Financia actividades de apoyo integral a personas con dificultades socioeconómicas, jóvenes inmigrantes y grupos en riesgo de exclusión social.
+  - Requirements: Ser entidad social sin ánimo de lucro; Realizar actividades en el municipio de Getxo; Desarrollar proyectos enmarcados en competencias de servicios sociales municipales; Intervenir en áreas como juventud, inmigración, prevención de adicciones o igualdad
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8160-b5c3-c5ef2561dbc8 | Budget: 90.927,13 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [CONCESIÓN SUBVENCIÓN NOMINATIVA FUNDACIÓN ARGIA 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950482) (AYUNTAMIENTO DE GETXO)
+  - Description: Concesión de una subvención nominativa a la Fundación Argia para financiar el proyecto 'Harremanak eta Ahotsak', que incluye actividades de ocio, integración social y radio para personas con enfermedad mental en Getxo.
+  - Requirements: Ser entidad social sin ánimo de lucro; Realizar actividades en el municipio de Getxo; Desarrollar proyectos enmarcados en competencias de servicios sociales municipales; Trabajar en áreas como diversidad funcional o integración social
+  - Nominative Grant
+  - notion_id: 43f83f94-7b2c-8199-9e84-ff9511c6b65c | Budget: 45.000 € | Reception: 21/12/2026 | Start: 02/01/2026 | End: 30/12/2026
+- [SUBVENCION INICIATIVAS SOLIDARIAS 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/950807) (AYUNTAMIENTO DE BARAKALDO)
+  - Description: Financia iniciativas solidarias mediante subvenciones dinerarias sin contraprestación, dirigidas a entidades sin ánimo de lucro del sector asociativo en Bizkaia para servicios y promoción social.
+  - Requirements: Ser persona jurídica sin actividad económica; Desarrollar actividades asociativas; Tener domicilio o sede en Bizkaia
+  - notion_id: 43f83f94-7b2c-8144-b15b-f61f5b113c77 | Budget: 8000 € | Reception: 22/12/2026 | Start: 01/01/2026 | End: 31/12/2026
