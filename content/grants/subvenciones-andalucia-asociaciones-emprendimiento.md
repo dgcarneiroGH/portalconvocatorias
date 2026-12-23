@@ -1,16 +1,17 @@
 ---
-title: Ayudas para emprendimiento en Andalucia para Asociaciones y ong
+title: Ayudas para emprender en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 7 ayudas activas en Andalucia para Asociaciones y ong dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: emprendimiento
+frase_tag: "para emprender"
 count: 7
 publication_date: 2026-11-17
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-emprendimiento
 ---
 
-# Ayudas para emprendimiento en Andalucia para Asociaciones y ong
+# Ayudas para emprender en Andalucia para Asociaciones y ong
 
 Ayudas activas (7):
 

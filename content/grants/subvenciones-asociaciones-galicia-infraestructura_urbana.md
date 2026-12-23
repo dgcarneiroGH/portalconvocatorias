@@ -1,16 +1,17 @@
 ---
-title: Ayudas para infraestructura urbana en Galicia para Asociaciones y ong
-description: "Recopilatorio de las 8 ayudas activas en Galicia para Asociaciones y ong dentro del sector infraestructura_urbana, con presupuesto y plazos de solicitud."
+title: Ayudas para obras e infraestructuras en Galicia para Asociaciones y ong
+description: "Recopilatorio de las 8 ayudas activas en Galicia para Asociaciones y ong dentro del sector infraestructura urbana, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: infraestructura_urbana
+frase_tag: "para obras e infraestructuras"
 count: 8
 publication_date: 2026-11-10
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-galicia-infraestructura_urbana
 ---
 
-# Ayudas para infraestructura_urbana en Galicia para Asociaciones y ong
+# Ayudas para obras e infraestructuras en Galicia para Asociaciones y ong
 
 Ayudas activas (8):
 

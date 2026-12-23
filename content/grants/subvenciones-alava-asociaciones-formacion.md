@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Álava para Asociaciones y ong
+title: Ayudas para formación en Álava para Asociaciones y ong
 description: "Recopilatorio de las 3 ayudas activas en Álava para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Álava
 beneficiario: Asociaciones y ong
 tag_seo: formacion
+frase_tag: "para formación"
 count: 3
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-alava-asociaciones-formacion
 ---
 
-# Ayudas para formacion en Álava para Asociaciones y ong
+# Ayudas para formación en Álava para Asociaciones y ong
 
 Ayudas activas (3):
 

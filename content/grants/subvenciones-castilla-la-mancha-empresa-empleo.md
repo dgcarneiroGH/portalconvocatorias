@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en Castilla la mancha para Empresa
+title: Ayudas para el empleo en Castilla la mancha para Empresa
 description: "Recopilatorio de las 4 ayudas activas en Castilla la mancha para Empresa dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Castilla la mancha
 beneficiario: Empresa
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 4
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-castilla-la-mancha-empresa-empleo
 ---
 
-# Ayudas para empleo en Castilla la mancha para Empresa
+# Ayudas para el empleo en Castilla la mancha para Empresa
 
 Ayudas activas (4):
 

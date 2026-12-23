@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Cáceres para Pyme y autónomos
+title: Ayudas para proyectos culturales en Cáceres para Pyme y autónomos
 description: "Recopilatorio de las 6 ayudas activas en Cáceres para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Pyme y autónomos
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 6
 publication_date: 2026-12-08
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-caceres-cultura
 ---
 
-# Ayudas para cultura en Cáceres para Pyme y autónomos
+# Ayudas para proyectos culturales en Cáceres para Pyme y autónomos
 
 Ayudas activas (6):
 

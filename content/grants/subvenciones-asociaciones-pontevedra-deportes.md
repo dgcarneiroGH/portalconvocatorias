@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Pontevedra para Asociaciones y ong
+title: Ayudas para el deporte en Pontevedra para Asociaciones y ong
 description: "Recopilatorio de las 3 ayudas activas en Pontevedra para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Pontevedra
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 3
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-pontevedra-deportes
 ---
 
-# Ayudas para deportes en Pontevedra para Asociaciones y ong
+# Ayudas para el deporte en Pontevedra para Asociaciones y ong
 
 Ayudas activas (3):
 

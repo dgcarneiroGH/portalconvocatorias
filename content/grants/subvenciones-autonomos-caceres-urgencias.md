@@ -1,16 +1,17 @@
 ---
-title: Ayudas para urgencias en Cáceres para Pyme y autónomos
+title: Ayudas para situaciones de urgencia en Cáceres para Pyme y autónomos
 description: "Recopilatorio de las 89 ayudas activas en Cáceres para Pyme y autónomos dentro del sector urgencias, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Pyme y autónomos
 tag_seo: urgencias
+frase_tag: "para situaciones de urgencia"
 count: 89
 publication_date: 2026-11-24
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-caceres-urgencias
 ---
 
-# Ayudas para urgencias en Cáceres para Pyme y autónomos
+# Ayudas para situaciones de urgencia en Cáceres para Pyme y autónomos
 
 Ayudas activas (89):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para educacion y becas en Andalucia para Asociaciones y ong
-description: "Recopilatorio de las 21 ayudas activas en Andalucia para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+title: Ayudas para estudios y becas en Andalucia para Asociaciones y ong
+description: "Recopilatorio de las 21 ayudas activas en Andalucia para Asociaciones y ong dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
+frase_tag: "para estudios y becas"
 count: 21
 publication_date: 2026-11-02
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-educacion_y_becas
 ---
 
-# Ayudas para educacion_y_becas en Andalucia para Asociaciones y ong
+# Ayudas para estudios y becas en Andalucia para Asociaciones y ong
 
 Ayudas activas (21):
 

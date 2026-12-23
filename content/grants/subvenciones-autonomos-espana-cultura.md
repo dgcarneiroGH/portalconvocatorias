@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en España para Pyme y autónomos
+title: Ayudas para proyectos culturales en España para Pyme y autónomos
 description: "Recopilatorio de las 5 ayudas activas en España para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 5
 publication_date: 2026-12-06
 last_update_date: 2026-12-23
 slug: subvenciones-autonomos-espana-cultura
 ---
 
-# Ayudas para cultura en España para Pyme y autónomos
+# Ayudas para proyectos culturales en España para Pyme y autónomos
 
 Ayudas activas (5):
 

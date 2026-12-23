@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Castellón para Particulares
+title: Ayudas para el deporte en Castellón para Particulares
 description: "Recopilatorio de las 4 ayudas activas en Castellón para Particulares dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Castellón
 beneficiario: Particulares
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 4
 publication_date: 2026-09-14
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-castellon-particulares-deportes
 ---
 
-# Ayudas para deportes en Castellón para Particulares
+# Ayudas para el deporte en Castellón para Particulares
 
 Ayudas activas (4):
 

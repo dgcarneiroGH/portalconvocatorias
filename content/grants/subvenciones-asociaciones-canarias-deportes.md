@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Canarias para Asociaciones y ong
+title: Ayudas para el deporte en Canarias para Asociaciones y ong
 description: "Recopilatorio de las 34 ayudas activas en Canarias para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 34
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-canarias-deportes
 ---
 
-# Ayudas para deportes en Canarias para Asociaciones y ong
+# Ayudas para el deporte en Canarias para Asociaciones y ong
 
 Ayudas activas (34):
 

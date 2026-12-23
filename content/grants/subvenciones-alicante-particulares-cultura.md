@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Alicante para Particulares
+title: Ayudas para proyectos culturales en Alicante para Particulares
 description: "Recopilatorio de las 2 ayudas activas en Alicante para Particulares dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Alicante
 beneficiario: Particulares
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 2
 publication_date: 2026-09-29
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-alicante-particulares-cultura
 ---
 
-# Ayudas para cultura en Alicante para Particulares
+# Ayudas para proyectos culturales en Alicante para Particulares
 
 Ayudas activas (2):
 

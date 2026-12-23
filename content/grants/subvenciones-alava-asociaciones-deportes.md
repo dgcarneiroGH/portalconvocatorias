@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Álava para Asociaciones y ong
+title: Ayudas para el deporte en Álava para Asociaciones y ong
 description: "Recopilatorio de las 9 ayudas activas en Álava para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Álava
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 9
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-alava-asociaciones-deportes
 ---
 
-# Ayudas para deportes en Álava para Asociaciones y ong
+# Ayudas para el deporte en Álava para Asociaciones y ong
 
 Ayudas activas (9):
 

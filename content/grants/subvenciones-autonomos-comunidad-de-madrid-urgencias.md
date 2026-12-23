@@ -1,16 +1,17 @@
 ---
-title: Ayudas para urgencias en Comunidad de madrid para Pyme y autónomos
+title: Ayudas para situaciones de urgencia en Comunidad de madrid para Pyme y autónomos
 description: "Recopilatorio de las 1 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector urgencias, con presupuesto y plazos de solicitud."
 region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: urgencias
+frase_tag: "para situaciones de urgencia"
 count: 1
 publication_date: 2026-09-25
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-comunidad-de-madrid-urgencias
 ---
 
-# Ayudas para urgencias en Comunidad de madrid para Pyme y autónomos
+# Ayudas para situaciones de urgencia en Comunidad de madrid para Pyme y autónomos
 
 Ayudas activas (1):
 

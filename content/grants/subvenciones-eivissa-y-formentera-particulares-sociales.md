@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Eivissa y formentera para Particulares
+title: Ayudas para temas sociales en Eivissa y formentera para Particulares
 description: "Recopilatorio de las 2 ayudas activas en Eivissa y formentera para Particulares dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Eivissa y formentera
 beneficiario: Particulares
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 2
 publication_date: 2026-09-26
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-eivissa-y-formentera-particulares-sociales
 ---
 
-# Ayudas sociales en Eivissa y formentera para Particulares
+# Ayudas para temas sociales en Eivissa y formentera para Particulares
 
 Ayudas activas (2):
 

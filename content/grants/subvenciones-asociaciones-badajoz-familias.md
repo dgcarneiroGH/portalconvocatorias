@@ -4,9 +4,10 @@ description: "Recopilatorio de las 12 ayudas activas en Badajoz para Asociacione
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: familias
+frase_tag: "para familias"
 count: 12
 publication_date: 2026-10-27
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-badajoz-familias
 ---
 

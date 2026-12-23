@@ -1,16 +1,17 @@
 ---
-title: Ayudas para industria en España para Pyme y autónomos
+title: Ayudas para la industria en España para Pyme y autónomos
 description: "Recopilatorio de las 11 ayudas activas en España para Pyme y autónomos dentro del sector industria, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: industria
+frase_tag: "para la industria"
 count: 11
 publication_date: 2026-12-04
 last_update_date: 2026-12-23
 slug: subvenciones-autonomos-espana-industria
 ---
 
-# Ayudas para industria en España para Pyme y autónomos
+# Ayudas para la industria en España para Pyme y autónomos
 
 Ayudas activas (11):
 

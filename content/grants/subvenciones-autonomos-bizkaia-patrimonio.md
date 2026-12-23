@@ -1,16 +1,17 @@
 ---
-title: Ayudas para patrimonio en Bizkaia para Pyme y autónomos
+title: Ayudas para conservar el patrimonio en Bizkaia para Pyme y autónomos
 description: "Recopilatorio de las 12 ayudas activas en Bizkaia para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Bizkaia
 beneficiario: Pyme y autónomos
 tag_seo: patrimonio
+frase_tag: "para conservar el patrimonio"
 count: 12
 publication_date: 2026-12-01
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-bizkaia-patrimonio
 ---
 
-# Ayudas para patrimonio en Bizkaia para Pyme y autónomos
+# Ayudas para conservar el patrimonio en Bizkaia para Pyme y autónomos
 
 Ayudas activas (12):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Cáceres para Asociaciones y ong
+title: Ayudas para proyectos culturales en Cáceres para Asociaciones y ong
 description: "Recopilatorio de las 54 ayudas activas en Cáceres para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Asociaciones y ong
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 54
 publication_date: 2026-12-13
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-caceres-cultura
 ---
 
-# Ayudas para cultura en Cáceres para Asociaciones y ong
+# Ayudas para proyectos culturales en Cáceres para Asociaciones y ong
 
 Ayudas activas (54):
 

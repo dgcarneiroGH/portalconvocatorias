@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Castellón para Particulares
+title: Ayudas para proyectos culturales en Castellón para Particulares
 description: "Recopilatorio de las 1 ayudas activas en Castellón para Particulares dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Castellón
 beneficiario: Particulares
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 1
 publication_date: 2026-09-14
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-castellon-particulares-cultura
 ---
 
-# Ayudas para cultura en Castellón para Particulares
+# Ayudas para proyectos culturales en Castellón para Particulares
 
 Ayudas activas (1):
 

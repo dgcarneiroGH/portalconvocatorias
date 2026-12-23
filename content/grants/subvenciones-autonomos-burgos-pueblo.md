@@ -1,16 +1,17 @@
 ---
-title: Ayudas para pueblo en Burgos para Pyme y autónomos
+title: Ayudas para los pueblos en Burgos para Pyme y autónomos
 description: "Recopilatorio de las 1 ayudas activas en Burgos para Pyme y autónomos dentro del sector pueblo, con presupuesto y plazos de solicitud."
 region: Burgos
 beneficiario: Pyme y autónomos
 tag_seo: pueblo
+frase_tag: "para los pueblos"
 count: 1
 publication_date: 2026-09-25
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-burgos-pueblo
 ---
 
-# Ayudas para pueblo en Burgos para Pyme y autónomos
+# Ayudas para los pueblos en Burgos para Pyme y autónomos
 
 Ayudas activas (1):
 

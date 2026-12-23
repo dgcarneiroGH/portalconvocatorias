@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Castellón para Particulares
+title: Ayudas para formación en Castellón para Particulares
 description: "Recopilatorio de las 1 ayudas activas en Castellón para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Castellón
 beneficiario: Particulares
 tag_seo: formacion
+frase_tag: "para formación"
 count: 1
 publication_date: 2026-09-14
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-castellon-particulares-formacion
 ---
 
-# Ayudas para formacion en Castellón para Particulares
+# Ayudas para formación en Castellón para Particulares
 
 Ayudas activas (1):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Badajoz para Asociaciones y ong
+title: Ayudas para proyectos culturales en Badajoz para Asociaciones y ong
 description: "Recopilatorio de las 57 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 57
 publication_date: 2026-10-23
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-badajoz-cultura
 ---
 
-# Ayudas para cultura en Badajoz para Asociaciones y ong
+# Ayudas para proyectos culturales en Badajoz para Asociaciones y ong
 
 Ayudas activas (57):
 

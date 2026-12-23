@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en Galicia para Empresa
+title: Ayudas para el empleo en Galicia para Empresa
 description: "Recopilatorio de las 1 ayudas activas en Galicia para Empresa dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Empresa
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 1
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-empresa-galicia-empleo
 ---
 
-# Ayudas para empleo en Galicia para Empresa
+# Ayudas para el empleo en Galicia para Empresa
 
 Ayudas activas (1):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para infraestructura urbana en Palencia para Asociaciones y ong
-description: "Recopilatorio de las 21 ayudas activas en Palencia para Asociaciones y ong dentro del sector infraestructura_urbana, con presupuesto y plazos de solicitud."
+title: Ayudas para obras e infraestructuras en Palencia para Asociaciones y ong
+description: "Recopilatorio de las 21 ayudas activas en Palencia para Asociaciones y ong dentro del sector infraestructura urbana, con presupuesto y plazos de solicitud."
 region: Palencia
 beneficiario: Asociaciones y ong
 tag_seo: infraestructura_urbana
+frase_tag: "para obras e infraestructuras"
 count: 21
 publication_date: 2026-12-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-palencia-infraestructura_urbana
 ---
 
-# Ayudas para infraestructura_urbana en Palencia para Asociaciones y ong
+# Ayudas para obras e infraestructuras en Palencia para Asociaciones y ong
 
 Ayudas activas (21):
 

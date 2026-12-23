@@ -1,16 +1,17 @@
 ---
-title: Ayudas para educacion y becas en Comunidad valenciana para Particulares
-description: "Recopilatorio de las 13 ayudas activas en Comunidad valenciana para Particulares dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+title: Ayudas para estudios y becas en Comunidad valenciana para Particulares
+description: "Recopilatorio de las 13 ayudas activas en Comunidad valenciana para Particulares dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
 region: Comunidad valenciana
 beneficiario: Particulares
 tag_seo: educacion_y_becas
+frase_tag: "para estudios y becas"
 count: 13
 publication_date: 2026-09-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-comunidad-valenciana-particulares-educacion_y_becas
 ---
 
-# Ayudas para educacion_y_becas en Comunidad valenciana para Particulares
+# Ayudas para estudios y becas en Comunidad valenciana para Particulares
 
 Ayudas activas (13):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para emprendimiento en Málaga para Pyme y autónomos
+title: Ayudas para emprender en Málaga para Pyme y autónomos
 description: "Recopilatorio de las 5 ayudas activas en Málaga para Pyme y autónomos dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Málaga
 beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
+frase_tag: "para emprender"
 count: 5
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-malaga-emprendimiento
 ---
 
-# Ayudas para emprendimiento en Málaga para Pyme y autónomos
+# Ayudas para emprender en Málaga para Pyme y autónomos
 
 Ayudas activas (5):
 

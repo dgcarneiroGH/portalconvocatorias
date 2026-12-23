@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Andalucia para Asociaciones y ong
+title: Ayudas para temas sociales en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 9 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 9
 publication_date: 2026-11-11
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-sociales
 ---
 
-# Ayudas sociales en Andalucia para Asociaciones y ong
+# Ayudas para temas sociales en Andalucia para Asociaciones y ong
 
 Ayudas activas (9):
 

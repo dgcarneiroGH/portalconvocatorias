@@ -1,16 +1,17 @@
 ---
-title: Ayudas para internacional en Andalucia para Asociaciones y ong
+title: Ayudas para proyectos internacionales en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 6 ayudas activas en Andalucia para Asociaciones y ong dentro del sector internacional, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: internacional
+frase_tag: "para proyectos internacionales"
 count: 6
 publication_date: 2026-11-18
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-internacional
 ---
 
-# Ayudas para internacional en Andalucia para Asociaciones y ong
+# Ayudas para proyectos internacionales en Andalucia para Asociaciones y ong
 
 Ayudas activas (6):
 

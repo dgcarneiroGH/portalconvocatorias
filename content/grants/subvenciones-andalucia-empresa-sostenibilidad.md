@@ -1,16 +1,17 @@
 ---
-title: Ayudas para sostenibilidad en Andalucia para Empresa
+title: Ayudas para proyectos sostenibles en Andalucia para Empresa
 description: "Recopilatorio de las 4 ayudas activas en Andalucia para Empresa dentro del sector sostenibilidad, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Empresa
 tag_seo: sostenibilidad
+frase_tag: "para proyectos sostenibles"
 count: 4
 publication_date: 2026-10-10
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-empresa-sostenibilidad
 ---
 
-# Ayudas para sostenibilidad en Andalucia para Empresa
+# Ayudas para proyectos sostenibles en Andalucia para Empresa
 
 Ayudas activas (4):
 

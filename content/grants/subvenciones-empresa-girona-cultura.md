@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Girona para Empresa
+title: Ayudas para proyectos culturales en Girona para Empresa
 description: "Recopilatorio de las 26 ayudas activas en Girona para Empresa dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Girona
 beneficiario: Empresa
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 26
 publication_date: 2026-10-28
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-empresa-girona-cultura
 ---
 
-# Ayudas para cultura en Girona para Empresa
+# Ayudas para proyectos culturales en Girona para Empresa
 
 Ayudas activas (26):
 

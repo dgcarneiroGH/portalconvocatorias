@@ -1,16 +1,17 @@
 ---
-title: Ayudas para educacion y becas en Huesca para Asociaciones y ong
-description: "Recopilatorio de las 10 ayudas activas en Huesca para Asociaciones y ong dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+title: Ayudas para estudios y becas en Huesca para Asociaciones y ong
+description: "Recopilatorio de las 10 ayudas activas en Huesca para Asociaciones y ong dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
 region: Huesca
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
+frase_tag: "para estudios y becas"
 count: 10
 publication_date: 2026-12-22
 last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-huesca-educacion_y_becas
 ---
 
-# Ayudas para educacion_y_becas en Huesca para Asociaciones y ong
+# Ayudas para estudios y becas en Huesca para Asociaciones y ong
 
 Ayudas activas (10):
 

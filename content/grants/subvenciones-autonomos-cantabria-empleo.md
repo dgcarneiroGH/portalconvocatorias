@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en Cantabria para Pyme y autónomos
+title: Ayudas para el empleo en Cantabria para Pyme y autónomos
 description: "Recopilatorio de las 6 ayudas activas en Cantabria para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Cantabria
 beneficiario: Pyme y autónomos
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 6
 publication_date: 2026-10-14
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-cantabria-empleo
 ---
 
-# Ayudas para empleo en Cantabria para Pyme y autónomos
+# Ayudas para el empleo en Cantabria para Pyme y autónomos
 
 Ayudas activas (6):
 

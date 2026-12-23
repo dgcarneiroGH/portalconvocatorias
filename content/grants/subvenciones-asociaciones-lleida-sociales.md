@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Lleida para Asociaciones y ong
+title: Ayudas para temas sociales en Lleida para Asociaciones y ong
 description: "Recopilatorio de las 35 ayudas activas en Lleida para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Lleida
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 35
 publication_date: 2026-10-06
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-lleida-sociales
 ---
 
-# Ayudas sociales en Lleida para Asociaciones y ong
+# Ayudas para temas sociales en Lleida para Asociaciones y ong
 
 Ayudas activas (35):
 

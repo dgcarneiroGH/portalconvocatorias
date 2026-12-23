@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Andalucia para Asociaciones y ong
+title: Ayudas para formación en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: formacion
+frase_tag: "para formación"
 count: 4
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-formacion
 ---
 
-# Ayudas para formacion en Andalucia para Asociaciones y ong
+# Ayudas para formación en Andalucia para Asociaciones y ong
 
 Ayudas activas (4):
 

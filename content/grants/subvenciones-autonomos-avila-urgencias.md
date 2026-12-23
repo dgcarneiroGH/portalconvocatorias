@@ -1,16 +1,17 @@
 ---
-title: Ayudas para urgencias en Ávila para Pyme y autónomos
+title: Ayudas para situaciones de urgencia en Ávila para Pyme y autónomos
 description: "Recopilatorio de las 9 ayudas activas en Ávila para Pyme y autónomos dentro del sector urgencias, con presupuesto y plazos de solicitud."
 region: Ávila
 beneficiario: Pyme y autónomos
 tag_seo: urgencias
+frase_tag: "para situaciones de urgencia"
 count: 9
 publication_date: 2026-09-29
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-avila-urgencias
 ---
 
-# Ayudas para urgencias en Ávila para Pyme y autónomos
+# Ayudas para situaciones de urgencia en Ávila para Pyme y autónomos
 
 Ayudas activas (9):
 

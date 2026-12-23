@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Mallorca para Particulares
+title: Ayudas para formación en Mallorca para Particulares
 description: "Recopilatorio de las 3 ayudas activas en Mallorca para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Mallorca
 beneficiario: Particulares
 tag_seo: formacion
+frase_tag: "para formación"
 count: 3
 publication_date: 2026-09-23
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-mallorca-particulares-formacion
 ---
 
-# Ayudas para formacion en Mallorca para Particulares
+# Ayudas para formación en Mallorca para Particulares
 
 Ayudas activas (3):
 

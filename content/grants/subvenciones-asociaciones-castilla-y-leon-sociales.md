@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Castilla y león para Asociaciones y ong
+title: Ayudas para temas sociales en Castilla y león para Asociaciones y ong
 description: "Recopilatorio de las 18 ayudas activas en Castilla y león para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Castilla y león
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 18
 publication_date: 2026-12-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-castilla-y-leon-sociales
 ---
 
-# Ayudas sociales en Castilla y león para Asociaciones y ong
+# Ayudas para temas sociales en Castilla y león para Asociaciones y ong
 
 Ayudas activas (18):
 

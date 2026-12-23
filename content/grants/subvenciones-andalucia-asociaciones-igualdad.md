@@ -1,16 +1,17 @@
 ---
-title: Ayudas para igualdad en Andalucia para Asociaciones y ong
+title: Ayudas para proyectos de igualdad en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector igualdad, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: igualdad
+frase_tag: "para proyectos de igualdad"
 count: 4
 publication_date: 2026-11-21
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-igualdad
 ---
 
-# Ayudas para igualdad en Andalucia para Asociaciones y ong
+# Ayudas para proyectos de igualdad en Andalucia para Asociaciones y ong
 
 Ayudas activas (4):
 

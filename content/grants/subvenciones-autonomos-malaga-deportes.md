@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Málaga para Pyme y autónomos
+title: Ayudas para el deporte en Málaga para Pyme y autónomos
 description: "Recopilatorio de las 2 ayudas activas en Málaga para Pyme y autónomos dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Málaga
 beneficiario: Pyme y autónomos
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 2
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-malaga-deportes
 ---
 
-# Ayudas para deportes en Málaga para Pyme y autónomos
+# Ayudas para el deporte en Málaga para Pyme y autónomos
 
 Ayudas activas (2):
 

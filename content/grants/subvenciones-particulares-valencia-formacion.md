@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Valencia para Particulares
+title: Ayudas para formación en Valencia para Particulares
 description: "Recopilatorio de las 5 ayudas activas en Valencia para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Valencia
 beneficiario: Particulares
 tag_seo: formacion
+frase_tag: "para formación"
 count: 5
 publication_date: 2026-09-02
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-particulares-valencia-formacion
 ---
 
-# Ayudas para formacion en Valencia para Particulares
+# Ayudas para formación en Valencia para Particulares
 
 Ayudas activas (5):
 

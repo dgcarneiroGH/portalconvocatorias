@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Córdoba para Asociaciones y ong
+title: Ayudas para el deporte en Córdoba para Asociaciones y ong
 description: "Recopilatorio de las 66 ayudas activas en Córdoba para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Córdoba
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 66
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-cordoba-deportes
 ---
 
-# Ayudas para deportes en Córdoba para Asociaciones y ong
+# Ayudas para el deporte en Córdoba para Asociaciones y ong
 
 Ayudas activas (66):
 

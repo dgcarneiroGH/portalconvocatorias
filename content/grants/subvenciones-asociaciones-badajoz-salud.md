@@ -1,16 +1,17 @@
 ---
-title: Ayudas para salud en Badajoz para Asociaciones y ong
+title: Ayudas para temas de salud en Badajoz para Asociaciones y ong
 description: "Recopilatorio de las 16 ayudas activas en Badajoz para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: salud
+frase_tag: "para temas de salud"
 count: 16
 publication_date: 2026-10-25
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-badajoz-salud
 ---
 
-# Ayudas para salud en Badajoz para Asociaciones y ong
+# Ayudas para temas de salud en Badajoz para Asociaciones y ong
 
 Ayudas activas (16):
 

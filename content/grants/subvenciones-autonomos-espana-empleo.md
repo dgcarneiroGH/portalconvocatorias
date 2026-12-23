@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en España para Pyme y autónomos
+title: Ayudas para el empleo en España para Pyme y autónomos
 description: "Recopilatorio de las 12 ayudas activas en España para Pyme y autónomos dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 12
 publication_date: 2026-09-21
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-espana-empleo
 ---
 
-# Ayudas para empleo en España para Pyme y autónomos
+# Ayudas para el empleo en España para Pyme y autónomos
 
 Ayudas activas (12):
 

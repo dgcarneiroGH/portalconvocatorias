@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Cáceres para Asociaciones y ong
+title: Ayudas para el deporte en Cáceres para Asociaciones y ong
 description: "Recopilatorio de las 71 ayudas activas en Cáceres para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Cáceres
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 71
 publication_date: 2026-12-12
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-caceres-deportes
 ---
 
-# Ayudas para deportes en Cáceres para Asociaciones y ong
+# Ayudas para el deporte en Cáceres para Asociaciones y ong
 
 Ayudas activas (71):
 

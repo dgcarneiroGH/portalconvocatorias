@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Almería para Pyme y autónomos
+title: Ayudas para el deporte en Almería para Pyme y autónomos
 description: "Recopilatorio de las 4 ayudas activas en Almería para Pyme y autónomos dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Almería
 beneficiario: Pyme y autónomos
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 4
 publication_date: 2026-09-25
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-almeria-autonomos-deportes
 ---
 
-# Ayudas para deportes en Almería para Pyme y autónomos
+# Ayudas para el deporte en Almería para Pyme y autónomos
 
 Ayudas activas (4):
 

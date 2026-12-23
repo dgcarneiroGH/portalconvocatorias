@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Barcelona para Empresa
+title: Ayudas para temas sociales en Barcelona para Empresa
 description: "Recopilatorio de las 14 ayudas activas en Barcelona para Empresa dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Barcelona
 beneficiario: Empresa
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 14
 publication_date: 2026-10-29
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-barcelona-empresa-sociales
 ---
 
-# Ayudas sociales en Barcelona para Empresa
+# Ayudas para temas sociales en Barcelona para Empresa
 
 Ayudas activas (14):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para internacional en Castilla la mancha para Pyme y autónomos
+title: Ayudas para proyectos internacionales en Castilla la mancha para Pyme y autónomos
 description: "Recopilatorio de las 1 ayudas activas en Castilla la mancha para Pyme y autónomos dentro del sector internacional, con presupuesto y plazos de solicitud."
 region: Castilla la mancha
 beneficiario: Pyme y autónomos
 tag_seo: internacional
+frase_tag: "para proyectos internacionales"
 count: 1
 publication_date: 2026-11-26
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-castilla-la-mancha-internacional
 ---
 
-# Ayudas para internacional en Castilla la mancha para Pyme y autónomos
+# Ayudas para proyectos internacionales en Castilla la mancha para Pyme y autónomos
 
 Ayudas activas (1):
 

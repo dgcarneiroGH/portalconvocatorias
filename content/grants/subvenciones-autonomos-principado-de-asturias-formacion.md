@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Principado de asturias para Pyme y autónomos
+title: Ayudas para formación en Principado de asturias para Pyme y autónomos
 description: "Recopilatorio de las 7 ayudas activas en Principado de asturias para Pyme y autónomos dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Principado de asturias
 beneficiario: Pyme y autónomos
 tag_seo: formacion
+frase_tag: "para formación"
 count: 7
 publication_date: 2026-12-03
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-principado-de-asturias-formacion
 ---
 
-# Ayudas para formacion en Principado de asturias para Pyme y autónomos
+# Ayudas para formación en Principado de asturias para Pyme y autónomos
 
 Ayudas activas (7):
 

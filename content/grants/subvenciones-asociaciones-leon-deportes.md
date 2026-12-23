@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en León para Asociaciones y ong
+title: Ayudas para el deporte en León para Asociaciones y ong
 description: "Recopilatorio de las 53 ayudas activas en León para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: León
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 53
 publication_date: 2026-12-18
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-leon-deportes
 ---
 
-# Ayudas para deportes en León para Asociaciones y ong
+# Ayudas para el deporte en León para Asociaciones y ong
 
 Ayudas activas (53):
 

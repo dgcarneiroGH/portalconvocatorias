@@ -1,16 +1,17 @@
 ---
-title: Ayudas para patrimonio en Almería para Pyme y autónomos
+title: Ayudas para conservar el patrimonio en Almería para Pyme y autónomos
 description: "Recopilatorio de las 4 ayudas activas en Almería para Pyme y autónomos dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Almería
 beneficiario: Pyme y autónomos
 tag_seo: patrimonio
+frase_tag: "para conservar el patrimonio"
 count: 4
 publication_date: 2026-09-21
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-almeria-autonomos-patrimonio
 ---
 
-# Ayudas para patrimonio en Almería para Pyme y autónomos
+# Ayudas para conservar el patrimonio en Almería para Pyme y autónomos
 
 Ayudas activas (4):
 

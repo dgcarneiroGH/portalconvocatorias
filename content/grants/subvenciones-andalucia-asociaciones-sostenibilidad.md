@@ -1,16 +1,17 @@
 ---
-title: Ayudas para sostenibilidad en Andalucia para Asociaciones y ong
+title: Ayudas para proyectos sostenibles en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 4 ayudas activas en Andalucia para Asociaciones y ong dentro del sector sostenibilidad, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: sostenibilidad
+frase_tag: "para proyectos sostenibles"
 count: 4
 publication_date: 2026-11-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-sostenibilidad
 ---
 
-# Ayudas para sostenibilidad en Andalucia para Asociaciones y ong
+# Ayudas para proyectos sostenibles en Andalucia para Asociaciones y ong
 
 Ayudas activas (4):
 

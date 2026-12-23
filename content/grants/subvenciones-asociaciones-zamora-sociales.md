@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Zamora para Asociaciones y ong
+title: Ayudas para temas sociales en Zamora para Asociaciones y ong
 description: "Recopilatorio de las 27 ayudas activas en Zamora para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Zamora
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 27
 publication_date: 2026-12-16
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-zamora-sociales
 ---
 
-# Ayudas sociales en Zamora para Asociaciones y ong
+# Ayudas para temas sociales en Zamora para Asociaciones y ong
 
 Ayudas activas (27):
 

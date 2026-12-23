@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en La rioja para Asociaciones y ong
+title: Ayudas para temas sociales en La rioja para Asociaciones y ong
 description: "Recopilatorio de las 48 ayudas activas en La rioja para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: La rioja
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 48
 publication_date: 2026-12-23
 last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-la-rioja-sociales
 ---
 
-# Ayudas sociales en La rioja para Asociaciones y ong
+# Ayudas para temas sociales en La rioja para Asociaciones y ong
 
 Ayudas activas (48):
 

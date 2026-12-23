@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Valladolid para Asociaciones y ong
+title: Ayudas para proyectos culturales en Valladolid para Asociaciones y ong
 description: "Recopilatorio de las 13 ayudas activas en Valladolid para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Valladolid
 beneficiario: Asociaciones y ong
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 13
 publication_date: 2026-10-12
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-valladolid-cultura
 ---
 
-# Ayudas para cultura en Valladolid para Asociaciones y ong
+# Ayudas para proyectos culturales en Valladolid para Asociaciones y ong
 
 Ayudas activas (13):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en Galicia para Asociaciones y ong
+title: Ayudas para el empleo en Galicia para Asociaciones y ong
 description: "Recopilatorio de las 11 ayudas activas en Galicia para Asociaciones y ong dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 11
 publication_date: 2026-11-06
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-galicia-empleo
 ---
 
-# Ayudas para empleo en Galicia para Asociaciones y ong
+# Ayudas para el empleo en Galicia para Asociaciones y ong
 
 Ayudas activas (11):
 

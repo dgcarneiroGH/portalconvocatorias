@@ -1,16 +1,17 @@
 ---
-title: Ayudas para patrimonio en Andalucia para Asociaciones y ong
+title: Ayudas para conservar el patrimonio en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 17 ayudas activas en Andalucia para Asociaciones y ong dentro del sector patrimonio, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: patrimonio
+frase_tag: "para conservar el patrimonio"
 count: 17
 publication_date: 2026-11-04
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-patrimonio
 ---
 
-# Ayudas para patrimonio en Andalucia para Asociaciones y ong
+# Ayudas para conservar el patrimonio en Andalucia para Asociaciones y ong
 
 Ayudas activas (17):
 

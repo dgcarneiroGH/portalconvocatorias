@@ -1,16 +1,17 @@
 ---
-title: Ayudas para pueblo en Aragon para Asociaciones y ong
+title: Ayudas para los pueblos en Aragon para Asociaciones y ong
 description: "Recopilatorio de las 64 ayudas activas en Aragon para Asociaciones y ong dentro del sector pueblo, con presupuesto y plazos de solicitud."
 region: Aragon
 beneficiario: Asociaciones y ong
 tag_seo: pueblo
+frase_tag: "para los pueblos"
 count: 64
 publication_date: 2026-12-22
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-aragon-asociaciones-pueblo
 ---
 
-# Ayudas para pueblo en Aragon para Asociaciones y ong
+# Ayudas para los pueblos en Aragon para Asociaciones y ong
 
 Ayudas activas (64):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para internacional en España para Pyme y autónomos
+title: Ayudas para proyectos internacionales en España para Pyme y autónomos
 description: "Recopilatorio de las 8 ayudas activas en España para Pyme y autónomos dentro del sector internacional, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Pyme y autónomos
 tag_seo: internacional
+frase_tag: "para proyectos internacionales"
 count: 8
 publication_date: 2026-12-07
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-espana-internacional
 ---
 
-# Ayudas para internacional en España para Pyme y autónomos
+# Ayudas para proyectos internacionales en España para Pyme y autónomos
 
 Ayudas activas (8):
 

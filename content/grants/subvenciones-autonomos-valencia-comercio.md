@@ -1,16 +1,17 @@
 ---
-title: Ayudas para comercio en Valencia para Pyme y autónomos
+title: Ayudas para el comercio en Valencia para Pyme y autónomos
 description: "Recopilatorio de las 2 ayudas activas en Valencia para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Valencia
 beneficiario: Pyme y autónomos
 tag_seo: comercio
+frase_tag: "para el comercio"
 count: 2
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-valencia-comercio
 ---
 
-# Ayudas para comercio en Valencia para Pyme y autónomos
+# Ayudas para el comercio en Valencia para Pyme y autónomos
 
 Ayudas activas (2):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Soria para Asociaciones y ong
+title: Ayudas para el deporte en Soria para Asociaciones y ong
 description: "Recopilatorio de las 22 ayudas activas en Soria para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Soria
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 22
 publication_date: 2026-12-17
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-soria-deportes
 ---
 
-# Ayudas para deportes en Soria para Asociaciones y ong
+# Ayudas para el deporte en Soria para Asociaciones y ong
 
 Ayudas activas (22):
 

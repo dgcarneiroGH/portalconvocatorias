@@ -1,16 +1,17 @@
 ---
-title: Ayudas para transporte en La rioja para Pyme y autónomos
+title: Ayudas para el transporte en La rioja para Pyme y autónomos
 description: "Recopilatorio de las 17 ayudas activas en La rioja para Pyme y autónomos dentro del sector transporte, con presupuesto y plazos de solicitud."
 region: La rioja
 beneficiario: Pyme y autónomos
 tag_seo: transporte
+frase_tag: "para el transporte"
 count: 17
 publication_date: 2026-11-30
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-la-rioja-transporte
 ---
 
-# Ayudas para transporte en La rioja para Pyme y autónomos
+# Ayudas para el transporte en La rioja para Pyme y autónomos
 
 Ayudas activas (17):
 

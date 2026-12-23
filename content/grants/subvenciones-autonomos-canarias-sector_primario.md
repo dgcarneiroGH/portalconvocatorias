@@ -1,16 +1,17 @@
 ---
-title: Ayudas para sector primario en Canarias para Pyme y autónomos
-description: "Recopilatorio de las 8 ayudas activas en Canarias para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+title: Ayudas para el sector primario en Canarias para Pyme y autónomos
+description: "Recopilatorio de las 8 ayudas activas en Canarias para Pyme y autónomos dentro del sector sector primario, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
+frase_tag: "para el sector primario"
 count: 8
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-canarias-sector_primario
 ---
 
-# Ayudas para sector_primario en Canarias para Pyme y autónomos
+# Ayudas para el sector primario en Canarias para Pyme y autónomos
 
 Ayudas activas (8):
 

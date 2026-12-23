@@ -1,16 +1,17 @@
 ---
-title: Ayudas para investigacion en Andalucia para Asociaciones y ong
+title: Ayudas para investigación en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 14 ayudas activas en Andalucia para Asociaciones y ong dentro del sector investigacion, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: investigacion
+frase_tag: "para investigación"
 count: 14
 publication_date: 2026-11-13
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-investigacion
 ---
 
-# Ayudas para investigacion en Andalucia para Asociaciones y ong
+# Ayudas para investigación en Andalucia para Asociaciones y ong
 
 Ayudas activas (14):
 

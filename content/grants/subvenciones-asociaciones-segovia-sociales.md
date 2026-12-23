@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Segovia para Asociaciones y ong
+title: Ayudas para temas sociales en Segovia para Asociaciones y ong
 description: "Recopilatorio de las 6 ayudas activas en Segovia para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Segovia
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 6
 publication_date: 2026-10-19
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-segovia-sociales
 ---
 
-# Ayudas sociales en Segovia para Asociaciones y ong
+# Ayudas para temas sociales en Segovia para Asociaciones y ong
 
 Ayudas activas (6):
 

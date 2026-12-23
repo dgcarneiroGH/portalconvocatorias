@@ -1,16 +1,17 @@
 ---
-title: Ayudas para sector primario en Cantabria para Pyme y autónomos
-description: "Recopilatorio de las 9 ayudas activas en Cantabria para Pyme y autónomos dentro del sector sector_primario, con presupuesto y plazos de solicitud."
+title: Ayudas para el sector primario en Cantabria para Pyme y autónomos
+description: "Recopilatorio de las 9 ayudas activas en Cantabria para Pyme y autónomos dentro del sector sector primario, con presupuesto y plazos de solicitud."
 region: Cantabria
 beneficiario: Pyme y autónomos
 tag_seo: sector_primario
+frase_tag: "para el sector primario"
 count: 9
 publication_date: 2026-10-13
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-cantabria-sector_primario
 ---
 
-# Ayudas para sector_primario en Cantabria para Pyme y autónomos
+# Ayudas para el sector primario en Cantabria para Pyme y autónomos
 
 Ayudas activas (9):
 

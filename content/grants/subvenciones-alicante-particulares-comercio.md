@@ -1,16 +1,17 @@
 ---
-title: Ayudas para comercio en Alicante para Particulares
+title: Ayudas para el comercio en Alicante para Particulares
 description: "Recopilatorio de las 1 ayudas activas en Alicante para Particulares dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Alicante
 beneficiario: Particulares
 tag_seo: comercio
+frase_tag: "para el comercio"
 count: 1
 publication_date: 2026-09-06
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-alicante-particulares-comercio
 ---
 
-# Ayudas para comercio en Alicante para Particulares
+# Ayudas para el comercio en Alicante para Particulares
 
 Ayudas activas (1):
 

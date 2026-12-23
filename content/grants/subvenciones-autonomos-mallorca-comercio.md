@@ -1,16 +1,17 @@
 ---
-title: Ayudas para comercio en Mallorca para Pyme y autónomos
+title: Ayudas para el comercio en Mallorca para Pyme y autónomos
 description: "Recopilatorio de las 3 ayudas activas en Mallorca para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Mallorca
 beneficiario: Pyme y autónomos
 tag_seo: comercio
+frase_tag: "para el comercio"
 count: 3
 publication_date: 2026-10-09
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-mallorca-comercio
 ---
 
-# Ayudas para comercio en Mallorca para Pyme y autónomos
+# Ayudas para el comercio en Mallorca para Pyme y autónomos
 
 Ayudas activas (3):
 

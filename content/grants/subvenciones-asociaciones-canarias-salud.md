@@ -1,16 +1,17 @@
 ---
-title: Ayudas para salud en Canarias para Asociaciones y ong
+title: Ayudas para temas de salud en Canarias para Asociaciones y ong
 description: "Recopilatorio de las 25 ayudas activas en Canarias para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Canarias
 beneficiario: Asociaciones y ong
 tag_seo: salud
+frase_tag: "para temas de salud"
 count: 25
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-canarias-salud
 ---
 
-# Ayudas para salud en Canarias para Asociaciones y ong
+# Ayudas para temas de salud en Canarias para Asociaciones y ong
 
 Ayudas activas (25):
 

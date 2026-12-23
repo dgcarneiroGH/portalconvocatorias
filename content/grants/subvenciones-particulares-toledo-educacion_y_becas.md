@@ -1,16 +1,17 @@
 ---
-title: Ayudas para educacion y becas en Toledo para Particulares
-description: "Recopilatorio de las 2 ayudas activas en Toledo para Particulares dentro del sector educacion_y_becas, con presupuesto y plazos de solicitud."
+title: Ayudas para estudios y becas en Toledo para Particulares
+description: "Recopilatorio de las 2 ayudas activas en Toledo para Particulares dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
 region: Toledo
 beneficiario: Particulares
 tag_seo: educacion_y_becas
+frase_tag: "para estudios y becas"
 count: 2
 publication_date: 2026-10-03
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-particulares-toledo-educacion_y_becas
 ---
 
-# Ayudas para educacion_y_becas en Toledo para Particulares
+# Ayudas para estudios y becas en Toledo para Particulares
 
 Ayudas activas (2):
 

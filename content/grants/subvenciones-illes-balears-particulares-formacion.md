@@ -1,16 +1,17 @@
 ---
-title: Ayudas para formacion en Illes balears para Particulares
+title: Ayudas para formación en Illes balears para Particulares
 description: "Recopilatorio de las 1 ayudas activas en Illes balears para Particulares dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: Illes balears
 beneficiario: Particulares
 tag_seo: formacion
+frase_tag: "para formación"
 count: 1
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-illes-balears-particulares-formacion
 ---
 
-# Ayudas para formacion en Illes balears para Particulares
+# Ayudas para formación en Illes balears para Particulares
 
 Ayudas activas (1):
 

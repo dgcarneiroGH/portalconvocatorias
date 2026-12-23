@@ -1,16 +1,17 @@
 ---
-title: Ayudas para vivienda en Andalucia para Asociaciones y ong
+title: Ayudas para la vivienda en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 5 ayudas activas en Andalucia para Asociaciones y ong dentro del sector vivienda, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: vivienda
+frase_tag: "para la vivienda"
 count: 5
 publication_date: 2026-11-23
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-vivienda
 ---
 
-# Ayudas para vivienda en Andalucia para Asociaciones y ong
+# Ayudas para la vivienda en Andalucia para Asociaciones y ong
 
 Ayudas activas (5):
 

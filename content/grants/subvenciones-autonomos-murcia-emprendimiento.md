@@ -1,16 +1,17 @@
 ---
-title: Ayudas para emprendimiento en Murcia para Pyme y autónomos
+title: Ayudas para emprender en Murcia para Pyme y autónomos
 description: "Recopilatorio de las 3 ayudas activas en Murcia para Pyme y autónomos dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Murcia
 beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
+frase_tag: "para emprender"
 count: 3
 publication_date: 2026-09-25
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-murcia-emprendimiento
 ---
 
-# Ayudas para emprendimiento en Murcia para Pyme y autónomos
+# Ayudas para emprender en Murcia para Pyme y autónomos
 
 Ayudas activas (3):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas para empleo en Región de murcia para Empresa
+title: Ayudas para el empleo en Región de murcia para Empresa
 description: "Recopilatorio de las 2 ayudas activas en Región de murcia para Empresa dentro del sector empleo, con presupuesto y plazos de solicitud."
 region: Región de murcia
 beneficiario: Empresa
 tag_seo: empleo
+frase_tag: "para el empleo"
 count: 2
-publication_date: 2026-12-22
-last_update_date: 2026-12-22
+publication_date: 2026-12-23
+last_update_date: 2026-12-23
 slug: subvenciones-empresa-region-de-murcia-empleo
 ---
 
-# Ayudas para empleo en Región de murcia para Empresa
+# Ayudas para el empleo en Región de murcia para Empresa
 
 Ayudas activas (2):
 

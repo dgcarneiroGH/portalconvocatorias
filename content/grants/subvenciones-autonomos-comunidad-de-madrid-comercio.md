@@ -1,16 +1,17 @@
 ---
-title: Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
+title: Ayudas para el comercio en Comunidad de madrid para Pyme y autónomos
 description: "Recopilatorio de las 7 ayudas activas en Comunidad de madrid para Pyme y autónomos dentro del sector comercio, con presupuesto y plazos de solicitud."
 region: Comunidad de madrid
 beneficiario: Pyme y autónomos
 tag_seo: comercio
+frase_tag: "para el comercio"
 count: 7
 publication_date: 2026-09-13
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-comunidad-de-madrid-comercio
 ---
 
-# Ayudas para comercio en Comunidad de madrid para Pyme y autónomos
+# Ayudas para el comercio en Comunidad de madrid para Pyme y autónomos
 
 Ayudas activas (7):
 

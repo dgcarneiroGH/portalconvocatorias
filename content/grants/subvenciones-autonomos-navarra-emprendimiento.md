@@ -1,16 +1,17 @@
 ---
-title: Ayudas para emprendimiento en Navarra para Pyme y autónomos
+title: Ayudas para emprender en Navarra para Pyme y autónomos
 description: "Recopilatorio de las 4 ayudas activas en Navarra para Pyme y autónomos dentro del sector emprendimiento, con presupuesto y plazos de solicitud."
 region: Navarra
 beneficiario: Pyme y autónomos
 tag_seo: emprendimiento
+frase_tag: "para emprender"
 count: 4
 publication_date: 2026-10-15
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-autonomos-navarra-emprendimiento
 ---
 
-# Ayudas para emprendimiento en Navarra para Pyme y autónomos
+# Ayudas para emprender en Navarra para Pyme y autónomos
 
 Ayudas activas (4):
 

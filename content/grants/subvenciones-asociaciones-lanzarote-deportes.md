@@ -1,16 +1,17 @@
 ---
-title: Ayudas para deportes en Lanzarote para Asociaciones y ong
+title: Ayudas para el deporte en Lanzarote para Asociaciones y ong
 description: "Recopilatorio de las 30 ayudas activas en Lanzarote para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Lanzarote
 beneficiario: Asociaciones y ong
 tag_seo: deportes
+frase_tag: "para el deporte"
 count: 30
 publication_date: 2026-12-10
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-lanzarote-deportes
 ---
 
-# Ayudas para deportes en Lanzarote para Asociaciones y ong
+# Ayudas para el deporte en Lanzarote para Asociaciones y ong
 
 Ayudas activas (30):
 

@@ -1,16 +1,17 @@
 ---
-title: Ayudas sociales en Tarragona para Asociaciones y ong
+title: Ayudas para temas sociales en Tarragona para Asociaciones y ong
 description: "Recopilatorio de las 18 ayudas activas en Tarragona para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Tarragona
 beneficiario: Asociaciones y ong
 tag_seo: sociales
+frase_tag: "para temas sociales"
 count: 18
 publication_date: 2026-11-01
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-tarragona-sociales
 ---
 
-# Ayudas sociales en Tarragona para Asociaciones y ong
+# Ayudas para temas sociales en Tarragona para Asociaciones y ong
 
 Ayudas activas (18):
 

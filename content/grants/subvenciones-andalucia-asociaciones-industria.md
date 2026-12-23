@@ -1,16 +1,17 @@
 ---
-title: Ayudas para industria en Andalucia para Asociaciones y ong
+title: Ayudas para la industria en Andalucia para Asociaciones y ong
 description: "Recopilatorio de las 11 ayudas activas en Andalucia para Asociaciones y ong dentro del sector industria, con presupuesto y plazos de solicitud."
 region: Andalucia
 beneficiario: Asociaciones y ong
 tag_seo: industria
+frase_tag: "para la industria"
 count: 11
 publication_date: 2026-11-08
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-andalucia-asociaciones-industria
 ---
 
-# Ayudas para industria en Andalucia para Asociaciones y ong
+# Ayudas para la industria en Andalucia para Asociaciones y ong
 
 Ayudas activas (11):
 

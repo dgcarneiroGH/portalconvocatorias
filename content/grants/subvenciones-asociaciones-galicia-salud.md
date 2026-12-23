@@ -1,16 +1,17 @@
 ---
-title: Ayudas para salud en Galicia para Asociaciones y ong
+title: Ayudas para temas de salud en Galicia para Asociaciones y ong
 description: "Recopilatorio de las 4 ayudas activas en Galicia para Asociaciones y ong dentro del sector salud, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: salud
+frase_tag: "para temas de salud"
 count: 4
 publication_date: 2026-11-19
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-galicia-salud
 ---
 
-# Ayudas para salud en Galicia para Asociaciones y ong
+# Ayudas para temas de salud en Galicia para Asociaciones y ong
 
 Ayudas activas (4):
 

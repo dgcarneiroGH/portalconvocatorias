@@ -1,16 +1,17 @@
 ---
-title: Ayudas para turismo en Galicia para Asociaciones y ong
+title: Ayudas para el turismo en Galicia para Asociaciones y ong
 description: "Recopilatorio de las 12 ayudas activas en Galicia para Asociaciones y ong dentro del sector turismo, con presupuesto y plazos de solicitud."
 region: Galicia
 beneficiario: Asociaciones y ong
 tag_seo: turismo
+frase_tag: "para el turismo"
 count: 12
 publication_date: 2026-11-07
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-galicia-turismo
 ---
 
-# Ayudas para turismo en Galicia para Asociaciones y ong
+# Ayudas para el turismo en Galicia para Asociaciones y ong
 
 Ayudas activas (12):
 

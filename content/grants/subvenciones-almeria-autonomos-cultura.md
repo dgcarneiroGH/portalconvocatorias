@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Almería para Pyme y autónomos
+title: Ayudas para proyectos culturales en Almería para Pyme y autónomos
 description: "Recopilatorio de las 1 ayudas activas en Almería para Pyme y autónomos dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Almería
 beneficiario: Pyme y autónomos
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 1
 publication_date: 2026-09-21
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-almeria-autonomos-cultura
 ---
 
-# Ayudas para cultura en Almería para Pyme y autónomos
+# Ayudas para proyectos culturales en Almería para Pyme y autónomos
 
 Ayudas activas (1):
 

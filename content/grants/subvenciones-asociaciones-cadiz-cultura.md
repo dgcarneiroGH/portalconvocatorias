@@ -1,16 +1,17 @@
 ---
-title: Ayudas para cultura en Cádiz para Asociaciones y ong
+title: Ayudas para proyectos culturales en Cádiz para Asociaciones y ong
 description: "Recopilatorio de las 42 ayudas activas en Cádiz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Cádiz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
+frase_tag: "para proyectos culturales"
 count: 42
 publication_date: 2026-12-14
-last_update_date: 2026-12-22
+last_update_date: 2026-12-23
 slug: subvenciones-asociaciones-cadiz-cultura
 ---
 
-# Ayudas para cultura en Cádiz para Asociaciones y ong
+# Ayudas para proyectos culturales en Cádiz para Asociaciones y ong
 
 Ayudas activas (42):
 
