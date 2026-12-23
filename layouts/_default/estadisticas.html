@@ -77,7 +77,7 @@
 
         {{- $sectorList := slice -}}
         {{- range $name, $v := $sc.Get "sectores" -}}
-            {{- $label := index hugo.Data.sectores.sectores $name | default $name -}}
+            {{- $label := index hugo.Data.sectores.sectores $name | default (replace $name "_" " ") -}}
             {{- $sectorList = $sectorList | append (merge $v (dict "name" $label)) -}}
         {{- end -}}
         {{- $sectorList = sort $sectorList "ayudas" "desc" -}}

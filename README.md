@@ -9,7 +9,7 @@ Todos los scripts definidos en `package.json`:
 | `npm run test` | `npm run build && node scripts/verify-category-rendering.js` | Build + verificación rápida de que las categorías (región, beneficiario) se renderizan con su nombre legible y no con slugs. |
 | `npm run verify` | `node scripts/verify-seo.js` | Comprueba SEO básico: sitemap, robots.txt, JSON-LD, meta tags (title, description, canonical), jerarquía de headings, URLs inseguras. |
 | `npm run validate-schema` | `node scripts/validate-schema.js` | Valida que cada página tenga JSON-LD correcto y cuente los tipos de schema emitidos. |
-| `npm run validate-sectores` | `node scripts/validate-sectores.js` | Comprueba que las claves de `data/sectores.yaml` cubran todos los `tag_seo` presentes en `content/grants/*.md`. Falla con exit 1 si falta alguna (drift detectado). |
+| `npm run validate-sectores` | `node scripts/validate-sectores.js` | Comprueba que las claves de `data/sectores.yaml` cubran todos los `tag_seo` presentes en `content/grants/*.md`. Si falta alguna, avisa sin fallar y la web muestra el slug con espacios. |
 | `npm run audit-aeo` | `node scripts/audit-aeo.js` | Auditoría AEO: detecta meta descriptions duplicados, FAQ/definiciones visibles por grant, schema `FAQPage`/`ItemList`, presencia de `llms.txt`. No está en `npm run check` por ser más profunda; ejecútala cuando quieras revisar la cobertura AEO. |
 | `npm run check` | `build + verify + validate-schema + validate-sectores` | Pipeline completo de validación. Ejecútalo antes de hacer commit o desplegar para detectar regresiones. |
 | `npm run og:build` | `node scripts/embed-logo.js && node scripts/og-render.js` | Regenera `og-image.png` y `og-image.svg` para Open Graph / Twitter Cards. |

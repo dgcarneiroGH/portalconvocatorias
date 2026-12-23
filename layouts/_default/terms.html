@@ -63,7 +63,7 @@
         {{- if $sectorKey -}}
             {{- $existing := where $rows "key" $sectorKey -}}
             {{- if not $existing -}}
-                {{- $sectorLabel := index hugo.Data.sectores.sectores $sectorKey | default $sectorKey -}}
+                {{- $sectorLabel := index hugo.Data.sectores.sectores $sectorKey | default (replace $sectorKey "_" " ") -}}
                 {{- $rows = $rows | append (dict "key" $sectorKey "label" $sectorLabel "count" 0 "pages" 0 "budget" 0) -}}
             {{- end -}}
         {{- end -}}

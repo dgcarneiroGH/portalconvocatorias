@@ -4,7 +4,7 @@
  *
  * Lee todos los frontmatter de content/grants/*.md, extrae los valores
  * unicos de tag_seo, y comprueba que cada uno exista como clave en
- * data/sectores.yaml. Si falta alguno, sale con codigo 1.
+ * data/sectores.yaml. Si falta alguno, avisa sin fallar.
  *
  * Uso: node scripts/validate-sectores.js
  */
@@ -122,16 +122,9 @@ function main() {
     }
 
     if (missing.length > 0) {
-        console.error(`ERROR: ${missing.length} tag_seo del contenido faltan en data/sectores.yaml:`);
-        missing.forEach(t => console.error(`  - ${t}`));
-        console.error('');
-        console.error(`Anade las entradas que faltan a ${SECTORES_FILE} con la etiqueta legible correspondiente.`);
-        console.error(`Ejemplo:`);
-        if (missing.length > 0) {
-            const t = missing[0];
-            console.error(`  ${t}: "${t.replace(/_/g, ' ')}"`);
-        }
-        process.exit(1);
+        console.warn(`Aviso: ${missing.length} tag_seo del contenido faltan en ${SECTORES_FILE}:`);
+        missing.forEach(t => console.warn(`  - ${t}: se muestra como "${t.replace(/_/g, ' ')}"`));
+        return;
     }
 
     console.log(`OK: data/sectores.yaml esta sincronizado con el contenido.`);

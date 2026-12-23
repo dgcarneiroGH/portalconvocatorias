@@ -7,7 +7,7 @@
         {{- $benef := .Params.beneficiario -}}
         {{- $tag := .Params.tag_seo | default "" -}}
         {{- $count := .Params.count -}}
-        {{- $tagLabel := index hugo.Data.sectores.sectores $tag | default $tag -}}
+        {{- $tagLabel := index hugo.Data.sectores.sectores $tag | default (replace $tag "_" " ") -}}
 
         {{- $grants := partial "grants-parse.html" . -}}
         {{- $stats := partial "grant-stats.html" $grants -}}

@@ -147,7 +147,7 @@
             {{- $rows := slice -}}
             {{- range $bySector := .Pages.GroupBy "Params.tag_seo" -}}
                 {{- $sectorKey := $bySector.Key -}}
-                {{- $sectorLabel := index hugo.Data.sectores.sectores $sectorKey | default $sectorKey -}}
+                {{- $sectorLabel := index hugo.Data.sectores.sectores $sectorKey | default (replace $sectorKey "_" " ") -}}
                 {{- $sum := 0 -}}
                 {{- range $bySector.Pages -}}
                     {{- $sum = add $sum (int (or .Params.count 0)) -}}

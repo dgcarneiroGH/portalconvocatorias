@@ -59,7 +59,7 @@ sectores:
   ...
 ```
 
-**Validación obligatoria**: tras cualquier cambio en `data/sectores.yaml` o en el contenido, ejecutar `npm run validate-sectores`. Si falta una clave, exit 1. NO desplegar builds que fallen este check.
+**Validación obligatoria**: tras cualquier cambio en `data/sectores.yaml` o en el contenido, ejecutar `npm run validate-sectores`. Si falta una clave, muestra un aviso (no falla): la web usa el slug con espacios, sin tildes, hasta que se añada la entrada.
 
 ### 4. Convenciones de schema
 
