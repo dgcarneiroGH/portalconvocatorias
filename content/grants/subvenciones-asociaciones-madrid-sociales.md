@@ -1,19 +1,19 @@
 ---
 title: Ayudas para temas sociales en Madrid para Asociaciones y ong
-description: "Recopilatorio de las 32 ayudas activas en Madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 31 ayudas activas en Madrid para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Madrid
 beneficiario: Asociaciones y ong
 tag_seo: sociales
 frase_tag: "para temas sociales"
-count: 32
+count: 31
 publication_date: 2026-12-20
-last_update_date: 2026-12-23
+last_update_date: 2026-12-24
 slug: subvenciones-asociaciones-madrid-sociales
 ---
 
 # Ayudas para temas sociales en Madrid para Asociaciones y ong
 
-Ayudas activas (32):
+Ayudas activas (31):
 
 - [CONVENIO FUND.PEGASUS, PYTO. PILOTO “LO QUE NADIE TE CUENTA",PP.DD.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/914681) (CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES)
   - Description: Convenio fund.pegasus, pyto. piloto “lo que nadie te cuenta",pp.dd. Convocada por Consejería de Familia, Juventud y Asuntos Sociales (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
@@ -35,11 +35,6 @@ Ayudas activas (32):
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades asociativas
   - Nominative Grant
   - notion_id: 43d83f94-7b2c-81df-8765-deeeba83e773 | Budget: 1000 € | Reception: 19/10/2026 | Start: 01/01/2026 | End: 31/12/2026
-- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN AMAR 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942049) (AYUNTAMIENTO DE ARROYOMOLINOS)
-  - Description: Subvención nominativa asociación amar 2026. Convocada por Ayuntamiento de Arroyomolinos (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Comunidad de madrid.
-  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: actividades sanitarias y de servicios sociales
-  - Nominative Grant
-  - notion_id: 43d83f94-7b2c-81ce-90a8-cb33786d6c62 | Budget: 20.000 € | Reception: 13/11/2026 | Start: 01/01/2026 | End: 23/12/2026
 - [ACUERDO DE JUNTA GOBIERNO LOCAL DEL 06-11-2026,  SE APRUEBA CONVENIO  COLABORACIÓN ENTRE EL AYTO. ALCALÁ Y  ASOCIACIÓN PRO-VIDA  CON PROYECTO "ACTIVIDADES DE ATENCIÓN Y ACOMPAÑAMIENTO SOCIAL A FAMILIAS CON MUJERES EN DIFICULTADES POR MATERNIDAD" 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942905) (AYUNTAMIENTO DE ALCALÁ DE HENARES)
   - Description: Acuerdo de Junta Gobierno Local del 06-11-2026, se aprueba convenio colaboración entre el Ayto. Alcalá y Asociación PRO-VIDA con proyecto "actividades de atención y acompañamiento social a familias con mujeres en dificultades por maternidad" 2026. Convocada por Ayuntamiento de Alcalá de Henares (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de servicios sociales sin alojamiento, Educación. Ámbito: Comunidad de madrid.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Comunidad de madrid; Sector de actividad: Actividades de servicios sociales sin alojamiento, Educación

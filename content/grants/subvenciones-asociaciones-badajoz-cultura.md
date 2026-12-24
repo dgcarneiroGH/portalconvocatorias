@@ -1,19 +1,19 @@
 ---
 title: Ayudas para proyectos culturales en Badajoz para Asociaciones y ong
-description: "Recopilatorio de las 57 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 56 ayudas activas en Badajoz para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Badajoz
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 frase_tag: "para proyectos culturales"
-count: 57
+count: 56
 publication_date: 2026-10-23
-last_update_date: 2026-12-23
+last_update_date: 2026-12-24
 slug: subvenciones-asociaciones-badajoz-cultura
 ---
 
 # Ayudas para proyectos culturales en Badajoz para Asociaciones y ong
 
-Ayudas activas (57):
+Ayudas activas (56):
 
 - [SUBVENCIÓN NOMINATIVA 2026. AYUNTAMIENTO DE CAMPANARIO. PREMIO BARTOLOMÉ J. GALLARDO. LEY 2/2026, DE 3 DE AGOSTO, DE PRESUPUESTOS GENERALES DE LA COMUNIDAD](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941053) (SECRETARÍA GENERAL DE CULTURA)
   - Nominative Grant
@@ -126,11 +126,6 @@ Ayudas activas (57):
   - Requirements: Entidad beneficiaria: Asociación Extremlab Desarrollo Cultural; Estar al corriente de obligaciones tributarias; Estar al corriente de obligaciones con la Seguridad Social; No tener deudas con la Hacienda Autonómica; Aceptar la subvención en el plazo de diez días hábiles
   - Nominative Grant
   - notion_id: 43483f94-7b2c-818c-af6d-f32ab9d6e684 | Budget: 18.000 € | Reception: 09/12/2026
-- [BASES CON CONVOCATORIA DE SUBVENCIÓN DEL EXCMO. AYUNTAMIENTO DE ZAFRA DESTINADA A LA PARTICIPACIÓN EN LA CABALGATA DE SSMM LOS REYES
-MAGOS 2027](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947851) (AYUNTAMIENTO DE ZAFRA)
-  - Description: Financia la participación con carroza en la Cabalgata de los Reyes Magos 2027. Dirigida a asociaciones, entidades, colectivos, cofradías, grupos o similares sin ánimo de lucro de la ciudad de Zafra.
-  - Requirements: Ser asociación, entidad, colectivo, cofradía o grupo sin ánimo de lucro; Estar domiciliado o empadronado en la ciudad de Zafra
-  - notion_id: 43483f94-7b2c-811a-97da-c75765a10312 | Budget: 1800 € | Reception: 10/12/2026 | Start: 11/12/2026 | End: 23/12/2026
 - [SUBV. PLAN RDEM. NAVE DESTINADA A GIMNASIO Y ALMACEN. CASAS DE DON PEDRO](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/927579) (DIPUTACIÓN PROVINCIAL DE BADAJOZ)
   - Description: El objetivo de esta convocatoria es establecer un convenio para la gestión de las Casas de D. Pedro, posiblemente con fines culturales o turísticos, dentro de la Diputación de Badajoz.
   - Nominative Grant

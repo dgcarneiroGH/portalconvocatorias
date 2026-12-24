@@ -1,20 +1,25 @@
 ---
 title: Ayudas para proyectos culturales en Bizkaia para Asociaciones y ong
-description: "Recopilatorio de las 26 ayudas activas en Bizkaia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 27 ayudas activas en Bizkaia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Bizkaia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 frase_tag: "para proyectos culturales"
-count: 26
+count: 27
 publication_date: 2026-12-23
-last_update_date: 2026-12-23
+last_update_date: 2026-12-24
 slug: subvenciones-asociaciones-bizkaia-cultura
 ---
 
 # Ayudas para proyectos culturales en Bizkaia para Asociaciones y ong
 
-Ayudas activas (26):
+Ayudas activas (27):
 
+- [SUBVENCION NOMINATIVA MENDIPE 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946692) (AYUNTAMIENTO DE ALONSOTEGI)
+  - Description: Subvencion nominativa mendipe 2026. El objeto del contrato al que se refiere, adjudicando el contrato siguiendo los criterios de eficiencia y economía. Convocada por Ayuntamiento de Alonsotegi (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de apoyo a la creación artística y a las artes escénicas. Ámbito: Bizkaia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Bizkaia; Sector de actividad: Actividades de apoyo a la creación artística y a las artes escénicas
+  - Nominative Grant
+  - notion_id: 44083f94-7b2c-8103-8371-c6adf25fb6bb | Budget: 5000 € | Reception: 03/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [ACUERDO DE 5 DE NOVIEMBRE DE 2026 DE LA DIPUTACIÓN FORAL DE BIZKAIA POR EL QUE SE CONCEDE LA SUBVENCIÓN NOMINATIVA A FAVOR DE LA ASOCIACIÓN VOLUNTARIADO CULTURAL HAMAIKA KALE EN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/940421) (DIPUTACIÓN FORAL DE BIZKAIA)
   - Description: ACUERDO de 5 de noviembre de 2026 de la Diputación Foral de Bizkaia por el que se concede la subvención nominativa a favor de la ASOCIACIÓN VOLUNTARIADO CULTURAL HAMAIKA KALE en 2026. Convocada por Diputación Foral de Bizkaia (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Actividades de bibliotecas, archivos, museos y otras actividades culturales. Ámbito: Bizkaia.
   - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Bizkaia; Sector de actividad: Actividades de bibliotecas, archivos, museos y otras actividades culturales

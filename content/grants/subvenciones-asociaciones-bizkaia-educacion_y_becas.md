@@ -1,20 +1,25 @@
 ---
 title: Ayudas para estudios y becas en Bizkaia para Asociaciones y ong
-description: "Recopilatorio de las 23 ayudas activas en Bizkaia para Asociaciones y ong dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 24 ayudas activas en Bizkaia para Asociaciones y ong dentro del sector educacion y becas, con presupuesto y plazos de solicitud."
 region: Bizkaia
 beneficiario: Asociaciones y ong
 tag_seo: educacion_y_becas
 frase_tag: "para estudios y becas"
-count: 23
+count: 24
 publication_date: 2026-12-23
-last_update_date: 2026-12-23
+last_update_date: 2026-12-24
 slug: subvenciones-asociaciones-bizkaia-educacion_y_becas
 ---
 
 # Ayudas para estudios y becas en Bizkaia para Asociaciones y ong
 
-Ayudas activas (23):
+Ayudas activas (24):
 
+- [ACUERDO DE LA D.F.B. DE SUBVENCIÓN NOMINATIVA, A FAVOR DE LA UNIVERSIDAD DEL PAÍS VASCO-EUSKAL HERRIKO UNIBERTSITATEA (EHU), EN EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/942246) (DIPUTACIÓN FORAL DE BIZKAIA)
+  - Description: ACUERDO de la D.F.B. de subvención nominativa, a favor de la UNIVERSIDAD DEL PAÍS VASCO-EUSKAL HERRIKO UNIBERTSITATEA (EHU), en el año 2026. Convocada por Diputación Foral de Bizkaia (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Educación. Ámbito: Bizkaia.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Bizkaia; Sector de actividad: Educación
+  - Nominative Grant
+  - notion_id: 44083f94-7b2c-8168-adce-ec25d592898f | Budget: 50.000 € | Reception: 16/11/2026
 - [SUBVENCION NOMINATIVA AMPA COLEGIO SAN VICENTE PAUL 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941152) (AYUNTAMIENTO DE BARAKALDO)
   - Description: Subvención nominativa del Ayuntamiento de Barakaldo destinada a financiar actividades educativas del AMPA del Colegio San Vicente Paul en el ejercicio 2026.
   - Requirements: Ser persona jurídica que no desarrolle actividad económica; Ser el AMPA del Colegio San Vicente Paul; Estar ubicado en el ámbito territorial de Bizkaia
