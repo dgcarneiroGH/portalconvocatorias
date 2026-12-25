@@ -1,20 +1,55 @@
 ---
 title: Ayudas para temas sociales en Cantabria para Asociaciones y ong
-description: "Recopilatorio de las 18 ayudas activas en Cantabria para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 25 ayudas activas en Cantabria para Asociaciones y ong dentro del sector sociales, con presupuesto y plazos de solicitud."
 region: Cantabria
 beneficiario: Asociaciones y ong
 tag_seo: sociales
 frase_tag: "para temas sociales"
-count: 18
+count: 25
 publication_date: 2026-12-24
-last_update_date: 2026-12-24
+last_update_date: 2026-12-25
 slug: subvenciones-asociaciones-cantabria-sociales
 ---
 
 # Ayudas para temas sociales en Cantabria para Asociaciones y ong
 
-Ayudas activas (18):
+Ayudas activas (25):
 
+- [SUBVENCIÓN NOMINATIVA IMPULSO MEDIACIÓN INTRAJUDICIAL COLEGIO DE PROCURADORES DE CANTABRIA  (2026)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932928) (CONSEJERÍA PRESIDENCIA, JUSTICIA, SEGURIDAD Y SIMPLIFICACIÓN ADMINISTRATIVA)
+  - Description: Subvención nominativa impulso mediación intrajudicial colegio de procuradores de cantabria (2026). Convocada por Consejería Presidencia, Justicia, Seguridad y Simplificación Administrativa (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: administración pública y defensa; seguridad social obligatoria. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: administración pública y defensa, seguridad social obligatoria
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-8174-9856-c978f02afb62 | Budget: 5000 € | Reception: 01/10/2026
+- [SUBVENCIÓN NOMINATIVA IMPULSO A LA MEDIACIÓN INTRAJUDICIAL ASOCIACIÓN DE MEDIACIÓN DE CANTABRIA- AMECAN (2026)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932933) (CONSEJERÍA PRESIDENCIA, JUSTICIA, SEGURIDAD Y SIMPLIFICACIÓN ADMINISTRATIVA)
+  - Description: Subvención nominativa impulso a la mediación intrajudicial asociación de mediación de cantabria- amecan (2026). Convocada por Consejería Presidencia, Justicia, Seguridad y Simplificación Administrativa (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: administración pública y defensa; seguridad social obligatoria. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: administración pública y defensa, seguridad social obligatoria
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-8118-a2f2-c5664c6d2fe1 | Budget: 5000 € | Reception: 01/10/2026
+- [SUBVENCIÓN NOMINATIVA IMPULSO A LA MEDIACIÓN INTRAJUDICIAL ASOCIACIÓN DE DERECHO COLABORATIVO DE CANTABRIA (2026)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/932936) (CONSEJERÍA PRESIDENCIA, JUSTICIA, SEGURIDAD Y SIMPLIFICACIÓN ADMINISTRATIVA)
+  - Description: Subvención nominativa impulso a la mediación intrajudicial asociación de derecho colaborativo de cantabria (2026). Convocada por Consejería Presidencia, Justicia, Seguridad y Simplificación Administrativa (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: administración pública y defensa; seguridad social obligatoria. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: administración pública y defensa, seguridad social obligatoria
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-8138-8fbb-cd6757836458 | Budget: 5000 € | Reception: 01/10/2026
+- [RESOLUCIÓN DE CONCESION DE UNA SUBVENCION NOMINATIVA FAVOR DE LA ASOCIACIÓN AMIGOS DE LA REAL FÁBRICA DE ARTILLERÍA DE LA CAVADA, POR IMPORTE DE 3.000,00 EUROS, PARA LAS ACTIVIDADES RELACIONADAS CON SU OBJETO SOCIAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/937011) (CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE)
+  - Description: Resolución de concesion de una subvencion nominativa favor de la asociación amigos de la real fábrica de artillería de la cavada, por importe de 3.000,00 euros, para las actividades relacionadas con su objeto social. Convocada por Consejería de Cultura, Turismo y Deporte (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: Conservación, restauración y otras actividades de apoyo al patrimonio cultural. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: Conservación, restauración y otras actividades de apoyo al patrimonio cultural
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-81d4-8ce1-db54fb9d0776 | Budget: 3000 € | Reception: 21/10/2026
+- [SUBVENCIÓN NOMINATIVA EJERCICIO 2026. ASOCIACIÓN TERCERA EDAD EL CARMEN](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/943055) (AYUNTAMIENTO DE NOJA)
+  - Description: Subvención nominativa ejercicio 2026. asociación tercera edad el carmen. Convocada por Ayuntamiento de Noja (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-81e9-9023-e281fbf29b5a | Budget: 20.000 € | Reception: 18/11/2026 | Start: 16/06/2026 | End: 31/12/2026
+- [SUBVENCIÓN DIRECTA DE CARÁCTER NOMINATIVO A FAVOR DE LA FUNDACIÓN AMIGÓ 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944253) (AYUNTAMIENTO DE TORRELAVEGA)
+  - Description: Subvención directa de carácter nominativo a favor de la Fundación Amigó 2026. Convocada por Ayuntamiento de Torrelavega (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-818d-896d-d479033ffd94 | Budget: 67.000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
+- [SUBVENCIÓN DIRECTA DE CARÁCTER EXCEPCIONAL A FAVOR DE LA FUNDACIÓN CENTRO ORIENTACIÓN FAMILIAR DIÓCESIS SANTANDER PARA EL AÑO 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944257) (AYUNTAMIENTO DE TORRELAVEGA)
+  - Description: Subvención directa de carácter excepcional a favor de la Fundación Centro Orientación Familiar Diócesis Santander para el año 2026. Convocada por Ayuntamiento de Torrelavega (concesión directa - instrumental). Dirigida a: personas jurídicas que no desarrollan actividad económica. Sector: actividades sanitarias y de servicios sociales. Ámbito: Cantabria.
+  - Requirements: Beneficiarios: personas jurídicas que no desarrollan actividad económica; Ámbito territorial: Cantabria; Sector de actividad: actividades sanitarias y de servicios sociales
+  - Nominative Grant
+  - notion_id: 44183f94-7b2c-8133-93c4-ddde003d8744 | Budget: 5000 € | Reception: 24/11/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN NOMINATIVA AL COLEGIO OFICIAL DE PSICOLOGÍA DE CANTABRIA. PROGRAMA DE ATENCIÓN A LOS ADOLESCENTES Y SU ENTORNO EN 2026.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/922707) (CONSEJERÍA DE INCLUSIÓN SOCIAL, JUVENTUD, FAMILIAS E IGUALDAD)
   - Description: Financia el Programa de atención a los adolescentes y su entorno para promover el bienestar psicológico y social de jóvenes en Cantabria. La subvención es nominativa para el Colegio Oficial de Psicología de Cantabria.
   - Requirements: Colegio Oficial de Psicología de Cantabria; Ámbito territorial de Cantabria; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No estar incurso en circunstancias que impidan ser beneficiario según la Ley 10/2006 de Cantabria

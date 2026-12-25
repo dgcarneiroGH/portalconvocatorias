@@ -1,19 +1,19 @@
 ---
 title: Ayudas para el deporte en Córdoba para Asociaciones y ong
-description: "Recopilatorio de las 66 ayudas activas en Córdoba para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 65 ayudas activas en Córdoba para Asociaciones y ong dentro del sector deportes, con presupuesto y plazos de solicitud."
 region: Córdoba
 beneficiario: Asociaciones y ong
 tag_seo: deportes
 frase_tag: "para el deporte"
-count: 66
-publication_date: 2026-12-23
-last_update_date: 2026-12-23
+count: 65
+publication_date: 2026-12-25
+last_update_date: 2026-12-25
 slug: subvenciones-asociaciones-cordoba-deportes
 ---
 
 # Ayudas para el deporte en Córdoba para Asociaciones y ong
 
-Ayudas activas (66):
+Ayudas activas (65):
 
 - [CONVENIO CON LA ASOCIACIÓN ASTUCE SPAIN PARA LA EJECUCIÓN DEL PROYECTO III CARRERA SOLIDARIA EL CEREBRO NO ES GRIS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/941297) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
   - Description: Subvención nominativa dirigida a la Asociación Astuce Spain para financiar la ejecución del proyecto III Carrera Solidaria El Cerebro No es Gris.
@@ -117,9 +117,6 @@ PARA "CLUB PROMESAS BALONCESTO"](https://www.pap.hacienda.gob.es/bdnstrans/GE/es
   - notion_id: 43283f94-7b2c-8199-b765-f8fdccf56477 | Budget: 2500 € | Reception: 23/11/2026
 - [SUBVENCION EN REGIMEN DE CONCURRENCIA COMPETITIVA DE LOS PREMIOS PARA LOS PARTICIPANTES MEJOR CLASIFICADOS EN LA 40 MEDIA MARATON DE CORDOBA AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/944201) (INSTITUTO MUNICIPAL DE DEPORTES DE CÓRDOBA (IMDECO))
   - notion_id: 43283f94-7b2c-81cb-b54a-fad48a692a96 | Budget: 18.420 € | Reception: 24/11/2026
-- [CONVENIO DE COLABORACIÓN CON LA FEDERACIÓN ANDALUZA DE BALONCESTO, PARA EL DESARROLLO DEL PROYECTO “NOSOTRAS”.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945924) (AYUNTAMIENTO DE CÓRDOBA)
-  - Nominative Grant
-  - notion_id: 43283f94-7b2c-810e-a3bf-d4abd1a31e49 | Budget: 5000 € | Reception: 01/12/2026 | Start: 23/11/2026 | End: 24/12/2026
 - [CONVENIO CON EL CLUB DEPORTIVO CÓRDOBA CLUB BALONCESTO 2022 PARA LA EJECUCIÓN DEL PROYECTO COTO CÓRDOBA TEMPORADA 2025/26](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946966) (DIPUTACIÓN PROVINCIAL DE CÓRDOBA)
   - Nominative Grant
   - notion_id: 43283f94-7b2c-8190-bb1a-ef26d707f4be | Budget: 75.000 € | Reception: 04/12/2026
