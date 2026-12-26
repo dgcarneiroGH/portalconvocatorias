@@ -1,20 +1,30 @@
 ---
 title: Ayudas para proyectos culturales en Valencia para Asociaciones y ong
-description: "Recopilatorio de las 15 ayudas activas en Valencia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 17 ayudas activas en Valencia para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Valencia
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 frase_tag: "para proyectos culturales"
-count: 15
+count: 17
 publication_date: 2026-09-30
-last_update_date: 2026-12-23
+last_update_date: 2026-12-26
 slug: subvenciones-asociaciones-valencia-cultura
 ---
 
 # Ayudas para proyectos culturales en Valencia para Asociaciones y ong
 
-Ayudas activas (15):
+Ayudas activas (17):
 
+- [SUBVENCIÓN NOMINATIVA A INSIGNE CAPÍTUL DE L'ALMOINA DE SANT JORDI DE CAVALLERS DEL CENTENAR DE LA PLOMA](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/945474) (AYUNTAMIENTO DE VALENCIA)
+  - Description: Esta subvención nominativa del Ayuntamiento de València financia la organización y participación en procesiones cívicas y actos commemorativos relacionados con las señas de identidad del Regne de València. Va dirigida a la entidad L'Insigne Capítul de l'Almoina de Sant Jordi de Cavallers del Centenar de la Ploma.
+  - Requirements: Persona jurídica que no desarrolla actividad económica; Estar al corriente en el cumplimiento de obligaciones tributarias y con la Seguridad Social; No ser deudor por resolución de procedencia de reintegro; No encontrarse incurso en ninguna circunstancia del artículo 13.2 de la Ley General de Subvenciones; Carecer de deudas de derecho público o tributarias pendientes en periodo ejecutivo con el Ayuntamiento de València
+  - Nominative Grant
+  - notion_id: 44283f94-7b2c-81a4-a637-caac7fdba3d7 | Budget: 3000 € | Reception: 30/11/2026
+- [SUBVENCIÓN NOMINATIVA ASOCIACIÓN VALENCIA NEGRA (FESTIVAL VCL NEGRA 2026)](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/947506) (AYUNTAMIENTO DE VALENCIA)
+  - Description: Esta ayuda financia la realización de la 14ª edición del festival VLC Negra 2026. Está dirigida a la Asociación Valencia Negra mediante concesión directa nominativa por el Ayuntamiento de València.
+  - Requirements: Entidad beneficiaria: Asociación Valencia Negra.; Estar al corriente en el cumplimiento de las obligaciones tributarias y con la Seguridad Social.; No ser deudora por resolución de procedencia de reintegro.; No incurrir en ninguna circunstancia que impida obtener subvenciones públicas según la Ley General de Subvenciones.
+  - Nominative Grant
+  - notion_id: 44283f94-7b2c-8190-b0a0-e1085c73bd51 | Budget: 30.000 € | Reception: 09/12/2026
 - [CONCESIÓN SUBVENCIÓN NOMINATIVA EJERCICIO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/925913) (AYUNTAMIENTO DE PATERNA)
   - Description: La subvención tiene como objetivo financiar actividades de la Asociación Comparsa Guardianas de Sibila, relacionadas con un desfile y otras actividades organizadas por la entidad, para el ejercicio 2026.
   - Requirements: Ser una entidad inscrita en el Registro de Asociaciones Municipal; Estar al corriente de obligaciones con la Agencia Tributaria y la Seguridad Social; No tener deudas con el Ayuntamiento

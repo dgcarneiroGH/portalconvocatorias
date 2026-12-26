@@ -1,19 +1,19 @@
 ---
 title: Ayudas para proyectos culturales en Burgos para Asociaciones y ong
-description: "Recopilatorio de las 20 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 19 ayudas activas en Burgos para Asociaciones y ong dentro del sector cultura, con presupuesto y plazos de solicitud."
 region: Burgos
 beneficiario: Asociaciones y ong
 tag_seo: cultura
 frase_tag: "para proyectos culturales"
-count: 20
+count: 19
 publication_date: 2026-12-19
-last_update_date: 2026-12-23
+last_update_date: 2026-12-26
 slug: subvenciones-asociaciones-burgos-cultura
 ---
 
 # Ayudas para proyectos culturales en Burgos para Asociaciones y ong
 
-Ayudas activas (20):
+Ayudas activas (19):
 
 - [CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE MIRANDA DE EBRO Y LA ASOCIACIÓN SCHERZI MUSICALI PARA LA ORGANIZACIÓN DE ACTIVIDADES DE LA "JOVEN ORQUESTA GREGORIO SOLABARRIETA' EN 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/921544) (AYUNTAMIENTO DE MIRANDA DE EBRO)
   - Description: Convenio de colaboración entre el Ayuntamiento de Miranda de Ebro y la Asociación Scherzi Musicali para financiar actividades de la Joven Orquesta Gregorio Solabarrieta en 2026. Está dirigido a entidades sin ánimo de lucro dedicadas a la creación artística y las artes escénicas.
@@ -70,10 +70,6 @@ Ayudas activas (20):
   - Requirements: Sociedad Coral Orfeón Burgalés; Estar al corriente de obligaciones con la AEAT; Estar al corriente de obligaciones con la Tesorería Municipal; Estar al corriente de obligaciones con la Seguridad Social; No estar incurso en las prohibiciones del artículo 13 de la Ley 38/2003
   - Nominative Grant
   - notion_id: 43b83f94-7b2c-815d-9980-ef29239ee739 | Budget: 33.000 € | Reception: 25/11/2026
-- [CONVOCATORIA PÚBLICA Y BASES POR LAS QUE SE HAN DE REGIR LAS SUBVENCIONES QUE OTORGUE ESTA ENTIDAD LOCAL PARA EL EJERCICIO 2025 DIRIGIDAS A ASOCIACIONES DE CARÁCTER CULTURAL DEL MUNICIPIO.](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946080) (AYUNTAMIENTO DE VALLE DE MENA)
-  - Description: Financia la realización de actividades culturales realizadas durante el año 2025 en el municipio. Está dirigida a asociaciones sin finalidad de lucro de carácter cultural.
-  - Requirements: Entidades o asociaciones sin finalidad de lucro; Domiciliadas en el municipio del Valle de Mena; Inscritas en el Registro Municipal de Asociaciones; De carácter cultural y con ámbito en la localidad; No se subvencionan adquisiciones de bienes o inversiones; No se subvencionan obras de acondicionamiento de sedes; No se subvencionan excursiones verbenas y comidas de hermandad; No se subvencionan gastos de fiestas patronales en pedanías
-  - notion_id: 43b83f94-7b2c-8174-a999-ce77459a36c2 | Budget: 4000 € | Reception: 02/12/2026 | Start: 03/12/2026 | End: 25/12/2026
 - [SUBVENCIÓN NOMINATIVA FUNDACIÓN ALEJANDRO YAGÜE AÑO 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/946618) (AYUNTAMIENTO DE BURGOS)
   - Description: Subvención nominativa del Ayuntamiento de Burgos para la Asociación Alejandro Yagüe destinada a la realización de actividades de interés cultural en 2026.
   - Requirements: Ser persona jurídica que no desarrolle actividad económica; Estar vinculada al sector de actividades culturales; Estar al corriente de obligaciones tributarias y con la Seguridad Social; No estar incursa en las prohibiciones del artículo 13 de la Ley 38/2003

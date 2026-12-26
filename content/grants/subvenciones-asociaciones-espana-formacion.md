@@ -1,20 +1,30 @@
 ---
 title: Ayudas para formación en España para Asociaciones y ong
-description: "Recopilatorio de las 7 ayudas activas en España para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
+description: "Recopilatorio de las 9 ayudas activas en España para Asociaciones y ong dentro del sector formacion, con presupuesto y plazos de solicitud."
 region: España
 beneficiario: Asociaciones y ong
 tag_seo: formacion
 frase_tag: "para formación"
-count: 7
-publication_date: 2026-12-23
-last_update_date: 2026-12-23
+count: 9
+publication_date: 2026-12-26
+last_update_date: 2026-12-26
 slug: subvenciones-asociaciones-espana-formacion
 ---
 
 # Ayudas para formación en España para Asociaciones y ong
 
-Ayudas activas (7):
+Ayudas activas (9):
 
+- [RESOLUCIÓN POR LA QUE SE CONCEDE LA SUBVENCIÓN PREVISTA EN EL REAL DECRETO 829/2026, DE 14 DE OCTUBRE, POR EL QUE SE REGULA LA CONCESIÓN DIRECTA DE DIVERSAS SUBVENCIONES EN EL ÁMBITO DEL MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/948424) (SECRETARÍA DE ESTADO DE EDUCACIÓN)
+  - Description: Financia los gastos de funcionamiento necesarios para la formación del profesorado y la realización de grupos de trabajo, jornadas virtuales y encuentros confederales en el ámbito educativo durante 2026. La ayuda está dirigida a la Confederación Estatal de los Movimientos de Renovación Pedagógica, entidad jurídica sin actividad económica.
+  - Requirements: Ser persona jurídica sin actividad económica; Estar constituida y operar en España; Desarrollar actividades en los sectores artísticos, deportivos o de educación
+  - Nominative Grant
+  - notion_id: 44283f94-7b2c-811a-88db-c9a68d6ec200 | Budget: 17.400 € | Reception: 14/12/2026
+- [CONVENIO ENTRE EL SERVICIO PÚBLICO DE EMPLEO ESTATAL Y EL MINISTERIO DE DEFENSA PARA LA FORMACIÓN DE LOS MILITARES DE TROPA Y MARINERÍA QUE MANTIENEN UNA RELACIÓN DE CARÁCTER TEMPORAL CON LAS FUERZAS ARMADAS](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/949324) (SERVICIO PÚBLICO DE EMPLEO ESTATAL)
+  - Description: Financia programas de formación profesional para el empleo gestionados por el Ministerio de Defensa. Están dirigidos a militares de tropa y marinería con relación temporal y reservistas de especial disponibilidad.
+  - Requirements: Ser el Ministerio de Defensa; Dirigir las acciones formativas exclusivamente a militares temporales y reservistas de la escala de tropa y marinería
+  - Nominative Grant
+  - notion_id: 44283f94-7b2c-811f-a05c-e16f3ba3ae43 | Budget: 5.300.000 € | Reception: 17/12/2026 | Start: 01/01/2026 | End: 31/12/2026
 - [SUBVENCIÓN NOMINADA FECAM 2026](https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/910785) (INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA)
   - Nominative Grant
   - notion_id: 43183f94-7b2c-8172-864c-c165cc4a0e67 | Budget: 228.059 € | Reception: 04/06/2026 | Start: 16/03/2026 | End: 31/01/2027
